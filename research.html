@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI MGEM 每日知識讀取：可回查原文的研究發現、研究架構與論述寫法。">
+<title>每日知識讀取｜AI MGEM</title><link rel="stylesheet" href="./style.css"></head>
+<body>
+<header class="topbar">
+  <a href="./" class="brand"><div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div><div><strong>AI管理賦能研發中心</strong><small>AI MGEM</small></div></a>
+  <nav class="nav" aria-label="主要導覽"><a class="section-link" href="./">首頁</a><a class="section-link" href="./#today">今日情報</a><a class="section-link" href="./#reports">每日報告庫</a><a class="section-link current" href="./research.html" aria-current="page">每日知識讀取</a><a class="section-link" href="./#trends">趨勢雷達</a><a class="section-link" href="./#applications">企業應用庫</a></nav>
+</header>
+<main class="app research">
+  <section class="research-cover">
+    <div class="eyebrow">AI MGEM / RESEARCH READING</div>
+    <h1>每日知識讀取</h1>
+    <p>看研究怎麼提問、怎麼驗證，也看作者怎麼從證據推進論述。</p>
+    <div class="research-cover-meta"><strong id="research-total">載入中</strong><span id="research-dates"></span></div>
+  </section>
+  <p class="research-note">文獻卡為已核讀重點段落的公開摘要；研讀日期不等於文獻發表日期。卡片不代表完成全文或達到每篇 30 分鐘的研讀門檻。</p>
+  <section class="research-filters card" aria-label="文獻篩選">
+    <label>查找文獻<input id="paperSearch" type="search" placeholder="輸入題名、方法、關鍵字或 DOI"></label>
+    <label>研讀日期<select id="paperDate"><option value="">全部日期</option></select></label>
+    <button class="btn" type="button" id="paperReset">清除篩選</button>
+  </section>
+  <p id="paperCount" role="status" aria-live="polite"></p>
+  <div id="paperList" class="research-grid"></div>
+  <noscript><p>請啟用 JavaScript 以搜尋研究文獻。</p></noscript>
+</main>
+<footer class="footer"><div><strong>AI管理賦能研發中心｜AI MGEM</strong><span>研究證據與管理應用</span></div><div class="footer-nav"><a class="section-link" href="./#reports">每日報告庫</a></div></footer>
+<script src="./research.js"></script>
+</body></html>
