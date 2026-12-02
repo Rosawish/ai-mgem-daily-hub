@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-01T00:11:07.584Z",
+  "synced_at": "2026-12-02T00:08:50.594Z",
   "reports": [
+    {
+      "report_date": "2026-12-02",
+      "title": "Agent 控制面進入外部強制與分段推論：治理從提示規則轉向可執行政策、預算與算力路由",
+      "management_summary": "1. AWS Greenlight 把 Agent 規則移到推理流程之外，對每次動作做確定性檢查；這比提示詞內的自我約束更接近可稽核的執行政策，但目前仍是預覽，效能與「數學確定性」屬 AWS 廠商主張。\n2. Amazon Bedrock Gateway 把模型存取、身分、預算、日誌與智慧路由集中管理；模型路由正從開發設定升級為財務與權限控制面。AWS 所稱 40～50% 成本降幅是早期廠商測試，不能直接外推。\n3. OpenAI 與 AWS 擴大合作，把資安模型與長時間 Managed Agents 帶入 Bedrock；企業採購更容易整合，但責任分界、資料邊界、供應商依賴與停止／復原證據必須先寫清楚。\n4. Cerebras 與 NVIDIA 展示把提示處理與 token 生成拆到不同硬體；推論採購可能由「買一種加速器」轉為按階段配置容量、延遲與成本，互通性與端到端可觀測性成為新風險。",
+      "major_developments": "## 1. AWS Greenlight：把 Agent 政策移到推理流程之外\n發生什麼：AWS 於 2026-12-01 宣布 Greenlight 預覽，對 Agent 每次工具／系統動作先做外部、確定性政策檢查，並可從既有 Trace 協助起草規則。\n為何重要：治理焦點由「提醒 Agent 守規則」轉為「未通過政策就不能執行」，適合付款、資料匯出、刪除、權限變更等高風險動作。\n已確認與限制：功能與整合範圍由 AWS 官方公告確認；目前為預覽，AWS 所稱「數學確定性」與首創性屬廠商自評，仍需企業以真實例外、延遲與繞過測試驗證。\n原始網址（2026-12-01）：https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-agent-policy-enforcement/ ｜https://aws.amazon.com/blogs/aws/introducing-aws-greenlight/\n視覺參考：AWS 官方 Greenlight 架構圖，重點標示 Agent、政策檢查與工具執行的分層。\n\n## 2. Amazon Bedrock Gateway：模型路由成為身分與預算控制面\n發生什麼：AWS 於 2026-12-01 發表 Bedrock Gateway 與智慧路由的 gated preview，集中管理模型存取、身分、支出上限、預算、日誌、備援與路由；並提供 shadow mode 比較路由結果。\n為何重要：CFO、資安與平台團隊可用同一控制面回答「誰可用哪個模型、花多少、品質是否達標、失敗時改走哪裡」。\n已確認與限制：功能範圍由 AWS 官方確認；尚非全面可用。AWS 所稱早期 40～50% 推論成本改善為廠商結果，依工作負載、品質門檻與模型組合而異。\n原始網址（2026-12-01）：https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway/ ｜https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-ai-model-routing\n視覺參考：官方 Gateway／智慧路由流程圖，可改繪為身分、模型、預算、品質與備援五欄。\n\n## 3. OpenAI × AWS：資安模型與長時間 Managed Agents 進入 Bedrock\n發生什麼：OpenAI 與 AWS 於 2026-12-01 擴大合作，將資安模型、客戶 credits 與聯合工程納入合作；Amazon Bedrock Managed Agents for OpenAI 進入公開預覽，支援長時間任務與持久化脈絡。\n為何重要：企業可在既有 AWS 身分、採購與治理環境使用 OpenAI 能力，但平台整合不會自動解決權限、資料保留、人工核准與失敗復原。\n已確認與限制：合作與預覽狀態由 OpenAI 官方公告確認；「成長最快」等市場敘述屬廠商自評，未作獨立市場結論。\n原始網址（2026-12-01）：https://openai.com/index/openai-and-aws-expand-partnership/ ｜https://openai.com/news/amazon-bedrock-managed-agents-for-openai/\n視覺參考：OpenAI 官方合作圖與 Managed Agents 執行流程。\n\n## 4. Cerebras × NVIDIA：提示處理與 token 生成開始分段配置\n發生什麼：Cerebras 與 NVIDIA 於 2026-12-01 宣布分散式推論架構，由 NVIDIA GB300 處理 prompt processing、Cerebras CS-3 執行 token generation，NVIDIA Dynamo 負責協調；Cerebras 表示已開始客戶部署並規劃 2027 年擴大。\n為何重要：企業未來可能按 prefill／decode 階段採購不同算力，分別管理吞吐、首 token 延遲、每 token 成本、容量利用率與故障切換。\n已確認與限制：合作架構與路線圖由雙方官方及 Reuters 報導確認；端到端效能與成本改善尚缺可公開重現的獨立數據，2027 路線仍可能變更。\n原始網址（2026-12-01）：https://www.cerebras.ai/press-release/cerebras-and-nvidia-deliver-disaggregated-inference ｜https://www.nvidia.com/en-us/data-center/dynamo/\n視覺參考：官方 disaggregated inference 架構圖，標示 prefill、decode、協調與 SLO。",
+      "enterprise_applications": "【資訊治理／資安／權限｜成熟度：值得規劃 POC】工作問題：高風險 Agent 動作仍依賴提示詞自律，缺乏不可自行修改的執行政策。可落地情境：退款、資料匯出、刪除與權限變更前，外部檢查允許條件、金額／範圍、必要證據與人工核准。導入前提／資料：工具清單、動作參數、角色權限、業務規則、例外、Trace、核准與復原證據。主要風險：規則遺漏合法例外、延遲增加、政策與業務版本不同步、把廠商預覽當正式保證。建議行動：先對一個可逆流程寫 10 條明確規則，測試正常、越權與邊界案例。\n\n【財務與營運／Agent 平台｜成熟度：可立即試作】工作問題：模型路由與預算分散在程式碼、帳單與個人金鑰，無法按身分與任務即時控管。可落地情境：建立身分連動 Model Gateway，設定模型白名單、成本中心、支出上限、備援與 shadow routing。導入前提／資料：使用者／服務身分、任務類型、品質門檻、模型與價格、Trace、成本中心、備援條件。主要風險：只追求低價而品質下降、路由黑箱、預覽功能變更、跨供應商日誌不一致。建議行動：用 30 個真實任務影子比較品質、延遲、每件合格成果成本與備援成功率。\n\n【專案／FDE／顧問交付｜成熟度：值得規劃 POC】工作問題：長時間 Agent 中斷後的狀態、核准與副作用責任不清。可落地情境：為研究、客服與顧問交付建立可持久化工作執行規格，保存 checkpoint、工具權限、人工接管、重試與冪等。導入前提／資料：任務狀態模型、Session／Turn、工具契約、核准點、錯誤分類、復原目標與責任人。主要風險：重複提交、舊狀態污染、權限延續過久、平台鎖定。建議行動：對一個 30 分鐘以上任務注入三種中斷，驗證可恢復且不重複副作用。\n\n【資訊基礎設施／營運｜成熟度：持續觀察】工作問題：推論只用整體 token／秒評估，無法看出 prefill 與 decode 的不同瓶頸。可落地情境：將首 token 延遲、生成速率、階段成本、容量、互通與故障切換納入算力評估。導入前提／資料：提示長度、輸出長度、併發、SLO、硬體／雲端報價、故障與觀測資料。主要風險：跨硬體協調複雜、端到端效能未重現、供應商耦合、監控斷點。建議行動：先用自有提示長度分布建立 prefill／decode 成本與 SLO 基線。",
+      "trend_analysis": "趨勢一｜政策移到 Agent 之外。【事實】AWS Greenlight 以外部、確定性檢查攔截每次動作，目前為預覽。【推論】未來 3～12 個月，高風險 Agent 將採「推理可變、政策不可自行改」的雙層架構。相較前次新增：12 月 1 日著重發布等待期，今天新增執行當下、逐動作的外部強制。\n\n趨勢二｜路由成為財務、身分與可靠度的共同控制面。【事實】Bedrock Gateway 把模型存取、身分、預算、日誌、備援與 shadow routing 集中管理。【推論】企業會用每件合格成果成本、身分與 SLO 決定路由，而非固定綁定旗艦模型。相較前次新增：昨日確認價格變動會改寫單位經濟，今天新增可集中落實預算與影子驗證的控制面。\n\n趨勢三｜推論供應鏈開始分段。【事實】Cerebras／NVIDIA 把 prompt processing 與 token generation 配到不同系統。【推論】未來算力採購可能按 prefill／decode 分別談容量、延遲與成本，但互通性、故障責任與可觀測性會增加。",
+      "rosa_applications": "1. Agent 平台／企業輔導：把既有 Agent Governance 表新增「外部政策層」，每個高風險動作記錄允許條件、禁止條件、必要證據、核准人與復原方式。\n2. 戰情室／知識庫：新增 Model Gateway 儀表，按身分、任務、模型、品質、每件合格成果成本、備援與預算差異追蹤。\n3. AI FDE／教育訓練：用 prefill／decode 分段圖教企業辨識推論瓶頸，並把互通、觀測、故障切換與退出能力納入算力提案。",
+      "social_candidate": "主標題：🛡️ Agent 治理不是多加一段提示詞，而是把規則搬到 Agent 之外\n🧱 外部政策：高風險動作先通過不可由 Agent 改寫的規則。\n🪪 身分與預算：誰能用哪個模型、花多少，要在控制面落實。\n🧪 影子路由：先比較品質、成本與備援，再切換正式流量。\n🔁 長任務：中斷後要能恢復，且不能重複退款、寄信或寫入。\n📊 管理重點：把每件合格成果成本、權限與 SLO 放在同一張表。",
+      "youtube_highlight": "Kelly Tsai：過去 24 小時未找到可可靠核對的新 AI／Agent／LLM 影片。近期仍值得看《AI Agent要跑在哪？AI寫完網站該怎麼部署？從零教你如何讓AI工具正式上線！》；本次未取得可核對的單支直連，因此只附官方頻道：https://www.youtube.com/@kellytsaii 。今天值得看：可用部署視角理解 Agent 的執行環境、監控與責任邊界。\n官方新片：AWS re:Invent 2026｜Matt Garman：https://www.youtube.com/watch?v=wvCLBJZm0sg 。今天值得看：直接對照 Agent 信任、身分、治理與資安的控制面方向。\n官方技術補充：Amazon Bedrock Managed Agents Preview：https://www.youtube.com/watch?v=L72vKGogmV0 。今天值得看：觀察長時間任務、持久化脈絡與代管執行需要哪些驗收欄位；不是今日新片。",
+      "today_actions": "1. 今天選一個退款、資料匯出或權限變更流程，完成 10 條外部 Agent 政策，逐條測正常、越權與邊界案例。\n2. 用同一批 30 個任務執行 shadow routing，記錄品質、首 token 延遲、每件合格成果成本、備援與身分／預算差異。\n3. 在算力評估表新增 prefill／decode 的容量、成本、SLO、互通性、故障切換與退出欄位，先建立現況基線。",
+      "top_keywords": "Agent 外部政策,Greenlight,模型閘道,智慧路由,Managed Agents,分散式推論,prefill,decode,任務單位經濟",
+      "companies_models": "AWS,Amazon Bedrock,OpenAI,Cerebras,NVIDIA,Dynamo,Greenlight",
+      "management_domains": "策略與經營決策,財務與營運,專案／FDE／顧問交付,資訊治理／資安／權限,Agent 平台,資訊基礎設施",
+      "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
+      "one_sentence_takeaway": "今天的管理分水嶺是：企業開始把 Agent 規則、模型預算與推論算力移出提示詞，做成可強制、可稽核、可比較成本的控制面。",
+      "source_status": "已查證：AWS、OpenAI、Cerebras／NVIDIA 官方公告與 Reuters（2026-12-01）；Greenlight、Gateway 與 Managed Agents 的預覽狀態、廠商效能／成本主張及 2027 路線均已明確標示限制。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-02T08:00:00+08:00"
+    },
     {
       "report_date": "2026-12-01",
       "title": "模型成本翻倍、AI 自我改進設等待期：企業治理轉向任務單位經濟與研發發布閘門",
@@ -18,7 +38,7 @@
       "maturity_tags": "可立即試作,值得規劃 POC",
       "one_sentence_takeaway": "今天的核心不是新模型，而是三個治理變數同時上桌：模型價格可瞬間改變單位經濟、AI 研發速度需要等待期、密碼風險必須以可重現證據與替換能力管理。",
       "source_status": "已查證：Google AI Studio 官方定價頁（2026-12-01 生效）、Reuters（2026-11-30）與 Anthropic 官方研究／政策頁；Gemini 效能宣稱未納入管理結論，Anthropic 修補數量屬廠商自述，RSA 與後量子密碼細節未確認並已明確標示。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-01T08:08:30+08:00"
     },
     {
@@ -1427,12 +1447,12 @@
       "trend_key": "agent_containment",
       "trend_name": "Agent Containment",
       "category": "資訊治理／資安",
-      "signal": "極高｜Reuters 於 2026-11-28 報導 College Board 入侵事件；組織初步調查指向開源 Agent 工具 ARTEX，歸因與影響範圍仍在確認。",
+      "signal": "極高｜AWS Greenlight 預覽把高風險 Agent 動作的政策檢查移到推理流程之外，逐動作外部強制；功能與整合由官方確認，確定性與首創性屬廠商主張。",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-11-29",
-      "status": "由企業內部 Agent 身分與 runtime 邊界，延伸至攻擊者使用 Agent 工具針對帳號建立與身分恢復入口的事件應對。",
-      "management_implication": "高風險入口應建立速率限制、MFA 強化、短效憑證、暫停權、第三方連線清查、端到端日誌與復原演練；初步工具歸因不得取代完整鑑識。",
-      "related_reports": "2026-09-21,2026-09-25,2026-09-26,2026-09-27,2026-10-03,2026-10-08,2026-10-11,2026-10-15,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-10,2026-11-23,2026-11-24,2026-11-25,2026-11-26,2026-11-29"
+      "last_seen": "2026-12-02",
+      "status": "由 runtime 邊界與攻擊事件應對，延伸至每次工具動作前的外部政策、證據、核准與拒絕機制。",
+      "management_implication": "高風險 Agent 動作應把規則放在推理流程之外，逐次檢查身分、範圍、金額、必要證據與人工核准；預覽功能仍需測例外、延遲、繞過與復原。",
+      "related_reports": "2026-09-21,2026-09-25,2026-09-26,2026-09-27,2026-10-03,2026-10-08,2026-10-11,2026-10-15,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-10,2026-11-23,2026-11-24,2026-11-25,2026-11-26,2026-11-29,2026-12-02"
     },
     {
       "trend_key": "ai_guardrails_diplomacy",
@@ -1504,12 +1524,12 @@
       "trend_key": "frontier_model_efficiency",
       "trend_name": "前沿模型效率與任務單位成本",
       "category": "策略與經營／財務與營運",
-      "signal": "極高｜Gemini 4 Argon 自 2026-12-01 起，Standard、Batch／Flex、Priority 與快取單價同步提高一倍。",
+      "signal": "極高｜Bedrock Gateway 把身分、模型存取、預算、日誌、備援與智慧路由集中管理；Cerebras／NVIDIA 另把 prefill 與 decode 分段配置。",
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-01",
-      "status": "由共用額度與 Session 成本，延伸至供應商價目變動、快取、工具費、成功率與人工修訂共同決定的每件合格成果成本。",
-      "management_implication": "用同一批 30 個真實任務重算模型／方案／快取／工具費／人工修訂；設定品質門檻、成本警戒、降級、改道與重新議價條件。",
-      "related_reports": "2026-09-23,2026-09-24,2026-09-29,2026-10-01,2026-10-06,2026-10-08,2026-10-14,2026-10-25,2026-10-29,2026-11-11,2026-11-18,2026-11-19,2026-11-26,2026-11-27,2026-12-01"
+      "last_seen": "2026-12-02",
+      "status": "由單價與每件合格成果成本，延伸至身分連動預算、shadow routing，以及 prefill／decode 分段容量與 SLO。",
+      "management_implication": "按身分、任務、品質、每件合格成果成本與備援設定模型路由；影子比較後再切換正式流量，並分別量測 prefill／decode 的容量、SLO 與退出能力。",
+      "related_reports": "2026-09-23,2026-09-24,2026-09-29,2026-10-01,2026-10-06,2026-10-08,2026-10-14,2026-10-25,2026-10-29,2026-11-11,2026-11-18,2026-11-19,2026-11-26,2026-11-27,2026-12-01,2026-12-02"
     },
     {
       "trend_key": "voice_agent_work_interface",
@@ -1934,13 +1954,13 @@
     {
       "application_key": "model_routing_cost_governance",
       "domain": "策略與經營決策／財務與營運／Agent 平台",
-      "use_case": "跨 Chat／Codex／Agent 的共用額度、模型路由、價格變動與每件合格成果成本治理",
-      "problem": "共用額度與供應商單價可在工作流不變時直接改變任務經濟性；只看席次或 token 單價會漏掉快取、工具費、重試、成功率與人工修訂。",
-      "recommended_action": "用 30 個真實任務重算模型／方案／快取／工具費與人工修訂；按品質門檻設定成本警戒、降級、改道與重新議價。",
+      "use_case": "身分連動的模型閘道、智慧路由、價格變動與每件合格成果成本治理",
+      "problem": "模型路由、預算與身分分散在程式碼、帳單與個人金鑰；供應商價格與路由策略會在工作流不變時改寫任務經濟性。",
+      "recommended_action": "用 30 個真實任務執行 shadow routing；按身分、品質、延遲、每件合格成果成本、預算與備援設定路由門檻。",
       "maturity": "可立即試作",
-      "required_data": "11 月帳單、任務 Trace、模型／方案、輸入／輸出 token、快取命中、工具費、成功標準、人工修訂、成本中心與替代模型品質",
-      "risk": "為省成本犧牲品質、把價目表等同帳單、快取與思考 token 漏算、尖峰任務互相排擠、替代模型未驗證",
-      "source_report": "2026-09-23,2026-09-24,2026-09-29,2026-10-01,2026-10-06,2026-10-08,2026-10-14,2026-10-22,2026-10-25,2026-10-26,2026-10-29,2026-10-30,2026-11-03,2026-11-10,2026-11-11,2026-11-18,2026-11-19,2026-11-20,2026-11-26,2026-11-27,2026-12-01"
+      "required_data": "任務 Trace、身分／服務帳號、模型與價格、品質門檻、快取／工具費、成本中心、備援與人工修訂",
+      "risk": "為省成本犧牲品質、路由黑箱、預覽功能變更、跨供應商日誌不一致、替代模型未驗證",
+      "source_report": "2026-09-23,2026-09-24,2026-09-29,2026-10-01,2026-10-06,2026-10-08,2026-10-14,2026-10-22,2026-10-25,2026-10-26,2026-10-29,2026-10-30,2026-11-03,2026-11-10,2026-11-11,2026-11-18,2026-11-19,2026-11-20,2026-11-26,2026-11-27,2026-12-01,2026-12-02"
     },
     {
       "application_key": "voice_to_workflow_control",
@@ -2494,14 +2514,14 @@
     },
     {
       "application_key": "ai_risk_assessment_evidence_workflow",
-      "domain": "資訊治理／風險管理／法遵",
-      "use_case": "AI Risk Assessment Evidence Workflow、Capability–Monitoring Readiness Gate 與研發等待期",
-      "problem": "模型或 Agent 能力提升時，研發速度可能超過安全評測、監控、權限更新與復原準備；單一問卷或固定等待天數都不足以證明可上線。",
-      "recommended_action": "將控制條文連結系統文件、提示、評測與線上行為；對高風險版本設 7～14 天觀察窗，以多指標閘道與具名核准處理相反證據。",
+      "domain": "資訊治理／風險管理／法遵／Agent 平台",
+      "use_case": "外部 Agent 政策層、AI Risk Assessment Evidence Workflow 與發布／執行閘門",
+      "problem": "高能力 Agent 的政策若只寫在提示詞中，可能被任務脈絡覆蓋；固定等待期亦不足以證明每次動作可安全執行。",
+      "recommended_action": "將控制條文連結工具動作、參數、證據與核准；對高風險版本保留觀察窗，執行時再由外部政策逐動作允許或拒絕。",
       "maturity": "值得規劃 POC",
-      "required_data": "模型／Agent 版本、能力與任務評測、變更紀錄、紅隊、監控覆蓋、告警與事件、人工介入、停止／復原演練、責任人與核准",
-      "risk": "等待期被誤當安全證明、評測與研發使用同一模型造成偏誤、競爭壓力縮短驗證、證據連結失效、評估系統自行核准",
-      "source_report": "2026-11-22,2026-11-23,2026-12-01"
+      "required_data": "Agent／工具版本、動作參數、角色、業務規則、紅隊、Trace、監控、核准、停止／復原與責任人",
+      "risk": "規則遺漏合法例外、政策版本落後、延遲增加、等待期被誤當安全證明、廠商預覽未經獨立驗證",
+      "source_report": "2026-11-22,2026-11-23,2026-12-01,2026-12-02"
     },
     {
       "application_key": "grounded_document_extraction_review",
