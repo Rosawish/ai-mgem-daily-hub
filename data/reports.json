@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-02T00:08:50.594Z",
+  "synced_at": "2026-12-03T00:14:50.769Z",
   "reports": [
+    {
+      "report_date": "2026-12-03",
+      "title": "Agent 從模型能力競賽轉向資料脈絡、營運控制與成果責任",
+      "management_summary": "1. AWS Context 正式可用，企業 Agent 的競爭焦點由「模型是否會回答」轉向「是否使用同一套業務定義、規則、關係、權限與來源證據」；語意與血緣開始成為共用基礎設施。\n2. AWS Ops Agent 把 AI 由事故後分析推向程式變更風險、主動營運與跨系統處置；管理者應先定義人工核准、停止與復原條件，不能以廠商宣稱的改善幅度直接推估自身效益。\n3. Accenture 與 Jio 擬成立各出資 2.4 億美元的合資公司，把自主營運產品、FDE 現場配置與成果計價放在同一交付模式；協議已公布，但公司預計 2027 年中後才開始營運，尚無正式商業成效可驗證。\n4. FINMA 將 AI Agent 存取敏感資料、提示注入、第三方依賴與委外責任列入金融風險監理；企業需要把上線前評估改成全生命週期監測與可追溯責任。",
+      "major_developments": "## 1. AWS Context 正式可用：業務語意成為 Agent 共用基礎設施\n發生什麼：AWS 於 2026-12-02 說明 AWS Context 已正式可用，可建立持續更新的業務定義、規則與關係圖，沿用 IAM 權限並保留來源追溯；符合條件的 AWS 第一方資料與分析服務建立、儲存 Context Graph 不另收費。\n為何重要：若「有效客戶」「營收」「延遲訂單」在不同部門定義不一，再強的 Agent 也會把錯誤定義放大。共用語意層可讓分析、RAG 與 Agent 使用同一個可核准、可改正的組織脈絡。\n已確認與限制：正式可用狀態與功能由 AWS 官方確認；AWS 內部 900 萬節點、BBVA 測試準確度改善等數據屬廠商或客戶案例，未經獨立重現。Aurora 分支、Data Groups、Iceberg 串接與 Athena DuckDB 等相關功能仍有預覽項目。\n原始網址（2026-12-02）：https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/\n視覺參考：AWS 官方 Context Graph 架構圖，呈現業務定義、資料來源、權限與 Agent 查詢關係。\n\n## 2. AWS Ops Agent：Agent 進入程式變更風險與主動營運\n發生什麼：AWS 於 2026-12-02 將 AWS DevOps Agent 演進為 AWS Ops Agent，新增程式變更風險分析、事故應變、跨雲可觀測與依 Runbook 執行的營運處置。\n為何重要：AgentOps 不再只是替維運人員整理告警，而是進入「變更前判斷風險、事件中建議或執行處置、事件後保存證據」的營運控制面。\n已確認與限制：功能方向由 AWS 官方確認；平均修復時間降低等效益為 AWS 或客戶自述，不可直接外推。正式導入仍需測試誤判、權限過大、重複執行、跨系統日誌缺口與復原能力。\n原始網址（2026-12-02）：https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/\n視覺參考：AWS 官方 Ops Agent 架構圖，可標示觀測、風險判斷、人工核准、執行與復原。\n\n## 3. Accenture × Jio：自主營運產品與 FDE 交付模式合流\n發生什麼：Accenture 與 Jio 於 2026-12-02 宣布擬成立各持股 50%、各出資 2.4 億美元的合資公司，先以電信、零售與能源為目標，將 Reliance 內部開發的自主營運產品改造成可供外部企業採用的解決方案，並由 FDE 與客戶共同配置。\n為何重要：專業服務可能由「提出建議」轉為「可重複產品＋客戶現場配置＋成果責任」，報價、智慧財產、維運與成效驗收都必須重新設計。\n已確認與限制：交易與預定投資由雙方公告確認；合資公司預計 2027 年中後開始營運，仍須取得相關核准。預期效益與市場規模為企業前瞻性主張，目前沒有獨立營運成果。\n原始網址（2026-12-02）：https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide\n視覺參考：Accenture 官方合作主視覺；管理版可改繪為「產品核心—FDE 配置—客戶驗證—成果指標」。\n\n## 4. FINMA 風險監視器：AI Agent 納入全生命週期監理\n發生什麼：瑞士金融市場監理局 FINMA 於 2026-12-02 指出，AI Agent 可直接存取敏感資料與應用程式，可能造成錯誤決策、資料外洩與第三方依賴；AI 也會加速更精準的網路攻擊與提示注入。\n為何重要：委外使用模型或 Agent 不會移轉金融機構的最終責任。管理要求已由模型選型擴大到資料、權限、供應商、監測、事件處置與董事會風險登錄。\n已確認與限制：內容來自 FINMA 官方風險監視器與主管演說；屬監理機關的風險判讀與期待，不能逕自解讀為所有司法管轄區已生效的同一套法律義務。\n原始網址（2026-12-02）：https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/\n視覺參考：FINMA 官方風險監視器封面；可搭配「資料—權限—第三方—監測—事件」五層治理圖。",
+      "enterprise_applications": "【知識管理／RAG｜成熟度：值得規劃 POC】工作問題：同一指標跨部門有不同定義，Agent 回答不可比較、不可追溯。可落地情境：為營收、客戶、訂單與品質等高頻指標建立 Context Card，連結公式、來源、權限、版本、例外與更正紀錄。導入前提／資料：資料字典、來源系統、血緣、負責人、權限、歷史問答與人工判定。主要風險：錯誤定義被集中放大、版本不同步、跨部門爭議、供應商綁定。建議行動：先選 10 個管理指標，以 30 個歷史問題驗證定義一致率、引用完整度與人工推翻率。\n\n【資訊治理／資安／權限｜成熟度：可立即試作】工作問題：Agent 能存取敏感資料與執行工具，但上線後缺少持續風險監測。可落地情境：建立 AI／Agent 清冊，連結資料類別、權限、第三方、提示注入測試、異常行為、停止與事件處置。導入前提／資料：Agent／模型／工具版本、角色權限、Trace、供應商契約、事件分類、核准與復原紀錄。主要風險：委外責任誤判、權限累積、提示注入、日誌含敏感資料、事件證據不完整。建議行動：選一個高風險 Agent 做上線前、權限變更後與每季三段式評估。\n\n【財務與營運／AgentOps｜成熟度：值得規劃 POC】工作問題：程式變更、告警與 Runbook 分散，事件中無法快速判斷風險與安全處置。可落地情境：讓 Agent 先做變更風險摘要、證據蒐集與復原建議；正式寫入、停機與權限變更保留人工核准。導入前提／資料：程式差異、服務拓樸、監控、事件紀錄、Runbook、責任人、停止與復原目標。主要風險：誤判、重複執行、過大權限、跨系統日誌斷裂、供應商指標不可外推。建議行動：以可回復的非核心服務注入三種事故，驗證偵測、核准、執行與復原。\n\n【專案／FDE／顧問交付｜成熟度：值得規劃 POC】工作問題：顧問案完成後，客製流程難以重複、維運責任與成效計價不清。可落地情境：把高價值流程做成可版本化產品核心，由 FDE 在客戶現場配置資料、權限、例外與驗收。導入前提／資料：任務規格、成功指標、產品與流程版本、FDE／客戶角色、成本、事件手冊、知識移轉與退出清單。主要風險：合資公司尚未營運、案例不可泛化、客製後難升級、FDE 離場後無人維運、成果歸因不清。建議行動：先把一項既有輔導案拆成「共用核心、客戶設定、驗收證據、維運責任」四部分。",
+      "trend_analysis": "趨勢一｜共用業務脈絡成為 Agent 基礎設施。【事實】AWS Context 正式可用，將定義、規則、關係、來源與權限組成持續更新的 Context Graph。【推論】未來 3～12 個月，企業會把語意層視為與 API、身分和日誌同等重要的共用資產。相較前次新增：12 月 2 日聚焦外部政策與模型路由；今天新增「Agent 以什麼業務定義理解組織」的正式資料層。\n\n趨勢二｜Agent 平台向營運控制面發展。【事實】AWS Ops Agent 將程式變更風險、事故應變、可觀測與 Runbook 處置放在同一產品方向；FINMA 同日要求 AI 風險在上線前及運作期間持續評估。【推論】營運團隊的角色會由看告警，轉為監督多個 Agent 的權限、證據、核准與復原。\n\n趨勢三｜FDE 由專案角色轉為產品化交付機制。【事實】Accenture 與 Jio 的協議把自主營運產品、FDE 配置與成果連結，但合資公司尚未開始營運。【推論】專業服務業將更常把方法論做成可重複產品，並以成效、可升級性與知識移轉承擔責任；3～12 個月內仍需以實際客戶成果驗證。",
+      "rosa_applications": "1. 知識庫／AI FDE：在現有知識庫與顧問交付模板新增 Context Card，至少記錄業務定義、計算公式、資料來源、擁有者、權限、適用範圍、版本與更正紀錄。\n2. 戰情室／Agent 平台：新增 Agent 營運控制頁，同時呈現任務、來源證據、工具權限、成本、人工核准、事故、停止與復原狀態。\n3. 企業輔導／提案：將服務重新設計為「可重複產品核心＋FDE 客戶設定＋可核對成果指標＋交接與退出」，避免只交付一次性建議。",
+      "social_candidate": "主標題：🧭 企業 Agent 的下一個瓶頸，不是模型不夠強，而是不懂公司怎麼運作\n📚 同一個營收、客戶或訂單，必須有核准的定義與公式。\n🔗 每個答案要能回到資料來源、版本與負責人。\n🪪 Agent 應沿用人的權限，不能取得更大的資料範圍。\n🛠️ 更正一個定義後，所有 Agent 都要使用新版本。\n📊 管理者應同時量測正確率、來源完整度、成本與人工推翻率。",
+      "youtube_highlight": "Kelly Tsai：過去 24 小時未找到可可靠核對的新 AI／Agent／LLM 影片。近期仍可從官方頻道查看《AI Agent要跑在哪？AI寫完網站該怎麼部署？》；本次未取得可核對的單支直連，因此不猜測網址，只附頻道：https://www.youtube.com/@kellytsaii 。今天值得看：用部署視角檢查 Agent 的執行環境、監控與責任邊界。\n\n官方影片一｜AWS re:Invent 2026 Data & AI Keynote：https://www.youtube.com/watch?v=ELLEbQ2o83M 。今天值得看：直接理解 Context Graph、資料治理與 Agent-ready 資料基礎設施。\n\n官方影片二｜AWS re:Invent 2026 Developer Keynote：https://www.youtube.com/watch?v=E6VivmCVVi8 。今天值得看：觀察開發、測試、部署與營運控制如何連接成 Agent 工程流程。",
+      "today_actions": "1. 選一個董事會或營運會議常用指標，今天完成 Context Card：定義、公式、來源、擁有者、權限、更新頻率與例外。\n2. 為一個營運 Agent 補上變更前檢查、具名人工核准、停止、復原與事件證據欄位，並以可回復的測試案例演練。\n3. 把一項既有 FDE／企業輔導案改寫成「共用核心、客戶設定、成果指標、交接與退出」四段式提案。",
+      "top_keywords": "AWS Context,Context Graph,Agent-ready Data,AWS Ops Agent,FDE,Autonomous Operations,AI Risk Governance,Prompt Injection",
+      "companies_models": "AWS,AWS Context,Amazon Aurora,Amazon Athena,DuckDB,AWS Ops Agent,Accenture,Jio,FINMA",
+      "management_domains": "知識管理／RAG,財務與營運,專案／FDE／顧問交付,資訊治理／資安／權限,策略與經營決策",
+      "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
+      "one_sentence_takeaway": "今天的管理訊號不是 Agent 又多會一項功能，而是資料脈絡、營運權限與成果責任正被做成可重複使用的企業基礎設施。",
+      "source_status": "已查證：AWS 官方 https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/（2026-12-02）；AWS 官方 https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/（2026-12-02）；Accenture 官方 https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide（2026-12-02）；FINMA 官方 https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/（2026-12-02）。廠商效益與客戶案例均明確標示為自述或尚待驗證。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-03T08:00:00+08:00"
+    },
     {
       "report_date": "2026-12-02",
       "title": "Agent 控制面進入外部強制與分段推論：治理從提示規則轉向可執行政策、預算與算力路由",
@@ -18,7 +38,7 @@
       "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
       "one_sentence_takeaway": "今天的管理分水嶺是：企業開始把 Agent 規則、模型預算與推論算力移出提示詞，做成可強制、可稽核、可比較成本的控制面。",
       "source_status": "已查證：AWS、OpenAI、Cerebras／NVIDIA 官方公告與 Reuters（2026-12-01）；Greenlight、Gateway 與 Managed Agents 的預覽狀態、廠商效能／成本主張及 2027 路線均已明確標示限制。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-02T08:00:00+08:00"
     },
     {
@@ -1447,12 +1467,12 @@
       "trend_key": "agent_containment",
       "trend_name": "Agent Containment",
       "category": "資訊治理／資安",
-      "signal": "極高｜AWS Greenlight 預覽把高風險 Agent 動作的政策檢查移到推理流程之外，逐動作外部強制；功能與整合由官方確認，確定性與首創性屬廠商主張。",
+      "signal": "極高｜FINMA 於 2026-12-02 將 AI Agent 的敏感資料存取、提示注入、第三方依賴與委外責任列入金融風險監理；AWS Ops Agent 同日把變更風險與事故處置帶入主動營運。",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-02",
-      "status": "由 runtime 邊界與攻擊事件應對，延伸至每次工具動作前的外部政策、證據、核准與拒絕機制。",
-      "management_implication": "高風險 Agent 動作應把規則放在推理流程之外，逐次檢查身分、範圍、金額、必要證據與人工核准；預覽功能仍需測例外、延遲、繞過與復原。",
-      "related_reports": "2026-09-21,2026-09-25,2026-09-26,2026-09-27,2026-10-03,2026-10-08,2026-10-11,2026-10-15,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-10,2026-11-23,2026-11-24,2026-11-25,2026-11-26,2026-11-29,2026-12-02"
+      "last_seen": "2026-12-03",
+      "status": "由外部政策逐動作檢查，延伸至 Agent 上線前與運作期間的資料、權限、供應商、事件與復原責任。",
+      "management_implication": "高風險 Agent 除了逐動作政策檢查，還需保存生命週期評估、第三方依賴、提示注入測試、事故證據、停止與復原；委外不移轉最終責任。",
+      "related_reports": "2026-09-21,2026-09-25,2026-09-26,2026-09-27,2026-10-03,2026-10-08,2026-10-11,2026-10-15,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-10,2026-11-23,2026-11-24,2026-11-25,2026-11-26,2026-11-29,2026-12-02,2026-12-03"
     },
     {
       "trend_key": "ai_guardrails_diplomacy",
@@ -1568,12 +1588,12 @@
       "trend_key": "agent_observability_execution_provenance",
       "trend_name": "Agent Observability 與 Execution Provenance",
       "category": "資訊治理／資安／AgentOps",
-      "signal": "極高｜OpenAI 更新 Model Spec 並公開分層式錯位監控，治理焦點由 Trace 延伸至行為意圖、告警分級、暫停與人工回應",
+      "signal": "極高｜AWS Ops Agent 於 2026-12-02 將程式變更風險、事故應變、跨雲可觀測與 Runbook 處置放入同一主動營運方向；效益數據屬廠商／客戶自述。",
       "first_seen": "2026-09-27",
-      "last_seen": "2026-10-30",
-      "status": "由事後可觀測升級為 Behavior Contract 與 Monitoring & Response SLO",
-      "management_implication": "企業應以獨立 Agent 身分串接行為合約、動作日誌、資料來源、告警分級、人工值班、暫停、Checkpoint 與復原；把 Detect-to-Review、Review-to-Pause 與 Recovery 時間列入驗收。",
-      "related_reports": "2026-09-27,2026-09-28,2026-10-28,2026-10-30"
+      "last_seen": "2026-12-03",
+      "status": "由事後 Trace 與回應時效，延伸至變更前風險判斷、事件中核准執行、事故後證據與復原。",
+      "management_implication": "企業應以獨立 Agent 身分串接變更差異、拓樸、觀測、Runbook、人工核准、冪等、停止與復原；用故障注入量測 Detect-to-Review、Review-to-Action 與 Recovery。",
+      "related_reports": "2026-09-27,2026-09-28,2026-10-28,2026-10-30,2026-12-03"
     },
     {
       "trend_key": "agent_workflow_control_flow",
@@ -1810,12 +1830,12 @@
       "trend_key": "agent_business_semantics_control",
       "trend_name": "Agent 業務語意控制層",
       "category": "知識管理／RAG／資訊治理／Agent 平台",
-      "signal": "高｜Snowflake 於 2026-11-03 推出 Business Ontology，讓 Agent 使用經核准的業務定義，並以 Cortex AI Gateway 管理模型、工具、動作、用量與成本",
+      "signal": "極高｜AWS Context 於 2026-12-02 正式可用，將業務定義、規則、關係、來源追溯與 IAM 權限組成持續更新的 Context Graph；案例效益屬廠商／客戶自述。",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "status": "新興｜由資料存取治理延伸至跨 Agent 共用的業務定義、指標與例外",
-      "management_implication": "企業應建立 Business Ontology Register，為高頻指標保存正式定義、公式、維度、資料來源、擁有者、版本、例外、血緣與測試案例；避免不同 Agent 對同一營運概念各自解讀。",
-      "related_reports": "2026-11-04"
+      "last_seen": "2026-12-03",
+      "status": "由單一平台的 Business Ontology，延伸至可供分析、RAG 與多個 Agent 共用的組織級脈絡層。",
+      "management_implication": "企業應以 Context Card 管理高頻指標的定義、公式、來源、擁有者、權限、版本、例外、血緣與更正紀錄，並用歷史問題驗證一致率與人工推翻率。",
+      "related_reports": "2026-11-04,2026-12-03"
     },
     {
       "trend_key": "ai_accelerated_model_development_governance",
@@ -2264,11 +2284,11 @@
       "domain": "專案／FDE／顧問交付／Agent 平台",
       "use_case": "Governed Agentic AI Delivery Pod 與產業平台交付責任",
       "problem": "平台、產業 Agent 資產、資料連接、治理、FDE 與維運由不同角色提供時，POC 完成後的責任、知識移轉、升級及事件處理容易落空。",
-      "recommended_action": "以單一高價值流程成立四週交付單位；RFP 與驗收明列流程版本、Eval、資料／權限、例外、每個成功任務成本、事件責任、知識移轉、升級與退出，並保存交接後維運人。",
-      "maturity": "可立即試作",
-      "required_data": "任務規格、成功指標、供應商／FDE 角色、流程與 Agent 版本、資料與工具權限、Eval、例外、成本、事件手冊、SLA、交接、升級與退出清單",
-      "risk": "既有資產量被誤當量產證據、客製化後難升級、FDE 離場後無法維運、責任仍分散、平台綁定、ROI 無法核對",
-      "source_report": "2026-10-13,2026-11-11"
+      "recommended_action": "把一項高價值流程拆成可版本化產品核心、客戶設定、FDE 驗證與成果指標；RFP 明列權限、例外、每件成功任務成本、事件責任、知識移轉、升級與退出。",
+      "maturity": "值得規劃 POC",
+      "required_data": "任務規格、成功指標、共用核心、客戶設定、FDE／客戶角色、流程與 Agent 版本、資料與工具權限、成本、事件手冊、SLA、交接與退出清單",
+      "risk": "Accenture／Jio 合資公司尚未營運、案例不可泛化、客製後難升級、FDE 離場後無人維運、成果歸因不清、平台綁定",
+      "source_report": "2026-10-13,2026-11-11,2026-12-03"
     },
     {
       "application_key": "model_distillation_detection",
@@ -2418,11 +2438,11 @@
       "domain": "知識管理／RAG／資訊治理／Agent 平台",
       "use_case": "Business Ontology Register 與 Agent 語意驗證",
       "problem": "同一個營收、客戶、訂單或品質指標在部門、報表與系統中定義不同，Agent 可能產生表面一致但不可比較、不可追溯的答案。",
-      "recommended_action": "選 10 個董事會與營運會議常用指標，保存正式定義、公式、維度、來源、擁有者、版本、例外與血緣；讓 Agent 只使用已核准定義，並以 30 個歷史問題驗證一致率、引用與人工推翻率。",
+      "recommended_action": "選 10 個董事會與營運會議常用指標，建立 Context Card：定義、公式、維度、來源、擁有者、權限、版本、例外、血緣與更正紀錄；以 30 個歷史問題驗證一致率、引用與人工推翻率。",
       "maturity": "值得規劃 POC",
-      "required_data": "資料字典、指標公式、維度、資料來源、擁有者、適用範圍、版本、例外、血緣、歷史問題與核准紀錄",
-      "risk": "錯誤定義被集中放大、語意層與來源資料不同步、版本漂移、跨部門爭議、供應商綁定",
-      "source_report": "2026-11-04"
+      "required_data": "資料字典、指標公式、維度、資料來源、擁有者、權限、適用範圍、版本、例外、血緣、更正紀錄、歷史問題與核准紀錄",
+      "risk": "錯誤定義被集中放大、語意層與來源資料不同步、版本漂移、跨部門爭議、錯誤更正擴散、供應商綁定",
+      "source_report": "2026-11-04,2026-12-03"
     },
     {
       "application_key": "agent_commerce_attribution_product_data",
@@ -2516,12 +2536,12 @@
       "application_key": "ai_risk_assessment_evidence_workflow",
       "domain": "資訊治理／風險管理／法遵／Agent 平台",
       "use_case": "外部 Agent 政策層、AI Risk Assessment Evidence Workflow 與發布／執行閘門",
-      "problem": "高能力 Agent 的政策若只寫在提示詞中，可能被任務脈絡覆蓋；固定等待期亦不足以證明每次動作可安全執行。",
-      "recommended_action": "將控制條文連結工具動作、參數、證據與核准；對高風險版本保留觀察窗，執行時再由外部政策逐動作允許或拒絕。",
-      "maturity": "值得規劃 POC",
-      "required_data": "Agent／工具版本、動作參數、角色、業務規則、紅隊、Trace、監控、核准、停止／復原與責任人",
-      "risk": "規則遺漏合法例外、政策版本落後、延遲增加、等待期被誤當安全證明、廠商預覽未經獨立驗證",
-      "source_report": "2026-11-22,2026-11-23,2026-12-01,2026-12-02"
+      "problem": "高能力 Agent 可存取敏感資料與應用程式；若只做上線前一次評估或把責任交給供應商，運作期間的提示注入、依賴與事故風險會失控。",
+      "recommended_action": "建立全生命週期 AI Risk Evidence Workflow：上線前、權限／模型／資料變更後及定期重新評估，連結工具動作、參數、第三方、提示注入測試、監控、核准、停止與復原。",
+      "maturity": "可立即試作",
+      "required_data": "Agent／工具／模型版本、資料分類、角色權限、第三方契約、動作參數、紅隊、Trace、監控、事件、核准、停止／復原與責任人",
+      "risk": "委外責任誤判、提示注入、權限累積、第三方依賴、日誌含敏感資料、監測失效、事件證據不足",
+      "source_report": "2026-11-22,2026-11-23,2026-12-01,2026-12-02,2026-12-03"
     },
     {
       "application_key": "grounded_document_extraction_review",
