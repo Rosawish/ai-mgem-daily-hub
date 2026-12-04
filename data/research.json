@@ -1,6 +1,96 @@
 {
   "papers": [
     {
+      "id": "paper-2026-12-04-01",
+      "date": "2026-12-04",
+      "title": "Large language models for annotation in management research",
+      "summary": "研究檢視大型語言模型作為管理研究資料標註者的可行性，重點不在全面取代人工，而在透過明確規準、校準樣本與人工複核提高標註效率；外部效度與複雜判斷仍需謹慎。",
+      "researchStructure": "從管理研究的標註成本與一致性問題出發，比較人類與 LLM 在既定標註任務上的表現，進一步界定何種任務、規準與驗證配置較適合採用。",
+      "argumentNotes": "可遷移做法是先把構念轉成可觀察規準，再用少量人類校準集檢查一致性、錯誤型態與需要升級複核的邊界。",
+      "url": "https://doi.org/10.1002/smj.70023"
+    },
+    {
+      "id": "paper-2026-12-04-02",
+      "date": "2026-12-04",
+      "title": "Artificial intelligence and business model innovation in industry ecosystems: A framework of AI capabilities, orchestration mechanisms, and value creation",
+      "summary": "研究說明企業若只採購 AI 技術而未同步建立協作、資料與組織能力，難以形成商業模式創新；價值來自能力組合與生態系協調。",
+      "researchStructure": "以產業生態系為分析層次，連結 AI 能力、協調機制與價值創造，提出從技術資源到商業模式改變的機制架構。",
+      "argumentNotes": "論證先區分技術可用與組織可用，再用協調機制解釋兩者之間的落差；適合用於設計 AI 導入成熟度。",
+      "url": "https://doi.org/10.1016/j.jbusres.2021.05.009"
+    },
+    {
+      "id": "paper-2026-12-04-03",
+      "date": "2026-12-04",
+      "title": "Human-AI teams and business performance: A multidimensional framework",
+      "summary": "研究指出人機團隊績效不只取決於模型準確率，也受任務分工、互補性、信任校準與責任配置影響；不同工作條件需要不同協作設計。",
+      "researchStructure": "由人機協作績效不穩定的現象出發，整合任務、成員與互動層次，提出多構面的人機團隊框架。",
+      "argumentNotes": "可遷移的寫法是先排除「AI 能力越高，績效必然越好」的簡化假設，再以互補條件與邊界條件重建因果鏈。",
+      "url": "https://doi.org/10.1016/j.jbusres.2024.114783"
+    },
+    {
+      "id": "paper-2026-12-04-04",
+      "date": "2026-12-04",
+      "title": "Generative AI and value proposition innovation",
+      "summary": "研究探討生成式 AI 如何支持價值主張的形成、比較與修訂，同時提醒創意產量增加不等於市場適配，仍需顧客證據與組織判斷。",
+      "researchStructure": "以價值主張創新為核心流程，分析生成式 AI 在機會辨識、構想產生與方案驗證等階段的不同角色。",
+      "argumentNotes": "可把 AI 產生候選與人類驗證分成兩段，並為每一段設定不同證據標準，避免把流暢輸出誤當顧客需求。",
+      "url": "https://doi.org/10.1016/j.technovation.2025.103191"
+    },
+    {
+      "id": "paper-2026-12-04-05",
+      "date": "2026-12-04",
+      "title": "Artificial intelligence adaptation and strategic human resource management",
+      "summary": "研究把 AI 導入視為持續調整工作、能力與制度的過程，強調人力資源管理需連結技能重組、員工參與與組織適應，而非只做工具訓練。",
+      "researchStructure": "從 AI 導入與人力制度落差切入，建立 AI 適應、策略性人力資源作法與組織結果的關係。",
+      "argumentNotes": "適合沿用「技術變化—工作重組—人力制度—結果」四段式論證，並在每段標示可觀察指標與替代解釋。",
+      "url": "https://doi.org/10.1111/1467-8551.12894"
+    },
+    {
+      "id": "paper-2026-12-04-06",
+      "date": "2026-12-04",
+      "title": "AI-enabled business model innovation and ecosystem transformation",
+      "summary": "研究顯示 AI 會改變企業與合作夥伴之間的資源交換、角色與價值分配；商業模式創新需同時處理內部能力與生態系關係。",
+      "researchStructure": "以多案例方式追蹤 AI 導入如何改變價值創造與擷取，從個別企業延伸到生態系層級。",
+      "argumentNotes": "案例論證可先描述事件序列，再抽取跨案例共同機制與差異條件；不能把單一成功案例直接推廣到所有產業。",
+      "url": "https://doi.org/10.1016/j.jbusres.2021.01.016"
+    },
+    {
+      "id": "paper-2026-12-04-07",
+      "date": "2026-12-04",
+      "title": "Artificial intelligence adoption in family firms",
+      "summary": "研究說明家族企業的 AI 採用同時受長期導向、控制偏好、資源條件與家族目標影響，不能只用一般企業的技術接受模式解釋。",
+      "researchStructure": "把家族企業特有的治理與目標納入 AI 採用過程，分析促進與抑制條件如何共同作用。",
+      "argumentNotes": "可遷移的做法是把情境特有構念放進通用理論，而不是另立一套無法比較的解釋；同時明確寫出適用邊界。",
+      "url": "https://doi.org/10.1111/jpim.12789"
+    },
+    {
+      "id": "paper-2026-12-04-08",
+      "date": "2026-12-04",
+      "title": "Top management support for AI-enabled business model innovation",
+      "summary": "研究指出高階主管支持不只是口頭倡議，而是資源配置、跨部門協調、風險承擔與學習機制的組合；這些行為影響 AI 商業模式創新的落地。",
+      "researchStructure": "由 AI 專案難以跨越試驗階段的問題出發，分析高階主管支持如何透過組織機制影響創新結果。",
+      "argumentNotes": "管理研究可把抽象的「主管支持」拆成可觀察行為，避免以態度量表直接替代實際治理作法。",
+      "url": "https://doi.org/10.1109/TEM.2023.3275643"
+    },
+    {
+      "id": "paper-2026-12-04-09",
+      "date": "2026-12-04",
+      "title": "Artificial intelligence and entrepreneurship: Implications for venture creation",
+      "summary": "研究整理 AI 對機會辨識、資源取得與新創流程的影響，也指出資料、平台權力與責任等制度條件會限制創業效益。",
+      "researchStructure": "從創業流程的核心活動切入，連結 AI 能力與機會、組織及制度層次，形成研究議程。",
+      "argumentNotes": "概念文章的用途是建立問題空間與命題，不宜把未實證的關係寫成已確認因果；後續研究需轉成可檢驗設計。",
+      "url": "https://doi.org/10.1177/1042258720934581"
+    },
+    {
+      "id": "paper-2026-12-04-10",
+      "date": "2026-12-04",
+      "title": "Accelerating innovation with generative AI: From idea generation to prototyping",
+      "summary": "研究討論生成式 AI 在構想、設計與原型製作中的加速效果，並提醒快速產出可能造成構想同質化、驗證不足與智慧財產風險。",
+      "researchStructure": "依創新流程階段整理生成式 AI 的能力與限制，區分發散、收斂、原型與驗證的不同任務。",
+      "argumentNotes": "可把速度與品質分開測量，並加入多樣性、顧客驗證、人工修訂與權利風險，避免以完成時間單一指標判斷創新成效。",
+      "url": "https://doi.org/10.1109/EMR.2023.3272799"
+    },
+    {
       "id": "paper-2026-11-30-1",
       "date": "2026-11-30",
       "title": "AI 代理與顧客反應",

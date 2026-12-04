@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-03T00:14:50.769Z",
+  "synced_at": "2026-12-04T00:20:41.513Z",
   "reports": [
+    {
+      "report_date": "2026-12-04",
+      "title": "Agent 進入企業身分治理：記憶、可觀測性與資安責任成為管理底座",
+      "management_summary": "1. Salesforce 將 Agent Identity、Scoped Access 與 Agent Memory 放進同一套企業基礎設施，管理焦點由「Agent 能做什麼」進一步轉向「它以誰的名義、可看什麼、記住什麼、每一步能否稽核」。\n2. OpenAI API Health Alerts 把錯誤率、提示快取命中率、速率限制與服務層降級變成可告警的營運指標；AI 服務管理開始具備事件觸發、復原通知與版本控制。\n3. OpenAI 公開對齊衡量框架，明確指出靜態評測、正式環境觀測與對抗式稽核各有盲點；企業不能用單一 benchmark 取代上線後監測與真實工作測試。\n4. Reuters 報導 AI 輔助攻擊壓縮修補時窗並引發責任歸屬爭議；NSA 同步要求立即加速後量子密碼遷移。管理者應把事故責任、加密依賴清冊與供應商遷移能力放到同一治理層。",
+      "major_developments": "## 1. Salesforce 推出 Agent Identity 與 Agent Memory\n發生什麼：Salesforce 於 2026-12-03宣布 Agent Identity 與 Agent Memory。Agent 可有獨立身分，管理者以 Scoped Access 限定其代表員工可存取與執行的範圍；Agent Memory 以知識圖譜、共享且受治理的記憶整合客戶資料、企業文件與互動學習。\n為何重要：共用員工帳號會讓人與 Agent 的行為難以區分；共享記憶若沒有擁有者、保留與刪除規則，也會把錯誤或敏感資訊跨 Agent 擴散。\n已確認與限制：Memory、Intelligent Context、Catalog 與 Context Assembly 已正式提供；第三方 Agent 代表員工使用 Agent Identity／Scoped Access 預計 12 月 8 日正式提供，組織層級 Headless Toolkit 預計 2027 年初。功能、效益與預期成長數字來自 Salesforce 官方，尚非獨立成效證明。\n原始網址（2026-12-03）：https://www.salesforce.com/news/stories/agent-identity-business-context/\n視覺參考：Salesforce 官方主視覺；管理版可改繪為「人員—Agent 身分—權限範圍—記憶—稽核事件」。\n\n## 2. OpenAI API Health Alerts：LLM 服務開始具備營運告警\n發生什麼：OpenAI 於 2026-12-03發布 API Health Alerts，可監測錯誤率、提示快取命中率、接近速率限制與服務層降級，透過電子郵件或 webhook 發出觸發與復原通知，亦可用 Admin API 管理規則。\n為何重要：企業可把模型供應商指標接進既有事件流程，辨認是應用程式錯誤、容量限制、快取失效或服務層降級，避免只在使用者抱怨後才處理。\n已確認與限制：通知細節需以組織 Admin API key 回取，保存期限為 30 天；測試 webhook 的範例 ID 不能證明回取流程成功。規則額度與 webhook 資格依組織方案而異。\n原始網址（2026-12-03）：https://developers.openai.com/api/docs/guides/health-alerts\n視覺參考：官方文件的「觸發／復原 webhook—回取通知—事件系統」流程。\n\n## 3. OpenAI 公開三層對齊衡量框架\n發生什麼：OpenAI 於 2026-12-03說明三類證據：已知風險的靜態評測、訓練與正式環境中的行為觀測，以及用稽核 Agent 進行對抗式測試。\n為何重要：三種方法回答不同問題。靜態評測可追蹤回歸，但可能被模型辨識；正式環境觀測較真實，卻可能漏掉罕見或嚴重失敗；對抗稽核能找新型態失敗，但找到案例不代表正式環境發生頻率。\n已確認與限制：這是 OpenAI 公開的方法與自述案例，不是第三方認證。企業應移植其「多種證據互補」原則，不應直接把供應商評測視為自身場域安全證明。\n原始網址（2026-12-03）：https://openai.com/index/how-we-measure-alignment/\n視覺參考：官方三種方法的優勢／限制表；企業版可加上自身任務、監控與具名核准欄位。\n\n## 4. AI 資安責任與後量子密碼遷移同時升高\n發生什麼：Reuters 於 2026-12-03報導，AI 輔助攻擊曾在數週內危及超過 100 家公司的網站，企業領導人對模型開發者、部署者與遭入侵企業應如何分擔損失責任意見分歧；UPS 執行長指出過去七天的修補週期如今已太久。NSA 於 12 月 2 日要求立即加速後量子密碼遷移，盤點公鑰、數位簽章、韌體驗證與硬體信任根。\n為何重要：事故速度、責任契約與長期加密替換已成為同一管理問題；尤其設備韌體與硬體信任根可能在生命週期內難以更換。\n已確認與限制：Reuters 所述責任歸屬仍是法律與管理爭議，非統一判例；NSA 指引針對美國國家安全系統，但其依賴清冊、採購要求與密碼敏捷性做法可作企業風險參考。這不代表現行加密已普遍失效。\n原始網址（2026-12-03）：https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/\n官方指引（2026-12-02）：https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\n視覺參考：Reuters NEXT 現場圖；管理版可改繪「偵測—修補—責任—密碼遷移」風險時序。",
+      "enterprise_applications": "【資訊治理／資安／權限｜成熟度：值得規劃 POC】工作問題：Agent 借用員工帳號、跨系統行動與共享記憶後，身分、授權與責任無法區分。可落地情境：為每個 Agent 建立獨立身分、acting_for、資源與工具 scope、記憶擁有者、保留期限、核准與撤銷。導入前提／資料：Agent 清冊、IAM／IdP、角色、工具、資料分類、記憶來源、稽核事件與人工核准。主要風險：權限繼承過大、記憶污染、跨使用者洩漏、孤兒 Agent、供應商綁定。建議行動：選一個非敏感工作區做最小權限 POC，演練拒絕、撤銷與人／Agent 行為區分。\n\n【財務與營運／AgentOps｜成熟度：可立即試作】工作問題：模型錯誤、快取失效、速率限制與服務層降級只有工程人員零散發現。可落地情境：將 API Health Alerts 接進既有事件系統，按專案、模型與服務層分流並連結業務影響。導入前提／資料：請求量、錯誤率、快取命中、速率限制、服務層、成本、SLO、事件責任人與 webhook 去重鍵。主要風險：告警疲勞、彙總遮蔽局部異常、Admin key 管理不當、30 天後證據遺失。建議行動：建立一條受控規則，驗證觸發、簽章、回取、去重、復原與證據留存。\n\n【知識管理／RAG｜成熟度：值得規劃 POC】工作問題：共享記憶把不同 Agent 的學習混在一起，錯誤、過期偏好或敏感內容可能擴散。可落地情境：記憶寫入前標記權威來源、擁有者、適用對象、信心、有效期與刪除條件；讀取時依身分與任務組裝最小脈絡。導入前提／資料：來源文件、互動紀錄、權限、資料保留、版本與更正紀錄。主要風險：記憶污染、過度個人化、無法刪除、資料血緣中斷。建議行動：把 20 筆代表性記憶做寫入／更正／到期／跨角色拒絕測試。\n\n【策略與經營決策／資安｜成熟度：可立即試作】工作問題：企業不清楚哪些長期資料、韌體簽章與設備依賴難以替換的密碼。可落地情境：更新 Crypto Bill of Materials，新增資料保密年限、韌體／硬體信任根、供應商 PQC 準備度與替換窗口。導入前提／資料：系統、演算法、金鑰／憑證、韌體、設備生命週期、供應商與採購契約。主要風險：把指引誤讀成現行加密已失效、相容性與效能未測、設備無法更新。建議行動：優先盤點前 20 個長期敏感或難替換資產，不在未測前修改正式環境。",
+      "trend_analysis": "趨勢一｜Agent 的「身分、記憶、觀測」正在成為共同控制面。【事實】Salesforce 將獨立身分、Scoped Access 與共享記憶產品化；OpenAI 將錯誤、快取、速率限制與服務層降級做成可管理告警。【推論】未來 3～12 個月，企業 AI 平台預算會由模型授權擴大到 IAM、記憶治理與 LLMOps。相較前次新增：12 月 3 日聚焦業務語意與主動營運，今天新增「誰在行動、代表誰、記住什麼、服務是否健康」的可執行控制。\n\n趨勢二｜AI 安全證據由一次性分數轉向生命週期組合。【事實】OpenAI 明確列出靜態評測、正式環境觀測與對抗稽核的互補與限制。【推論】企業採購與發布關卡會要求自身任務評測、上線監測、罕見失敗測試與具名核准，不再接受單一 benchmark。\n\n趨勢三｜資安責任、修補速度與密碼遷移會一起進入董事會風險表。【事實】Reuters 顯示 AI 輔助攻擊壓縮修補時窗並引發責任爭議；NSA 要求立即盤點並遷移量子脆弱依賴。【推論】未來契約將更重視事故證據、責任分配、供應商修補 SLA 與密碼敏捷性。相較前次新增：早期 PQC 風險訊號今天轉成具體盤點、採購與設備遷移指引。",
+      "rosa_applications": "1. Agent 平台／企業輔導：把 Agent／Skill 規格新增 agent_id、acting_for、scope、memory_owner、source_authority、retention、audit_event、approval_required，先套用一個非敏感 POC。\n2. 戰情室／AI FDE：建立 API 健康告警最小流程，將錯誤率、快取命中、速率限制、服務層降級連到業務影響、責任人、冪等事件與復原證據。\n3. 製造業／設備顧問：把韌體簽章、硬體信任根、設備生命週期與供應商 PQC 準備度納入資安盤點，避免只看伺服器 TLS。",
+      "social_candidate": "主標題：🪪 Agent 不是員工的影子帳號：企業要先給它身分、權限與記憶邊界\n🪪 每個 Agent 要有獨立身分，能分辨人員與 Agent 的動作。\n🔐 權限只限任務所需，不能超過被代表者，也要能撤銷。\n🧠 記憶要有來源、擁有者、適用對象、有效期與刪除規則。\n📈 錯誤率、快取、速率限制與服務層降級都應接進事件管理。\n🧾 真正可治理的 Agent，必須能回答「誰做的、依據什麼、如何停止與復原」。",
+      "youtube_highlight": "Kelly Tsai：過去 24 小時未找到可可靠核對的新 AI／Agent／LLM 影片。近期推薦《AI Agent要跑在哪？AI寫完網站該怎麼部署？從零教你如何讓AI工具正式上線！》https://www.youtube.com/watch?v=ed3Qcvg5_zI 。今天值得看：用部署視角檢查執行環境、監控、權限與責任邊界。\n近期實作補充：《壹加壹的令完全不會寫程式，卻靠AI花半年做出產品》https://www.youtube.com/watch?v=ax7OCaTXO4c 。今天值得看：把「做得出來」進一步追問為身分、記憶、事件與上線責任。\nOpenAI 官方：《Evals in Action: From Frontier Research to Production Applications》https://www.youtube.com/watch?v=YEaKXjHENyQ 。今天值得看：對照靜態評測、正式環境證據與上線後監測的分工。",
+      "today_actions": "1. 今天更新一份 Agent／Skill 規格，新增獨立身分、代表對象、工具與資料 scope、記憶擁有者、保留／刪除、核准、撤銷與稽核事件。\n2. 建立一條 API Health Alert POC，完成 webhook 簽章、事件去重、通知回取、觸發／復原與 30 天後的證據留存設計。\n3. 對前 20 個長期敏感或難替換資產補上韌體簽章、硬體信任根、設備生命週期、供應商 PQC 準備度與替換窗口。",
+      "top_keywords": "Agent Identity,Agent Memory,Scoped Access,LLMOps,Health Alerts,Alignment Evals,AI Cyber Liability,Post-Quantum Cryptography",
+      "companies_models": "Salesforce,Agentforce,OpenAI,Reuters,NSA,CISA,ONCD",
+      "management_domains": "策略與經營決策,財務與營運,知識管理／RAG,專案／FDE／顧問交付,製造／設備／Physical AI,資訊治理／資安／權限",
+      "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
+      "one_sentence_takeaway": "企業 Agent 的下一階段不是再多一項能力，而是讓每個動作都有身分、最小權限、受治理記憶、健康訊號與可追溯責任。",
+      "source_status": "已查證：Salesforce 官方（2026-12-03）https://www.salesforce.com/news/stories/agent-identity-business-context/；OpenAI API 官方文件（2026-12-03）https://developers.openai.com/api/docs/guides/health-alerts；OpenAI 對齊衡量（2026-12-03）https://openai.com/index/how-we-measure-alignment/；Reuters（2026-12-03）https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/；NSA（2026-12-02）https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/。Salesforce 功能與效益屬廠商公告；法律責任仍未形成一致判例。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-04T08:00:00+08:00"
+    },
     {
       "report_date": "2026-12-03",
       "title": "Agent 從模型能力競賽轉向資料脈絡、營運控制與成果責任",
@@ -18,7 +38,7 @@
       "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
       "one_sentence_takeaway": "今天的管理訊號不是 Agent 又多會一項功能，而是資料脈絡、營運權限與成果責任正被做成可重複使用的企業基礎設施。",
       "source_status": "已查證：AWS 官方 https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/（2026-12-02）；AWS 官方 https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/（2026-12-02）；Accenture 官方 https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide（2026-12-02）；FINMA 官方 https://www.finma.ch/en/news/2026/12/20261202-mm-risikomonitor/（2026-12-02）。廠商效益與客戶案例均明確標示為自述或尚待驗證。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-03T08:00:00+08:00"
     },
     {
@@ -1588,12 +1608,12 @@
       "trend_key": "agent_observability_execution_provenance",
       "trend_name": "Agent Observability 與 Execution Provenance",
       "category": "資訊治理／資安／AgentOps",
-      "signal": "極高｜AWS Ops Agent 於 2026-12-02 將程式變更風險、事故應變、跨雲可觀測與 Runbook 處置放入同一主動營運方向；效益數據屬廠商／客戶自述。",
+      "signal": "極高｜OpenAI 於 2026-12-03推出 API Health Alerts，可監測錯誤率、提示快取命中、速率限制與服務層降級，並以 webhook 傳送觸發／復原事件；通知回取保留 30 天。",
       "first_seen": "2026-09-27",
-      "last_seen": "2026-12-03",
-      "status": "由事後 Trace 與回應時效，延伸至變更前風險判斷、事件中核准執行、事故後證據與復原。",
-      "management_implication": "企業應以獨立 Agent 身分串接變更差異、拓樸、觀測、Runbook、人工核准、冪等、停止與復原；用故障注入量測 Detect-to-Review、Review-to-Action 與 Recovery。",
-      "related_reports": "2026-09-27,2026-09-28,2026-10-28,2026-10-30,2026-12-03"
+      "last_seen": "2026-12-04",
+      "status": "由事後 Trace 與變更風險，延伸至模型供應服務健康、版本化告警規則、事件去重與復原證據。",
+      "management_implication": "將模型／Agent 指標接進既有事件管理；保存規則版本、專案／模型／服務層、業務影響、簽章驗證、webhook-id 去重、通知回取、觸發／復原與 30 天後的必要證據。",
+      "related_reports": "2026-09-27,2026-09-28,2026-10-28,2026-10-30,2026-12-03,2026-12-04"
     },
     {
       "trend_key": "agent_workflow_control_flow",
@@ -1885,12 +1905,12 @@
       "trend_key": "ai_cryptographic_agility",
       "trend_name": "AI 能力風險推動密碼敏捷性",
       "category": "資訊治理／資安／財務風險",
-      "signal": "高｜截至 2026-11-30 晚間，沒有 AI 實驗室公開證實破解 RSA-2048；Anthropic 據報可能公布後量子密碼相關發現，但演算法、可重現性與實務影響仍未確認。",
+      "signal": "極高｜NSA 於 2026-12-02要求立即加速 PQC 遷移，明確要求盤點公鑰、數位簽章、韌體驗證與硬體信任根；這不代表現行加密已普遍失效。",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
-      "status": "由早期警示進入證據分級：RSA 災難未發生，但 AI 驅動密碼分析持續提高企業建立可替換、可回復、可演練密碼架構的必要性。",
-      "management_implication": "維護 Crypto Bill of Materials 與五級證據欄：傳聞、已確認、可重現、可實作、已部署影響；在正式證據出現前先盤點與演練，不恐慌式更換正式系統。",
-      "related_reports": "2026-11-29,2026-12-01"
+      "last_seen": "2026-12-04",
+      "status": "由傳聞與證據分級，進入具體的依賴清冊、採購要求、設備替換、密碼敏捷性與供應商準備度管理。",
+      "management_implication": "更新 Crypto Bill of Materials，依資料保密年限、韌體／硬體可替換性與外部依賴排序；把 PQC 與密碼敏捷性列入設備與供應商採購，但在相容性、效能與回復未測前不改正式環境。",
+      "related_reports": "2026-11-29,2026-12-01,2026-12-04"
     }
   ],
   "applications": [
@@ -2194,13 +2214,13 @@
     {
       "application_key": "agent_identity_delegated_access",
       "domain": "資訊治理／資安／權限／Agent 平台",
-      "use_case": "Agent Identity Card、委派存取與 System of Record 邊界",
-      "problem": "Agent 跨系統執行工作後，企業常未明確區分其獨立身分、擁有者、生命週期、委派權限、憑證期限、具名核准與正式寫回；共用人類帳號使事故無法歸責。",
-      "recommended_action": "為每個 Agent 建立 Identity Card 串接 IAM／Vault／企業 IdP；使用 EMA／ID-JAG 類短效委任，限制 OAuth Client、Grant Type、資源與工具 Scope，演練拒絕、撤銷與稽核。",
+      "use_case": "Agent Identity Card、委派存取、共享記憶與 System of Record 邊界",
+      "problem": "Agent 跨系統執行工作與共享記憶後，企業常未區分其獨立身分、被代表者、委派權限、記憶擁有者與生命週期；共用人類帳號使事故無法歸責。",
+      "recommended_action": "為每個 Agent 建立 Identity Card 串接 IAM／Vault／企業 IdP；限制資源與工具 scope，並記錄 acting_for、memory_owner、來源權威、保留／刪除、核准、撤銷與稽核事件。",
       "maturity": "可立即試作",
-      "required_data": "目錄服務、Agent 清單、擁有者、IdP issuer、OAuth Client／Grant Type、IAM 角色、MCP Server、工具 Scope、憑證期限、核准、CloudTrail／稽核、撤銷與停用",
-      "risk": "孤兒 Agent、宣告重放、issuer 或 audience 設定錯誤、權限累積、長效金鑰、跨系統動作無法歸責、Agent 登入被誤當資源授權",
-      "source_report": "2026-10-09,2026-10-28,2026-10-29,2026-11-04,2026-11-26"
+      "required_data": "Agent 清冊、擁有者、被代表者、IdP／IAM、OAuth／工具 scope、資料分類、記憶來源與擁有者、保留、核准、稽核、撤銷與停用",
+      "risk": "孤兒 Agent、權限累積、長效金鑰、記憶污染、跨使用者洩漏、Agent 登入被誤當資源授權、供應商綁定",
+      "source_report": "2026-10-09,2026-10-28,2026-10-29,2026-11-04,2026-11-26,2026-12-04"
     },
     {
       "application_key": "ai_generated_dashboard_assurance",
@@ -2579,13 +2599,24 @@
     {
       "application_key": "cryptographic_agility_inventory",
       "domain": "資訊治理／資安／財務與營運",
-      "use_case": "密碼敏捷性清冊、五級證據分級、長期資料曝險排序與遷移演練",
-      "problem": "加密傳聞出現時，企業不知道哪些系統、資料、金鑰、憑證與供應商會受影響，也容易把未確認消息直接當成事故。",
-      "recommended_action": "建立 Crypto Bill of Materials，並以傳聞、已確認、可重現、可實作、已部署影響五級證據管理；依資料保密年限 × 可替換性 × 外部依賴排序演練。",
+      "use_case": "密碼敏捷性清冊、PQC 遷移、長期資料曝險與設備替換演練",
+      "problem": "企業不知道哪些系統、長期敏感資料、數位簽章、韌體與硬體信任根依賴難以替換的密碼，也容易把新指引誤讀成現行加密已全面失效。",
+      "recommended_action": "更新 Crypto Bill of Materials，新增資料保密年限、韌體／硬體信任根、供應商 PQC 準備度、替換窗口與回復演練；依風險排序，不在未測前修改正式環境。",
       "maturity": "可立即試作",
-      "required_data": "系統與資料清冊、演算法／版本、金鑰／憑證、資料保密年限、SaaS／設備供應商、相容性、替代方案、維護窗口、測試與回復紀錄",
-      "risk": "把傳聞當事故、只換演算法未處理相容性、遺漏 SaaS／第三方、遷移造成停機或驗證失敗、清冊快速過期",
-      "source_report": "2026-11-29,2026-12-01"
+      "required_data": "系統與資料清冊、演算法／版本、金鑰／憑證、韌體簽章、硬體信任根、資料保密年限、設備生命週期、供應商、相容性、替代與回復紀錄",
+      "risk": "把指引當成已發生事故、相容性或效能未測、設備無法更新、遺漏 SaaS／第三方、遷移造成停機或驗證失敗",
+      "source_report": "2026-11-29,2026-12-01,2026-12-04"
+    },
+    {
+      "application_key": "llm_api_health_alert_incident_workflow",
+      "domain": "財務與營運／AgentOps／資訊治理",
+      "use_case": "LLM API Health Alert、Webhook 去重與業務影響事件流程",
+      "problem": "模型 API 的錯誤率、快取命中、速率限制與服務層降級分散在工程日誌，管理者無法及時判斷業務影響、責任人與復原狀態。",
+      "recommended_action": "選一個非正式專案建立受控告警；驗證簽章、先保存事件、webhook-id 去重、以 Admin API 回取通知、觸發／復原配對、30 天後的必要證據與業務 SLO。",
+      "maturity": "可立即試作",
+      "required_data": "專案／模型／服務層、請求量、錯誤率、快取命中、速率限制、告警門檻、規則版本、事件 ID、責任人、業務 SLO、復原與證據保留",
+      "risk": "告警疲勞、彙總遮蔽局部異常、Admin key 外洩、重試造成重複事件、測試 webhook 被誤當端到端成功、30 天後證據遺失",
+      "source_report": "2026-12-04"
     }
   ]
 }
