@@ -1,6 +1,33 @@
 {
   "papers": [
     {
+      "id": "paper-2026-12-08-01",
+      "date": "2026-12-08",
+      "title": "Managing with Artificial Intelligence: An Integrative Framework",
+      "summary": "這篇整合性回顧指出，管理研究常把「人使用 AI 做決策」與「人受到演算法管理」分開討論；但同一套系統往往同時影響管理者、員工、客戶與資料回饋。企業評估 AI 時，不能只看管理者效率，也要檢查被影響者的能動性、申訴、福祉與長期資料迴路。",
+      "researchStructure": "作者以高階管理期刊中的 183 篇實證研究為核心，從脈絡、能動性、互動與結果四構面比較人機協作和演算法管理，再用系統觀提出制度化、混合化、系統化與社會整合四項研究方向。這些方向是理論推演，不是已驗證的成熟度階段。",
+      "argumentNotes": "可遷移的論證方式是先呈現兩套看似分離的研究敘事，再指出它們在同一組織系統中的資料、角色與權力連結。實務上，治理表應同時列誰用 AI 管理、誰被 AI 影響、誰可覆寫與申訴，以及結果如何回饋下一輪模型與決策。",
+      "url": "https://doi.org/10.5465/annals.2022.0072"
+    },
+    {
+      "id": "paper-2026-12-08-02",
+      "date": "2026-12-08",
+      "title": "Are the Futures Computable? Knightian Uncertainty and Artificial Intelligence",
+      "summary": "這篇理論文區分可估機率的風險與 Knightian uncertainty。AI 在狀態空間、資料生成與規則相對穩定時可提供強大預測；但當新選項、制度變動、競爭者回應與模型自身行動會改寫未來時，增加資料不必然消除不確定性。",
+      "researchStructure": "作者把真正不確定性拆成行動者無知、實務不可決定、代理新穎性與競爭遞迴四個問題，再分別對應知識表徵、模型脆弱、語意意義與代理控制的限制。文章以文獻推演和案例說明建立邊界理論，沒有企業樣本或效果量。",
+      "argumentNotes": "論證先承認 AI 作為預測工具的優勢，再用開放世界的反例逐步限定適用範圍。企業 POC 可先檢查狀態空間是否已知、分布是否穩定、使用者是否會創造新選項，以及模型行動是否會改變競爭者；高不確定性情境應改量縮短試驗循環與假設可回查性。",
+      "url": "https://doi.org/10.5465/amr.2022.0237"
+    },
+    {
+      "id": "paper-2026-12-08-03",
+      "date": "2026-12-08",
+      "title": "Rethinking How We Theorize AI in Organization and Management: A Problematizing Review of Rationality and Anthropomorphism",
+      "summary": "這篇問題化回顧指出，組織研究常把 AI 描述成更理性、更客觀或像人一樣具有代理能力，卻忽略資料建構、目標委派、權力關係與組織合法性。AI 的表現像人，不等於具有人的意圖；高準確率也不自動代表決策客觀。",
+      "researchStructure": "作者從 37 篇高影響組織與管理研究中辨識 rationality 與 anthropomorphism 兩項核心假設，透過根隱喻與場域假設的問題化，提出把假設本身當作研究變項，以及明列組織邊界條件兩種理論化路徑。方法刻意少而深，不追求文獻全覆蓋。",
+      "argumentNotes": "可遷移的寫法是對 AI 客觀、理解、學習、決定、創造或自主等語句做假設稽核，補上資料來源、目標設定者、權限委派者、人工覆核與成立條件。這能避免把方便的隱喻誤寫成已被證實的因果機制。",
+      "url": "https://doi.org/10.1111/joms.13246"
+    },
+    {
       "id": "paper-2026-12-07-01",
       "date": "2026-12-07",
       "title": "The AI-Authorship Effect: Understanding Authenticity, Moral Disgust, and Consumer Responses to AI-Generated Marketing Communications",
