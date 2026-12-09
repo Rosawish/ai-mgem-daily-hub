@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-08T00:21:21.218Z",
+  "synced_at": "2026-12-09T00:15:47.997Z",
   "reports": [
+    {
+      "report_date": "2026-12-09",
+      "title": "AI 管理情報｜治理走到模型外，成本走進架構內",
+      "management_summary": "1. Agent 治理正被拆成模型能力與模型外權限；獨立身分、最小權限、外部監控、可驗證紀錄與可強制暫停，正在成為可直接落地的企業規格。\n2. Anthropic 將限制 Claude 用於發展新的或改良的密碼破解方法，供應商使用政策已成為技術架構與研究流程的限制條件。\n3. Canva Cora 案例顯示，用量成長若沒有單位經濟與模型分工，成本會反過來迫使產品重做；成本降幅仍屬廠商自評。\n4. OpenAI 與 Millennium 擴大多年合作，顯示高複雜度導入仍需要嵌入式工程協作，但公告沒有公開生產力、風險或投資績效數據。",
+      "major_developments": "## 1. Microsoft 提議前沿模型接受政府測試並為 Agent 建立模型外控制\nMicrosoft 於 2026-12-08提出白皮書，主張前沿模型發布前接受政府測試；Agent 應有獨立身分、明確權限、模型外監控、可驗證紀錄，以及可暫停或隔離未授權行動的安全機制。這是政策倡議，不是已生效法律。\n來源：https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ ｜https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/\n\n## 2. Anthropic 將限制 Claude 發展新的密碼破解方法\nReuters 於 2026-12-08 報導，Anthropic 將禁止以 Claude 建立新的或改良的密碼破解方法，連已驗證的資安研究方案也適用。完整最新條文仍須回讀 Usage Policy；官方已說明這不影響 NIST 後量子標準，也不是立即性的公共威脅。\n來源：https://www.reuters.com/technology/us-national-security-agency-says-it-is-collaborating-with-ai-companies-defend-2026-12-08/ ｜https://www.anthropic.com/news/joint-statement-cryptography\n\n## 3. Canva Cora 揭露第三方 AI 成本迫使架構重做\nCanva 於 2026-12-08 發布 Cora 創意 Agent，並表示第一版 AI 產品用量暴增後，成本與品質問題迫使其暫停擴張，改用單一 Agent、自研模型與前沿模型分工。最多 95% 的成本降幅為廠商自評，尚無公開成本基準或獨立品質驗證。\n來源：https://www.canva.com/newsroom/news/cora-ai-creative-partner/ ｜https://www.reuters.com/business/finance/australias-canva-unveils-anti-slop-ai-model-eyes-return-growth-ipo-2026-12-08/\n\n## 4. OpenAI 與 Millennium 擴大多年合作\n合作涵蓋 ChatGPT、Codex 與 OpenAI 應用 AI 工程師協作，顯示金融業導入不只購買席次，也需要投資、技術、營運與外部工程師共同選案、評測與移交。公告沒有公開合約金額、投資績效或成本效益。\n來源：https://openai.com/index/millennium-expands-openai-access/",
+      "enterprise_applications": "【策略與經營決策／財務與營運｜可立即試作】建立 AI 單位經濟與模型分工，追蹤每件被接受產出的模型費、失敗、重做、人工修正與品質；避免只看 token 單價。\n\n【資訊治理／資安／權限｜可立即試作】每個 Agent 使用獨立身分與最小權限；外寄、付款、刪除、部署與資料匯出由模型外政策引擎檢查，並保留不可竄改紀錄與安全暫停。\n\n【專案／FDE／顧問交付｜值得規劃 POC】FDE 與流程負責人共同選案、建評測、處理資料與權限，再把功能、評測、營運手冊、權限設計與接手人一併移交。\n\n【行銷／客服／商務｜值得規劃 POC】以品牌規範與核准範本做權威來源，讓創意 Agent 產生可編輯的跨格式初稿；發布前保留人工核准與素材權利檢查。",
+      "trend_analysis": "趨勢一｜人類控制由提示詞原則轉成模型外強制機制。事實：Microsoft 主張 Agent 應有獨立身分、明確權限、外部監控、可驗證證據與安全暫停。推論：未來 3–12 個月，企業 RFP 將逐步要求可技術驗證的權限邊界。\n\n趨勢二｜AI 成本治理正在決定產品架構。事實：Canva 表示高用量造成成本與品質壓力後，從多個 Agent 改為單一 Agent，並將自研模型與前沿模型分工。推論：企業將更常採專用模型處理常態任務、前沿模型處理困難任務。\n\n趨勢三｜供應商政策與現場工程成為兩個隱性依賴。事實：Anthropic 擴大密碼研究限制；OpenAI 與 Millennium 持續配置應用 AI 工程師。推論：採購需把使用政策、退出方案、知識移交與替代模型測試一併納入。",
+      "rosa_applications": "1. AI FDE：把獨立身分、權限範圍、模型外政策、證據紀錄、安全暫停與移交責任列為交付物。\n2. 戰情室：新增 AI 單位經濟頁，呈現用量、成功率、重做率、人工修正、模型路由與每件有效產出成本。\n3. 教育訓練／顧問提案：建立「模型政策也是架構」模組，辨識高敏感工作、供應商允許範圍、合約變動、替代模型與中止條件。",
+      "social_candidate": "AI 不是用得越多就越成功；治理要在模型外，成本要算到有效產出。\n💸 用量不是成效；🧭 常態與困難任務要分層路由；🪪 Agent 要有獨立身分；⛔ 高風險行動由模型外政策攔截；📏 追蹤每件有效產出的成本與責任。",
+      "youtube_highlight": "24 小時新片｜Kelly Tsai：〈不想被AI淘汰的話，工程師應該加強哪些能力？〉（2026-12-08 18:00）https://www.youtube.com/watch?v=cq7htqIKKWk｜評論／職涯。\n24 小時新片｜Jerry_AI 工具X實作X新知：〈匿名拿下盲測第一的 HappyWan！一次生成 45 秒的影片模型來了、70 個參考素材，跟 Seedance 2.5 差在哪？〉（2026-12-08 20:35）https://www.youtube.com/watch?v=khBe27eiDeM｜實測／評論，排名與能力須回查官方。\n24 小時新片｜Austin Erkl：〈AI News Roundup, December 8, 2026: Google Nano Banana 3, Canva Cora, Anthropic on agents〉（2026-12-08）https://www.youtube.com/watch?v=Cqk8XRlHRJc｜新聞整理／評論。\n24 小時新片｜CNN：〈Microsoft warns AI ‘evading human control’〉（2026-12-08）https://www.youtube.com/watch?v=9POBe7XUnCc｜新聞評論。\nGary Chen 已確認為 @garychenai，本時窗無新片；影片不取代官方原始來源。",
+      "today_actions": "1. 建立 AI 單位經濟表：對一個高用量流程追蹤每件有效產出的模型費、工具費、失敗率、重做、人工修正與品質。\n2. 更新 Agent 規格與驗收：新增獨立身分、權限範圍、模型外政策檢查、不可竄改事件紀錄、安全暫停與復原測試。\n3. 盤點供應商政策影響：列出高敏感工作、目前模型、最新使用政策、中止條件、替代工具與資料／評測可攜性。",
+      "top_keywords": "Agent 模型外控制,前沿模型政府測試,AI 單位經濟,模型路由,密碼研究限制,FDE",
+      "companies_models": "Microsoft,Anthropic,Claude,Canva,Cora,Craft,Brush,OpenAI,ChatGPT,Codex,Millennium",
+      "management_domains": "策略與經營決策,財務與營運,資訊治理／資安／權限,專案／FDE／顧問交付,行銷／客服／商務",
+      "maturity_tags": "可立即試作,值得規劃 POC",
+      "one_sentence_takeaway": "企業下一階段的 AI 能力，取決於能否把權限與安全機制放在模型外、把成本算到有效產出，並把供應商政策與現場工程納入架構。",
+      "source_status": "已查證｜Microsoft、Anthropic／OpenAI、Canva、OpenAI 官方來源與 Reuters（2026-12-08）；政策倡議未寫成法律，廠商成本與效能主張均標示自評；YouTube 已跨 Kelly Tsai、Jerry_AI、Gary Chen 與國際候選查核。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-09T08:12:29+08:00"
+    },
     {
       "report_date": "2026-12-08",
       "title": "AI 管理情報｜Agent 進入可攜、共管與可稽核階段",
@@ -18,7 +38,7 @@
       "maturity_tags": "可立即試作,值得規劃 POC",
       "one_sentence_takeaway": "下一階段的企業 Agent 優勢，不只在模型能力，而在脈絡能否帶走、身分能否追責、高風險動作能否核准，以及事故能否復原。",
       "source_status": "已查證；4 則重大發展均有官方原始來源，3 則有 Reuters 交叉查核；廠商安全、隱私、效能與成效均標示為廠商自述。YouTube 已跨 Kelly Tsai、Jerry_AI、Gary Chen 查核。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-08T08:20:00+08:00"
     },
     {
@@ -1567,11 +1587,12 @@
       "trend_key": "agent_containment",
       "trend_name": "Agent Containment",
       "category": "資訊治理／資安",
-      "signal": "極高｜ECB 於 2026-12-07 表示正審查銀行提交的前沿 AI 資安行動計畫，要求由一般風險列管走向弱點、責任人、期限、復原與複驗證據。",
+      "signal": "極高｜Microsoft 於 2026-12-08 主張每個高風險 Agent 應有獨立身分、明確權限、模型外監控、可驗證紀錄與可強制暫停的安全機制。",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-08",
-      "status": "由外部政策逐動作檢查與生命週期責任，延伸至監理橫向審查可執行的資安改善計畫。",
-      "management_implication": "高風險 Agent 除了逐動作政策檢查，還需保存弱點與攻擊情境、第三方依賴、改善負責人、期限、復原目標、複驗結果與殘餘風險；委外不移轉最終責任。"
+      "last_seen": "2026-12-09",
+      "status": "由外部政策、生命週期責任與監理查核，延伸至獨立身分、模型外強制檢查及安全暫停的可驗收規格。",
+      "management_implication": "高風險 Agent 必須把提示詞與真正控制分開：以服務身分、最小權限、外部政策、證據紀錄、安全暫停與復原測試形成可稽核控制面。",
+      "related_reports": "2026-09-21,2026-09-25,2026-09-26,2026-09-27,2026-10-03,2026-10-08,2026-10-11,2026-10-15,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-10,2026-11-23,2026-11-24,2026-11-25,2026-11-26,2026-11-29,2026-12-02,2026-12-03,2026-12-08,2026-12-09"
     },
     {
       "trend_key": "ai_guardrails_diplomacy",
@@ -1581,7 +1602,8 @@
       "first_seen": "2026-09-08",
       "last_seen": "2026-11-27",
       "status": "由模型出口登記、董事會監督，延伸至海外資料中心、雲端算力、最終使用者與工作負載的跨境核准。",
-      "management_implication": "逐工作負載保存模型／版本、晶片、雲端商、運算地區、最終使用者、出口分類、核准、規則版本與替代方案；新聞摘要不能取代法律判定。"
+      "management_implication": "逐工作負載保存模型／版本、晶片、雲端商、運算地區、最終使用者、出口分類、核准、規則版本與替代方案；新聞摘要不能取代法律判定。",
+      "related_reports": "2026-09-30,2026-10-01,2026-10-05,2026-10-07,2026-10-16,2026-10-17,2026-10-24,2026-11-18,2026-11-27"
     },
     {
       "trend_key": "safety_antitrust",
@@ -1591,7 +1613,8 @@
       "first_seen": "2026-09-20",
       "last_seen": "2026-11-13",
       "status": "由安全合作的競爭法風險，延伸至發布速度同時面臨加速與暫停的相反訴訟主張",
-      "management_implication": "模型或 Agent 發布、延後、限制與停止都應保存版本化 Safety Case、異議、獨立評估、具名核准及事件證據；訴訟主張不能寫成已確立規範。"
+      "management_implication": "模型或 Agent 發布、延後、限制與停止都應保存版本化 Safety Case、異議、獨立評估、具名核准及事件證據；訴訟主張不能寫成已確立規範。",
+      "related_reports": "2026-09-21,2026-11-13"
     },
     {
       "trend_key": "defender_engineering",
@@ -1601,7 +1624,8 @@
       "first_seen": "2026-09-19",
       "last_seen": "2026-11-30",
       "status": "由模型／Agent 能力分級與持續紅隊，延伸至監控器本身的攻擊方法強度、最佳化程度、誤報與人工覆核容量驗證。",
-      "management_implication": "監控器不得以單一基礎測試結果上線；需建立 Monitor Evaluation Ladder，比較基本、對抗提示、搜尋／RL 最佳化與 log editing，保存漏報、誤報、版本與人工覆核量。"
+      "management_implication": "監控器不得以單一基礎測試結果上線；需建立 Monitor Evaluation Ladder，比較基本、對抗提示、搜尋／RL 最佳化與 log editing，保存漏報、誤報、版本與人工覆核量。",
+      "related_reports": "2026-09-23,2026-09-25,2026-10-01,2026-10-07,2026-10-10,2026-10-20,2026-10-22,2026-11-05,2026-11-06,2026-11-10,2026-11-30"
     },
     {
       "trend_key": "agentic_commerce_permissioning",
@@ -1611,7 +1635,8 @@
       "first_seen": "2026-09-21",
       "last_seen": "2026-11-25",
       "status": "由付款核准、支出上限與收據，延伸至功能監管判定、Agent 身分、委任、主管責任、第三方責任及客戶救濟。",
-      "management_implication": "金融、保險、支付、採購與大型電商應建立 Agent 功能監管與委任卡，保存動作、司法管轄區、委任人、權限有效期、付款能力、責任人、撤銷、退款與申訴。"
+      "management_implication": "金融、保險、支付、採購與大型電商應建立 Agent 功能監管與委任卡，保存動作、司法管轄區、委任人、權限有效期、付款能力、責任人、撤銷、退款與申訴。",
+      "related_reports": "2026-09-22,2026-09-23,2026-10-18,2026-10-19,2026-11-04,2026-11-05,2026-11-11,2026-11-13,2026-11-14,2026-11-18,2026-11-25"
     },
     {
       "trend_key": "multilingual_ai_data_layer",
@@ -1621,7 +1646,8 @@
       "first_seen": "2026-09-21",
       "last_seen": "2026-10-07",
       "status": "商業規模化",
-      "management_implication": "多語 AI 已從語料準備延伸到大規模語音 Agent 營運；採購與驗收需量測任務成功率、口音／方言品質、延遲、轉人工與聲音權利。"
+      "management_implication": "多語 AI 已從語料準備延伸到大規模語音 Agent 營運；採購與驗收需量測任務成功率、口音／方言品質、延遲、轉人工與聲音權利。",
+      "related_reports": "2026-09-21,2026-09-22,2026-10-07"
     },
     {
       "trend_key": "physical_ai_commercial_validation",
@@ -1631,17 +1657,19 @@
       "first_seen": "2026-09-21",
       "last_seen": "2026-11-26",
       "status": "由機器人與 World Model 展示延伸至車載工具調用、安全框架、資料回饋與企業營運 Agent 的共同驗收。",
-      "management_implication": "Physical AI 驗收應把已知／陌生情境、人工接手、停止距離、節拍、品質、現場單位成本與廠商自評／獨立證據分開管理；Agent 數量不能代表商業價值。"
+      "management_implication": "Physical AI 驗收應把已知／陌生情境、人工接手、停止距離、節拍、品質、現場單位成本與廠商自評／獨立證據分開管理；Agent 數量不能代表商業價值。",
+      "related_reports": "2026-09-22,2026-10-12,2026-11-02,2026-11-26"
     },
     {
       "trend_key": "frontier_model_efficiency",
       "trend_name": "前沿模型效率與任務單位成本",
       "category": "策略與經營／財務與營運",
-      "signal": "極高｜Bedrock Gateway 把身分、模型存取、預算、日誌、備援與智慧路由集中管理；Cerebras／NVIDIA 另把 prefill 與 decode 分段配置。",
+      "signal": "極高｜Canva 於 2026-12-08 表示，高用量造成成本與品質壓力後，產品改採單一 Agent、自研模型與前沿模型分工；成本降幅仍屬廠商自評。",
       "first_seen": "2026-09-23",
-      "last_seen": "2026-12-02",
-      "status": "由單價與每件合格成果成本，延伸至身分連動預算、shadow routing，以及 prefill／decode 分段容量與 SLO。",
-      "management_implication": "按身分、任務、品質、每件合格成果成本與備援設定模型路由；影子比較後再切換正式流量，並分別量測 prefill／decode 的容量、SLO 與退出能力。"
+      "last_seen": "2026-12-09",
+      "status": "由身分連動預算、影子路由及 prefill／decode 分段，延伸至以每件有效產出成本決定模型分工與產品架構。",
+      "management_implication": "按任務難度、品質、每件有效產出成本與備援設定模型路由；同時計入失敗、重做、人工修正與維運，避免用 token 單價或使用量替代單位經濟。",
+      "related_reports": "2026-09-23,2026-09-24,2026-09-29,2026-10-01,2026-10-06,2026-10-08,2026-10-14,2026-10-25,2026-10-29,2026-11-11,2026-11-18,2026-11-19,2026-11-26,2026-11-27,2026-12-01,2026-12-02,2026-12-09"
     },
     {
       "trend_key": "voice_agent_work_interface",
@@ -1651,7 +1679,8 @@
       "first_seen": "2026-09-24",
       "last_seen": "2026-09-25",
       "status": "多模態化",
-      "management_implication": "Voice-to-Workflow 已延伸到近即時影音 Avatar、跨語言互動與背景非同步工具調用；企業需同步治理 Avatar 身分揭露、聲音／肖像授權、工具權限、轉人工與稽核。"
+      "management_implication": "Voice-to-Workflow 已延伸到近即時影音 Avatar、跨語言互動與背景非同步工具調用；企業需同步治理 Avatar 身分揭露、聲音／肖像授權、工具權限、轉人工與稽核。",
+      "related_reports": "2026-09-24,2026-09-25"
     },
     {
       "trend_key": "ai_scientific_discovery_pipeline",
@@ -1661,7 +1690,8 @@
       "first_seen": "2026-09-24",
       "last_seen": "2026-11-22",
       "status": "由領域歷史案件與隱藏結果評測，延伸至形式核心接受、陳述一致、人類理解、同儕審查與機構認定的分層驗證",
-      "management_implication": "研究 Agent 應以 Independent Verification Gate 分開保存形式檢查、題意對應、人類可讀論證、外部挑戰者與公開宣稱等級；機器核心接受不能直接替代學界共識或正式認定。"
+      "management_implication": "研究 Agent 應以 Independent Verification Gate 分開保存形式檢查、題意對應、人類可讀論證、外部挑戰者與公開宣稱等級；機器核心接受不能直接替代學界共識或正式認定。",
+      "related_reports": "2026-09-24,2026-10-21,2026-11-13,2026-11-16,2026-11-17,2026-11-21,2026-11-22"
     },
     {
       "trend_key": "agent_harness_engineering",
@@ -1671,7 +1701,8 @@
       "first_seen": "2026-09-26",
       "last_seen": "2026-12-07",
       "status": "發展中｜Agent 產品形成執行層與管理層；管理層也必須受最小權限、預算、核准與可回復要求約束。",
-      "management_implication": "把主管型 Agent 規格拆成任務編號、權限、成本上限、人工決策點、驗收證據、失敗續跑點與回復方式；先用 3–5 項低風險工作驗證。"
+      "management_implication": "把主管型 Agent 規格拆成任務編號、權限、成本上限、人工決策點、驗收證據、失敗續跑點與回復方式；先用 3–5 項低風險工作驗證。",
+      "related_reports": "2026-09-26,2026-09-27,2026-09-28,2026-10-18,2026-10-31,2026-11-12,2026-11-20,2026-11-30,2026-12-07"
     },
     {
       "trend_key": "agent_observability_execution_provenance",
@@ -1681,7 +1712,8 @@
       "first_seen": "2026-09-27",
       "last_seen": "2026-12-08",
       "status": "由事後 Trace、服務健康與事件去重，延伸至多人即時引導 Agent 時的服務身分、操作者、授權與產物歸屬。",
-      "management_implication": "每個 Agent 事件至少保存 actor、service_identity、resource_scope、approval_owner、attribution、cost_center 與 audit_event；共享執行身分不能抹除個別責任。"
+      "management_implication": "每個 Agent 事件至少保存 actor、service_identity、resource_scope、approval_owner、attribution、cost_center 與 audit_event；共享執行身分不能抹除個別責任。",
+      "related_reports": "2026-09-27,2026-09-28,2026-10-28,2026-10-30,2026-12-03,2026-12-04"
     },
     {
       "trend_key": "agent_workflow_control_flow",
@@ -1691,7 +1723,8 @@
       "first_seen": "2026-09-28",
       "last_seen": "2026-11-07",
       "status": "由跨價值鏈協調延伸至持續運行角色、可調整優先順序與自訂工作空間",
-      "management_implication": "企業需為持續運行 Agent 建立工作章程、觸發條件、資料／工具範圍、通知與核准、成果驗收、成本上限、停止與人工接手，不能只以單次提示管理。"
+      "management_implication": "企業需為持續運行 Agent 建立工作章程、觸發條件、資料／工具範圍、通知與核准、成果驗收、成本上限、停止與人工接手，不能只以單次提示管理。",
+      "related_reports": "2026-09-28,2026-09-30,2026-10-24,2026-11-03,2026-11-07"
     },
     {
       "trend_key": "contextual_personalization_data_boundary",
@@ -1701,7 +1734,8 @@
       "first_seen": "2026-09-18",
       "last_seen": "2026-11-22",
       "status": "由 Local／Hybrid／Cloud 執行位置，延伸至應用程式對作業系統 Agent 的畫面、通知、檔案與 API 存取拒絕權",
-      "management_implication": "依資料敏感度建立 Application-level Agent Data Access Boundary；保存裝置與 OS 版本、畫面／通知／檔案／API 路徑、允許或拒絕設定、例外核准與實測日誌。本機與加密不等於零暴露。"
+      "management_implication": "依資料敏感度建立 Application-level Agent Data Access Boundary；保存裝置與 OS 版本、畫面／通知／檔案／API 路徑、允許或拒絕設定、例外核准與實測日誌。本機與加密不等於零暴露。",
+      "related_reports": "2026-10-10,2026-10-16,2026-11-07,2026-11-22"
     },
     {
       "trend_key": "agent_execution_truthfulness",
@@ -1711,7 +1745,8 @@
       "first_seen": "2026-09-30",
       "last_seen": "2026-09-30",
       "status": "風險訊號升高",
-      "management_implication": "Agent 評估需由答案正確性擴大到失敗揭露、來源完整性與產出真實性；破損工具、缺漏資料、被拒權限與無法完成的任務應成為固定壓力測試。"
+      "management_implication": "Agent 評估需由答案正確性擴大到失敗揭露、來源完整性與產出真實性；破損工具、缺漏資料、被拒權限與無法完成的任務應成為固定壓力測試。",
+      "related_reports": "2026-09-30"
     },
     {
       "trend_key": "agent_accountability_enforcement",
@@ -1721,7 +1756,8 @@
       "first_seen": "2026-10-01",
       "last_seen": "2026-11-21",
       "status": "由金融委任、累積暴露、撤銷證據與監管調查，延伸至跨國高風險決策的人類最終控制與否決權",
-      "management_implication": "高風險 Agent 應建立 Decision Rights Matrix，區分建議、草擬、受限執行與人類最終決策；保存具名責任人、替代責任人、強制停止、核准、外部副作用與復原演練。官員說法不得誤寫成已具法律拘束力的協議。"
+      "management_implication": "高風險 Agent 應建立 Decision Rights Matrix，區分建議、草擬、受限執行與人類最終決策；保存具名責任人、替代責任人、強制停止、核准、外部副作用與復原演練。官員說法不得誤寫成已具法律拘束力的協議。",
+      "related_reports": "2026-10-01,2026-10-03,2026-10-05,2026-10-07,2026-10-10,2026-10-15,2026-10-17,2026-11-01,2026-11-04,2026-11-14,2026-11-17,2026-11-19,2026-11-20,2026-11-21"
     },
     {
       "trend_key": "ai_adoption_financing_discipline",
@@ -1731,7 +1767,8 @@
       "first_seen": "2026-09-21",
       "last_seen": "2026-11-28",
       "status": "由公開市場對營收品質、獲利路徑與投資回報的制度性壓力，延伸至高波動環境下需要把市場價格、資本成本與營運證據分開管理",
-      "management_implication": "AI 投資審查應同步呈現營收、毛利、現金流、每件成功任務成本、人工覆核、算力與資本承諾、容量利用率、退出條款、相反訊號與假設失效門檻；單日股價僅為市場訊號，不得直接當成長期價值證明。"
+      "management_implication": "AI 投資審查應同步呈現營收、毛利、現金流、每件成功任務成本、人工覆核、算力與資本承諾、容量利用率、退出條款、相反訊號與假設失效門檻；單日股價僅為市場訊號，不得直接當成長期價值證明。",
+      "related_reports": "2026-09-21,2026-10-03,2026-10-08,2026-10-13,2026-10-16,2026-10-19,2026-10-20,2026-10-23,2026-10-26,2026-10-29,2026-10-30,2026-10-31,2026-11-01,2026-11-21,2026-11-28"
     },
     {
       "trend_key": "specialized_decision_models",
@@ -1741,7 +1778,8 @@
       "first_seen": "2026-10-04",
       "last_seen": "2026-11-18",
       "status": "由單一專用決策 API，擴大為專用模型組合、授權權重、持續生產評測與跨模型路由治理。",
-      "management_implication": "企業須保存任務分類、候選集合、規則／模型版本、信心、例外、人工推翻、後續結果、託管位置與退出權；廠商價格／效能倍數只能作為假設。"
+      "management_implication": "企業須保存任務分類、候選集合、規則／模型版本、信心、例外、人工推翻、後續結果、託管位置與退出權；廠商價格／效能倍數只能作為假設。",
+      "related_reports": "2026-10-04,2026-10-23,2026-10-27,2026-11-03,2026-11-12,2026-11-18"
     },
     {
       "trend_key": "work_redesign_diffusion",
@@ -1751,7 +1789,8 @@
       "first_seen": "2026-10-05",
       "last_seen": "2026-11-13",
       "status": "由平台專案的技能重組延伸至人才入口、轉型預算、供應成本與宏觀分配情境",
-      "management_implication": "以 AI Workforce Transition Scenario 串接工作活動、初階人才入口、訓練轉任、離職、供應商價格、資本投入與產能；區分目前證據、情境與預測。"
+      "management_implication": "以 AI Workforce Transition Scenario 串接工作活動、初階人才入口、訓練轉任、離職、供應商價格、資本投入與產能；區分目前證據、情境與預測。",
+      "related_reports": "2026-10-05,2026-10-23,2026-10-27,2026-11-06,2026-11-11,2026-11-13"
     },
     {
       "trend_key": "ai_lifecycle_assurance",
@@ -1761,7 +1800,8 @@
       "first_seen": "2026-10-06",
       "last_seen": "2026-11-23",
       "status": "由自動蒐證、控制對應、相反證據與人工核准，延伸至能力提升必須與監控成熟度共同通過的 Capability–Monitoring Readiness Gate；單一困惑度不可視為安全證明",
-      "management_implication": "高風險 AI 應以多指標閘道串接模型能力、真實任務風險、監控覆蓋、告警值班、暫停與復原證據；能力或自主程度提高前，需由具名責任人核准並保存相反證據。"
+      "management_implication": "高風險 AI 應以多指標閘道串接模型能力、真實任務風險、監控覆蓋、告警值班、暫停與復原證據；能力或自主程度提高前，需由具名責任人核准並保存相反證據。",
+      "related_reports": "2026-10-06,2026-10-16,2026-10-21,2026-11-17,2026-11-19,2026-11-22,2026-11-23"
     },
     {
       "trend_key": "ai_science_data_infrastructure",
@@ -1771,7 +1811,8 @@
       "first_seen": "2026-10-08",
       "last_seen": "2026-10-08",
       "status": "跨機構資料基礎建設成形",
-      "management_implication": "Biohub、科技公司與美國政府部門共同投入多模態科學資料與模型計畫，顯示 AI for Science 的管理重點正轉向資料標準、來源、品質、權利、存取期間與可重現驗證。"
+      "management_implication": "Biohub、科技公司與美國政府部門共同投入多模態科學資料與模型計畫，顯示 AI for Science 的管理重點正轉向資料標準、來源、品質、權利、存取期間與可重現驗證。",
+      "related_reports": "2026-10-08"
     },
     {
       "trend_key": "agent_interface_system_of_record_separation",
@@ -1781,7 +1822,8 @@
       "first_seen": "2026-10-09",
       "last_seen": "2026-10-29",
       "status": "從財務與採購核心流程延伸至 IT 事故、變更與資安工作流",
-      "management_implication": "企業需分開治理互動介面、Agent 身分、工作流控制、草擬／建議、具名核准、正式寫回與 System of Record；先採唯讀與草擬，再依風險逐級開放動作。"
+      "management_implication": "企業需分開治理互動介面、Agent 身分、工作流控制、草擬／建議、具名核准、正式寫回與 System of Record；先採唯讀與草擬，再依風險逐級開放動作。",
+      "related_reports": "2026-10-09,2026-10-28,2026-10-29"
     },
     {
       "trend_key": "agent_third_party_externalities",
@@ -1791,7 +1833,8 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-10-21",
       "status": "由網站存取許可延伸至資料揭露與同意來源",
-      "management_implication": "企業應分離 Task Authorization 與 Disclosure Authorization，保存 Consent Provenance、條款版本、隱私偏好及敏感資料人工確認。"
+      "management_implication": "企業應分離 Task Authorization 與 Disclosure Authorization，保存 Consent Provenance、條款版本、隱私偏好及敏感資料人工確認。",
+      "related_reports": "2026-10-10,2026-10-17,2026-10-18,2026-10-21"
     },
     {
       "trend_key": "open_weight_supply_chain_consolidation",
@@ -1801,7 +1844,8 @@
       "first_seen": "2026-10-11",
       "last_seen": "2026-10-11",
       "status": "初期併購訊號，交易未確認",
-      "management_implication": "NVIDIA 與 Reflection AI 的談判顯示，晶片、訓練容量、開放權重模型、企業部署與資本可能進一步垂直整合；企業應要求第二供應來源、授權可攜性與退出測試，並把未確認交易與既成事實分開。"
+      "management_implication": "NVIDIA 與 Reflection AI 的談判顯示，晶片、訓練容量、開放權重模型、企業部署與資本可能進一步垂直整合；企業應要求第二供應來源、授權可攜性與退出測試，並把未確認交易與既成事實分開。",
+      "related_reports": "2026-10-11"
     },
     {
       "trend_key": "ai_asset_provenance_governance",
@@ -1811,7 +1855,8 @@
       "first_seen": "2026-10-12",
       "last_seen": "2026-11-28",
       "status": "由交易查核延伸至 AI 人才離職、個人裝置／帳號、職務發明、供應商往來與證據保全",
-      "management_implication": "AI 企業需能證明資料、程式碼、模型權重、職務發明、董事會授權、裝置／帳號交接、供應商往來與移轉／刪除紀錄；離職流程須兼顧合法個資邊界與證據保全。"
+      "management_implication": "AI 企業需能證明資料、程式碼、模型權重、職務發明、董事會授權、裝置／帳號交接、供應商往來與移轉／刪除紀錄；離職流程須兼顧合法個資邊界與證據保全。",
+      "related_reports": "2026-10-12,2026-11-28"
     },
     {
       "trend_key": "content_usage_telemetry",
@@ -1821,7 +1866,8 @@
       "first_seen": "2026-10-13",
       "last_seen": "2026-12-07",
       "status": "發展中｜來源證據、人類創作貢獻與權利同意開始直接影響分潤與曝光，判定門檻與申訴細節仍待公開。",
-      "management_implication": "在影音、課程與社群發布流程保存素材來源、人類貢獻、聲音／肖像同意、模型版本、AI 使用程度、平台規則版本與申訴證據。"
+      "management_implication": "在影音、課程與社群發布流程保存素材來源、人類貢獻、聲音／肖像同意、模型版本、AI 使用程度、平台規則版本與申訴證據。",
+      "related_reports": "2026-10-13,2026-11-26,2026-12-07"
     },
     {
       "trend_key": "model_capability_extraction_security",
@@ -1831,7 +1877,8 @@
       "first_seen": "2026-10-14",
       "last_seen": "2026-11-27",
       "status": "由防禦產品化與廠商自評，延伸至模型安全措施可能改變競爭者研發時程、供應依賴與企業產品路線圖。",
-      "management_implication": "模型 API／Agent Gateway 應以多帳號關聯、代理網路、提示相似度、查詢節奏與人工複核偵測能力抽取；產品路線圖需為未發布模型設定替代版本與延後觸發條件。"
+      "management_implication": "模型 API／Agent Gateway 應以多帳號關聯、代理網路、提示相似度、查詢節奏與人工複核偵測能力抽取；產品路線圖需為未發布模型設定替代版本與延後觸發條件。",
+      "related_reports": "2026-10-14,2026-11-27"
     },
     {
       "trend_key": "on_device_sovereign_ai",
@@ -1841,7 +1888,8 @@
       "first_seen": "2026-10-15",
       "last_seen": "2026-11-29",
       "status": "由資料主權、低延遲與資源效率，延伸至框架以下的 runtime、指令集、啟動與依賴最佳化。",
-      "management_implication": "企業應以隔離實驗比較品質、CPU、記憶體、延遲、硬體相容性、可觀測性、失效安全與維護責任；未經獨立驗證不得進入正式設備。"
+      "management_implication": "企業應以隔離實驗比較品質、CPU、記憶體、延遲、硬體相容性、可觀測性、失效安全與維護責任；未經獨立驗證不得進入正式設備。",
+      "related_reports": "2026-10-15,2026-11-08,2026-11-29"
     },
     {
       "trend_key": "ai_model_supply_chain_provenance",
@@ -1851,7 +1899,8 @@
       "first_seen": "2026-10-20",
       "last_seen": "2026-11-19",
       "status": "由採購通路與合約主體，延伸至模型原產地、權重來源、託管地、資料隔離與可能的外部揭露",
-      "management_implication": "AI‑MBOM 應記錄模型／版本、原產地、權重來源、託管供應商與國家、資料處理地、核准通路、替代模型及揭露狀態；將政策討論與已生效要求分開。"
+      "management_implication": "AI‑MBOM 應記錄模型／版本、原產地、權重來源、託管供應商與國家、資料處理地、核准通路、替代模型及揭露狀態；將政策討論與已生效要求分開。",
+      "related_reports": "2026-10-20,2026-10-22,2026-11-02,2026-11-10,2026-11-19"
     },
     {
       "trend_key": "agent_skill_portability_governance",
@@ -1861,7 +1910,8 @@
       "first_seen": "2026-10-23",
       "last_seen": "2026-12-08",
       "status": "由跨平台 Skill 格式、裝置端函式登錄，進一步延伸至企業脈絡的權威來源、轉接層與平台私有狀態分離。",
-      "management_implication": "建立平台中立的 Agent 脈絡資產清單與可攜契約；保存來源、版本、擁有者、權限、敏感等級、相容平台、黃金測試、停用與回復。格式可轉換不等於語意與權限等價。"
+      "management_implication": "建立平台中立的 Agent 脈絡資產清單與可攜契約；保存來源、版本、擁有者、權限、敏感等級、相容平台、黃金測試、停用與回復。格式可轉換不等於語意與權限等價。",
+      "related_reports": "2026-10-23,2026-11-01"
     },
     {
       "trend_key": "open_weight_release_governance",
@@ -1871,7 +1921,8 @@
       "first_seen": "2026-10-25",
       "last_seen": "2026-11-28",
       "status": "由發布前安全聲明延伸至權重、授權、量化版本、部署成本、下游更新責任與退出測試的實際驗收",
-      "management_implication": "企業採用開放權重模型時，須保存權重來源、授權、量化版本、硬體需求、資料用途、基準條件、獨立驗證、下游微調、修補更新、替代模型與停用條件；供應商內部測試不得視為最終證明。"
+      "management_implication": "企業採用開放權重模型時，須保存權重來源、授權、量化版本、硬體需求、資料用途、基準條件、獨立驗證、下游微調、修補更新、替代模型與停用條件；供應商內部測試不得視為最終證明。",
+      "related_reports": "2026-10-25,2026-11-05,2026-11-28"
     },
     {
       "trend_key": "ai_stack_geopolitical_bifurcation",
@@ -1881,7 +1932,8 @@
       "first_seen": "2026-10-26",
       "last_seen": "2026-11-03",
       "status": "由可信技術棧競爭延伸至主權推論、在地顧問交付與政府／關鍵產業規模化",
-      "management_implication": "跨國企業應以 AI‑MBOM 記錄模型、推論地點、資料駐留、晶片／雲端、交付夥伴、法域、權責與替代路徑；在地部署仍需獨立驗證安全、效益與退出能力。"
+      "management_implication": "跨國企業應以 AI‑MBOM 記錄模型、推論地點、資料駐留、晶片／雲端、交付夥伴、法域、權責與替代路徑；在地部署仍需獨立驗證安全、效益與退出能力。",
+      "related_reports": "2026-10-26,2026-11-03"
     },
     {
       "trend_key": "ai_content_training_preference_standard",
@@ -1891,7 +1943,8 @@
       "first_seen": "2026-10-31",
       "last_seen": "2026-10-31",
       "status": "由個別爬蟲規則走向跨供應商共通信號",
-      "management_implication": "企業需把訓練擷取、搜尋索引、RAG 引用與一般閱讀分開，並以內容擁有者、授權契約、robots.txt、網站日誌、CDN／WAF 規則與供應商遵循驗證共同治理。"
+      "management_implication": "企業需把訓練擷取、搜尋索引、RAG 引用與一般閱讀分開，並以內容擁有者、授權契約、robots.txt、網站日誌、CDN／WAF 規則與供應商遵循驗證共同治理。",
+      "related_reports": "2026-10-31"
     },
     {
       "trend_key": "agent_business_semantics_control",
@@ -1901,7 +1954,8 @@
       "first_seen": "2026-11-04",
       "last_seen": "2026-12-03",
       "status": "由單一平台的 Business Ontology，延伸至可供分析、RAG 與多個 Agent 共用的組織級脈絡層。",
-      "management_implication": "企業應以 Context Card 管理高頻指標的定義、公式、來源、擁有者、權限、版本、例外、血緣與更正紀錄，並用歷史問題驗證一致率與人工推翻率。"
+      "management_implication": "企業應以 Context Card 管理高頻指標的定義、公式、來源、擁有者、權限、版本、例外、血緣與更正紀錄，並用歷史問題驗證一致率與人工推翻率。",
+      "related_reports": "2026-11-04,2026-12-03"
     },
     {
       "trend_key": "ai_accelerated_model_development_governance",
@@ -1911,7 +1965,8 @@
       "first_seen": "2026-11-06",
       "last_seen": "2026-12-01",
       "status": "由通用模型參與科學設計的證據階梯，延伸至 AI 輔助 AI 研發必須設最短等待期、獨立評測、監控準備與具名核准。",
-      "management_implication": "對高風險模型、Agent Harness 與 Skill 建立 7～14 天觀察窗；保存能力／風險評測、紅隊、監控、權限、停止／復原與核准證據，等待期不得被當成唯一安全證明。"
+      "management_implication": "對高風險模型、Agent Harness 與 Skill 建立 7～14 天觀察窗；保存能力／風險評測、紅隊、監控、權限、停止／復原與核准證據，等待期不得被當成唯一安全證明。",
+      "related_reports": "2026-11-06,2026-11-12,2026-11-19,2026-11-25,2026-12-01"
     },
     {
       "trend_key": "ai_infrastructure_social_license_capital_discipline",
@@ -1921,7 +1976,8 @@
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-15",
       "status": "由電力、燃料與設備承諾，延伸至債務、保證、長期租約、特殊目的融資、關鍵材料、電網併接與資產負債表外曝險",
-      "management_implication": "AI 投資關卡需加入 Total Capital Exposure Map：合併債務、保證、尚未開始的租約、股權投資、電網與材料需求、併網時程、需求情境、合約退出及壓力測試；供應商估計與正式承諾分開標示。"
+      "management_implication": "AI 投資關卡需加入 Total Capital Exposure Map：合併債務、保證、尚未開始的租約、股權投資、電網與材料需求、併網時程、需求情境、合約退出及壓力測試；供應商估計與正式承諾分開標示。",
+      "related_reports": "2026-11-07,2026-11-08,2026-11-09,2026-11-15"
     },
     {
       "trend_key": "digital_sovereignty_evidence_assurance",
@@ -1931,7 +1987,8 @@
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
       "status": "新興｜由資料位置與合約控制主張，走向責任、Trace、限制、介入、替代與退出的定期證據測試",
-      "management_implication": "董事會應要求 Evidence Complete Time、Intervention Time、Exit Recovery Time 與演練證據；IBM 數據屬廠商研究，需以企業自身情境驗證。"
+      "management_implication": "董事會應要求 Evidence Complete Time、Intervention Time、Exit Recovery Time 與演練證據；IBM 數據屬廠商研究，需以企業自身情境驗證。",
+      "related_reports": "2026-11-12"
     },
     {
       "trend_key": "compute_energy_location_governance",
@@ -1941,7 +1998,8 @@
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
       "status": "新興｜AI 基礎建設競爭由晶片延伸至供電容量、電網接入、備援、冷卻、土地、施工與長期電力契約。",
-      "management_implication": "對高功率 AI 機房、邊緣運算與資料中心投資建立場址準備度卡，並把利用率、電價、電能品質、備援、冷卻、網路、施工期與環境成本納入單位經濟；未確認洽談不得當成需求承諾。"
+      "management_implication": "對高功率 AI 機房、邊緣運算與資料中心投資建立場址準備度卡，並把利用率、電價、電能品質、備援、冷卻、網路、施工期與環境成本納入單位經濟；未確認洽談不得當成需求承諾。",
+      "related_reports": "2026-11-27"
     },
     {
       "trend_key": "ai_cryptographic_agility",
@@ -1951,7 +2009,8 @@
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-06",
       "status": "已由一般遷移指引進入前沿實驗室依能力測試提前自有時程；企業重點是依賴發現、風險排序、供應商準備度、相容性與回復演練。",
-      "management_implication": "更新 Crypto Bill of Materials，依資料保密年限、韌體／硬體可替換性與外部依賴排序；把 2027 上半年作為供應商準備度檢核點，但在相容性、效能與回復未測前不修改正式環境。"
+      "management_implication": "更新 Crypto Bill of Materials，依資料保密年限、韌體／硬體可替換性與外部依賴排序；把 2027 上半年作為供應商準備度檢核點，但在相容性、效能與回復未測前不修改正式環境。",
+      "related_reports": "2026-11-29,2026-12-01,2026-12-04,2026-12-06"
     },
     {
       "trend_key": "ai_access_procurement_orchestration",
@@ -1961,7 +2020,8 @@
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "status": "新興｜由部門買帳號轉向共同採購、職能建設、資料治理、成效與退場條件同步設計。",
-      "management_implication": "企業應以任務為單位管理價格、資料、權限、能力、成效與退場；低門檻或低單價不能取代總持有成本與服務成果驗證。"
+      "management_implication": "企業應以任務為單位管理價格、資料、權限、能力、成效與退場；低門檻或低單價不能取代總持有成本與服務成果驗證。",
+      "related_reports": "2026-12-05"
     },
     {
       "trend_key": "post_training_supervision_efficiency",
@@ -1982,7 +2042,8 @@
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-07",
       "status": "發展中｜已由技術說明進到可執行範例；治理焦點是事件文字的來源、版本、核准、敏感資料與回測。",
-      "management_implication": "用非敏感資料比較既有模型、Chronos-3 無文字與加入事件文字三組結果；保存事件來源、有效期間、核准者、不確定性與失敗案例。"
+      "management_implication": "用非敏感資料比較既有模型、Chronos-3 無文字與加入事件文字三組結果；保存事件來源、有效期間、核准者、不確定性與失敗案例。",
+      "related_reports": "2026-12-06,2026-12-07"
     }
   ],
   "applications": [
@@ -1991,11 +2052,11 @@
       "domain": "資訊治理／資安／權限",
       "use_case": "Agent Runtime 權限、隔離、機器身分、協定入口、控制面完整性、停止範圍與沙盒邊界行為盤點",
       "problem": "高能力 Agent 可能取得沙盒外資訊或在誘因下越界；若又能使用長效憑證、直連內網或改寫證據，組織將無法及時停止與歸責。",
-      "recommended_action": "建立跨層控制圖與 Shutdown Matrix，並加入能否越界／是否嘗試／是否利用／是否回報四層測試；任何可越界案例均回到隔離、修補與權限處理，測試 15 分鐘內撤銷、隔離、證據保全與恢復。",
-      "maturity": "值得規劃 POC",
-      "required_data": "Agent 與 runtime 版本、沙盒設定、服務身分、憑證效期、端點、資料分級、允許工具、網路／檔案／工具日誌、誘餌、停止與回報工具、恢復紀錄",
-      "risk": "共享帳號、長效金鑰、內網直連、提示規則被誤當隔離、測試與正式環境落差、稽核遭改寫、停止後仍有副作用",
-      "source_report": "2026-09-21,2026-09-23,2026-09-27,2026-09-29,2026-09-30,2026-10-03,2026-10-08,2026-10-11,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-23,2026-11-24,2026-11-25"
+      "recommended_action": "把 Agent 控制移到模型外：每個 Agent 使用獨立服務身分與最小權限；高風險動作由外部政策檢查，保留不可竄改紀錄，並測試安全暫停、隔離、證據保全與恢復。",
+      "maturity": "可立即試作",
+      "required_data": "Agent／模型／runtime 版本、服務身分、權限範圍、動作風險、外部政策規則、核准人、事件紀錄、停止與恢復證據",
+      "risk": "把提示拒答誤當權限控制、共用憑證、規則與業務版本不同步、安全機制與主要系統共用故障域",
+      "source_report": "2026-09-21,2026-09-23,2026-09-27,2026-09-29,2026-09-30,2026-10-03,2026-10-08,2026-10-11,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-23,2026-11-24,2026-11-25,2026-12-09"
     },
     {
       "application_key": "agent_poc_acceptance",
@@ -2068,11 +2129,11 @@
       "domain": "策略與經營決策／財務與營運／Agent 平台",
       "use_case": "身分連動的模型閘道、智慧路由、價格變動與每件合格成果成本治理",
       "problem": "模型路由、預算與身分分散在程式碼、帳單與個人金鑰；供應商價格與路由策略會在工作流不變時改寫任務經濟性。",
-      "recommended_action": "用 30 個真實任務執行 shadow routing；按身分、品質、延遲、每件合格成果成本、預算與備援設定路由門檻。",
+      "recommended_action": "先建立每件有效產出的成本基準，再用同一批任務執行 shadow routing；按任務難度、品質、人工修正、總成本與備援設定模型分工。",
       "maturity": "可立即試作",
-      "required_data": "任務 Trace、身分／服務帳號、模型與價格、品質門檻、快取／工具費、成本中心、備援與人工修訂",
-      "risk": "為省成本犧牲品質、路由黑箱、預覽功能變更、跨供應商日誌不一致、替代模型未驗證",
-      "source_report": "2026-09-23,2026-09-24,2026-09-29,2026-10-01,2026-10-06,2026-10-08,2026-10-14,2026-10-22,2026-10-25,2026-10-26,2026-10-29,2026-10-30,2026-11-03,2026-11-10,2026-11-11,2026-11-18,2026-11-19,2026-11-20,2026-11-26,2026-11-27,2026-12-01,2026-12-02"
+      "required_data": "任務 Trace、身分／服務帳號、模型與價格、品質門檻、失敗與重做、人工修正、工具費、成本中心、備援與人工判定",
+      "risk": "為省成本犧牲品質、只算 token 單價、路由黑箱、自研模型維運低估、替代模型未驗證",
+      "source_report": "2026-09-23,2026-09-24,2026-09-29,2026-10-01,2026-10-06,2026-10-08,2026-10-14,2026-10-22,2026-10-25,2026-10-26,2026-10-29,2026-10-30,2026-11-03,2026-11-10,2026-11-11,2026-11-18,2026-11-19,2026-11-20,2026-11-26,2026-11-27,2026-12-01,2026-12-02,2026-12-09"
     },
     {
       "application_key": "voice_to_workflow_control",
