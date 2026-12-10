@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-09T00:15:47.997Z",
+  "synced_at": "2026-12-10T00:22:00.377Z",
   "reports": [
+    {
+      "report_date": "2026-12-10",
+      "title": "AI 管理情報｜Agent 進入工作流之後，治理對象從模型擴大到身分、權限與系統成效",
+      "management_summary": "1. **企業 Agent 的競爭焦點已從單一模型，移向「工作入口＋企業資料＋跨系統連接＋治理控制」。** Google 將 Gemini agent 擴大至全球企業使用，並讓同一治理平台可選用 Gemini、Claude，後續再加入 OpenAI 模型。管理者要治理的已不是一個聊天機器人，而是一個能長時間執行、帶有企業身分並跨系統行動的工作角色。\n2. **多 Agent 已進入實體產品研發，但「局部指標變好、整體結果反而變差」是重要警訊。** OpenAI 與 Mazda 的案例顯示，Agent 能操作 CAD、網格建模與模擬工具，卻也發現改善車頭局部氣流後，整車阻力反而上升。AI 加速搜尋不代表可以省略系統層級驗證。\n3. **FDE、認證 Agent 與市集交付正在組成新的企業 AI 服務模式。** IBM 與 AWS 宣布以小型資深團隊進入客戶環境，結合核心系統改造、產業 Agent 與後量子密碼服務。這是供應商方案，尚無獨立績效證據，但反映企業導入重心正從授權席次轉向流程改造與可稽核交付。\n4. **金融監理開始把 Agent 視為可能代客執行交易、存取帳戶的行動主體。** Reuters 報導美國國會議員要求金融監理機關處理 Agent 未授權存取、錯誤交易、群聚行為與市場操縱風險。雖然這不是已通過的規則，企業仍應提前補上 Agent 身分、授權範圍與交易限額。",
+      "major_developments": "### 2.1 Google 將 Gemini agent 擴大至全球企業，加入 minis、持續雲端執行與多模型選擇\n\n**發生什麼**  \nGoogle 於 12 月 9 日宣布，Gemini agent 開始向全球不同規模的組織推出，直接進入 Google Workspace，並可連接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack、BigQuery 等工作系統。新推出的「minis」分為個人與團隊用途；團隊 mini 具有獨立 Workspace 帳號與電子郵件地址、預設不能讀取私人郵件或檔案，並由管理者設定資料範圍、最小權限與人工核准點。平台目前可由管理者加入 Claude Opus 5.5、Claude Sonnet 5.5；OpenAI 模型預計下週進入預覽。\n\n**為何重要**  \n這不是單純增加一個模型選項，而是把 Agent 變成具有企業身分、可被指派持續責任、跨多個系統協作的數位工作角色。企業架構決策因而要從「買哪個模型」改為「哪個工作入口掌握企業脈絡、誰核發 Agent 身分、不同模型如何套用同一權限與稽核規則」。\n\n**已確認事實**\n\n- Google 官方確認全球推出，支援 Web、行動裝置與 Workspace；持續雲端執行可在使用者關閉電腦後繼續任務。\n- 個人與團隊 minis 目前為預覽，官方表示將在 10 天內逐步推出；團隊 mini 有獨立身分、指定的人類負責人、Agent 登錄資料與稽核軌跡。\n- Claude 模型已可由管理者選擇；OpenAI 模型仍是「預計下週進入預覽」，不能寫成已全面可用。\n\n**限制／廠商自評**  \nGoogle 宣稱 Knowledge Catalog 可讓答案「接近 4 倍準確」、降低最多 33% 延遲與 75% token 使用量，並列舉客戶把數日工作縮短至數分鐘或隔夜完成；這些都是 Google 公布的預覽或客戶個案數據，未見一致測試基準與獨立審查。企業仍需自行測試跨來源權限、長任務中斷恢復、錯誤行動與人工核准是否真正生效。\n\n**來源與日期**\n\n- Google／Sundar Pichai，2026-12-09：<https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/>\n- Google Cloud／Thomas Kurian，2026-12-09：<https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent>\n\n**視覺參考**  \nGoogle Cloud 官方產品圖與工作流程示意：<https://storage.googleapis.com/gweb-cloudblog-publish/images/12_9_hero_slides_2.max-2500x2500.png>（若公開轉載，依 Google 圖庫規範標示來源）。\n\n### 2.2 OpenAI 與 Mazda 公布多 Agent 汽車設計案例，凸顯系統驗證比搜尋速度更重要\n\n**發生什麼**  \nOpenAI 公布與 Mazda 空氣力學及碰撞安全團隊的合作結果。FDE 先把 Mazda 的設計與模擬準則整理成 Codex skills，Astra 再操作 Siemens NX、HyperMesh、OpenFOAM 等工具，反覆修改零件、建立網格並執行模擬。案例亦使用四組、每組四個 Agent，共享設計與模擬結果來探索整車外型。\n\n**為何重要**  \n這個案例把 Agent 從知識工作帶進 Physical AI／工程研發：Agent 不只生成建議，而是操作既有工程軟體、執行可量測的模擬，再以結果決定下一輪設計。更有價值的管理訊號是，局部最佳化可能損害整體結果，因此 POC 的驗收必須同時設計局部、系統與實體三層指標。\n\n**已確認事實**\n\n- OpenAI 官方案例說明，碰撞吸能盒的候選設計在模擬中，吸收能量接近矩形基準件的兩倍，重量較低且峰值傳力相同。\n- Agent 在約 24 小時內找到車頭局部壓力損失低 12.8% 的形狀；但 Mazda 以更高擬真、整車尺度的 STAR-CCM+ 驗證後，總阻力反而增加。這是案例中已揭露的反例，不應只引用前一個好看的數字。\n- 四組 Agent 的 OpenFOAM 模擬估計某一整車設計比基準 CX-5 低 9.3% 阻力；替代模型則在 1,200 多次設計試驗後預測可降低 8%。\n\n**限制／廠商自評**  \n所有數字來自 OpenAI 官方案例，屬模擬或替代模型預測，沒有道路測試、量產、成本、法規認證或第三方重現結果。官方也明確警告 Agent 可能利用替代模型的誤差找到「看似最佳」的設計。OpenAI 頁面的 Mazda 圖像與素材另有禁止轉載或另作他用的說明，僅宜連結原頁查閱。\n\n**來源與日期**\n\n- OpenAI，2026-12-09：<https://openai.com/index/mazda-openai-automotive-design-astra/>\n\n**視覺參考**  \n原文內含碰撞模擬、整車多 Agent 協作與空氣力學圖；僅連結查閱，不重製 Mazda 素材：<https://openai.com/index/mazda-openai-automotive-design-astra/>。\n\n### 2.3 IBM 與 AWS 成立 Transformation Group，整合 FDE、產業 Agent 與後量子密碼遷移\n\n**發生什麼**  \nIBM 與 AWS 宣布成立 IBM AWS Transformation Group（IATG），由 IBM Consulting 與 AWS 工程師以 forward-deployed units 進入客戶環境，協助改造核心應用、導入可治理與稽核的產業 Agent，並處理後量子密碼遷移。IBM 表示將運用 Amazon Bedrock、AgentCore、Connect 與其 6,000 個既有 Agent／資產，建立產業專用的「IBM 認證 Agent」，後續放上 AWS Marketplace。\n\n**為何重要**  \n企業 AI 的商業模式正從「提供模型 API 或席次」往三件事合併：核心資料現代化、可稽核 Agent、貼近現場的 FDE 交付。對顧問與 FDE 團隊而言，差異化不只在提示設計，而在能否定義認證標準、建立回歸測試、處理權限與資料沿襲，並把成果留在客戶可維護的環境中。\n\n**已確認事實**\n\n- 雙方官方均於 2026-12-09發布同一合作公告。\n- 方案列出認證 Agent、核心系統改造、受監管產業營運流程及後量子密碼服務；執行單位為小型資深顧問、架構師與工程師團隊。\n- 官方聲稱 Agent 將在客戶環境內運作，支援行動監控、稽核軌跡與法規控制。\n\n**限制／廠商自評**  \n這是供應商合作與未來方案公告，不代表已形成通用認證標準；公告未揭露 Agent 認證項目、失敗率、價格、責任分界或獨立客戶成效。IBM 原文也明列未來方向可能變更。6,000 個既有資產的數量不能直接等同 6,000 個已驗證、可直接上線的產業 Agent。\n\n**來源與日期**\n\n- IBM Newsroom，2026-12-09：<https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks>\n- AWS Press Center，2026-12-09：<https://press.aboutamazon.com/aws/2026/12/ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks>\n\n**視覺參考**  \nIBM 與 AWS 官方識別圖：<https://newsroom.ibm.com/image/IBM_logo_AWS_lockup_Banner.png>。\n\n### 2.4 美國金融監理壓力升高：Agent 未授權存取與自動交易成為具體風險情境\n\n**發生什麼**  \nReuters 於 12 月 9 日報導，美國眾議員 Maxine Waters 致函金融穩定監督委員會（FSOC）與財政部長，要求說明金融監理機關如何處理 Agent 未授權存取客戶帳戶、執行有害交易、放大網路攻擊、市場操縱、閃崩與同質模型造成群聚行為的風險。\n\n**為何重要**  \n金融業的 Agent 治理不能只驗證回答是否正確。當 Agent 能登入帳戶、發出交易指令或代表客戶操作，企業需要回答「誰授權、授權多久、金額上限、如何辨識合法 Agent、誰能撤銷、異常時如何停機」。這些控制同樣適用於企業採購、付款、報價與供應鏈操作。\n\n**已確認事實**\n\n- Reuters 已查閱該封信；報導指出部分銀行難以區分客戶授權的 Agent 存取與未授權活動。\n- Waters 要求 FSOC 將 AI 工作小組重新聚焦於新興威脅，並要求監理機關說明監測與緩解措施。\n\n**限制／政策狀態**  \n這是一名國會議員的監理要求，不是已發布規則；Reuters 報導時財政部尚未回應。報導亦未公開受影響銀行、事件規模或損失數字，因此不可寫成已發生系統性金融事故。\n\n**來源與日期**\n\n- Reuters，2026-12-09：<https://www.reuters.com/world/us/democratic-lawmaker-presses-financial-regulators-step-up-ai-scrutiny-2026-12-09/>\n\n**視覺參考**  \nReuters 原文附 AI Finance 活動與金融監理人物照片；涉及 Reuters 授權，僅提供原文查閱，不另行下載或轉載。",
+      "enterprise_applications": "### 3.1 資訊治理／資安／權限：Agent 身分與跨系統行動控制\n\n- **工作問題：** Agent 長時間執行工作，並跨郵件、CRM、文件、資料庫與交易系統行動；傳統以人員帳號為中心的權限模型無法完整說明 Agent 代表誰、可做什麼。\n- **可落地情境：** 為每個團隊 Agent 建立獨立服務身分、負責人、用途、允許工具、資料範圍、交易或寄送上限、人工核准點、到期日與一鍵撤銷機制。\n- **導入前提／所需資料：** 身分與存取管理系統、工具目錄、資料分級、API 稽核紀錄、敏感行動清單、Agent 登錄資料。\n- **主要風險：** 共用人員帳號、權限隨時間擴張、跨模型切換後規則不一致、Agent 未授權代客操作、撤銷後仍有長任務繼續執行。\n- **建議行動：** 先選一個低風險跨系統流程，實測合法讀寫、未授權拒絕、重複提交去重、人工核准、撤銷與中斷恢復。\n- **成熟度：** **可立即試作**。\n\n### 3.2 製造／設備／Physical AI：以多層驗證管理模擬型 Agent\n\n- **工作問題：** 工程搜尋空間龐大，傳統人力難以測試足夠多的幾何、材料與參數組合。\n- **可落地情境：** 讓 Agent 操作既有 CAD／CAE／CFD 工具，探索零件設計、製程參數或設備配置；每次修改都保留版本、約束、模擬設定與結果。\n- **導入前提／所需資料：** 可自動化的工程工具、可重現模擬流程、基準設計、硬性約束、系統層級 KPI、可供工程師覆核的視覺與數值證據。\n- **主要風險：** 局部最佳化、替代模型誤差被 Agent 利用、模擬條件與現場不一致、智慧財產權外洩、把預測結果誤當實體驗證。\n- **建議行動：** POC 設置三級關卡：零件指標→系統模擬→實體或高擬真驗證；任何一層未通過都不得宣稱設計改善。\n- **成熟度：** **值得規劃 POC**。\n\n### 3.3 專案／FDE／顧問交付：從客製專案轉為可驗證的 Agent 規格\n\n- **工作問題：** 企業常購買平台或 Agent 範本，卻缺少現場資料整理、核心系統串接與明確驗收。\n- **可落地情境：** 由小型跨域 FDE 團隊，與流程負責人共同選定一個高價值流程，完成資料權威來源、權限、測試案例、營運監控與移交文件。\n- **導入前提／所需資料：** 流程責任人、現況基準、失敗案例、角色與權限矩陣、可重跑驗收資料、上線後責任分界。\n- **主要風險：** 「認證」只代表供應商內部標準、顧問離場後無法維護、將資產數量誤當成熟度、對單一雲端或平台過度綁定。\n- **建議行動：** 建立公開於客戶內部的認證清單：功能、拒絕行為、資料沿襲、回復、成本、責任人與再驗證日期。\n- **成熟度：** **可立即試作**。\n\n### 3.4 財務與營運：Agent 交易與付款的授權界線\n\n- **工作問題：** Agent 可從「提供建議」逐步升級到「代表使用者執行」，但現有風控常無法辨識合法 Agent 與遭濫用的自動化活動。\n- **可落地情境：** 採購詢價、費用核銷、付款建議或庫存調撥先採「起草＋人工核准」，再依金額、對象與風險等級逐步開放有限行動。\n- **導入前提／所需資料：** 授權委任、交易限額、雙人覆核、異常偵測、不可交易清單、撤銷與事件應變流程。\n- **主要風險：** 權限被冒用、提示注入引導轉帳、重複交易、模型同質化造成群聚決策、責任歸屬不清。\n- **建議行動：** 在上線前以虛構帳戶進行紅隊測試：越權、改收款人、重複付款、撤銷後執行與大量同向操作。\n- **成熟度：** **值得規劃 POC**。",
+      "trend_analysis": "### 趨勢一：企業 Agent 平台開始成為跨模型的治理層\n\n- **事實：** Google 將 Gemini agent 全球化，讓管理者在同一平台選擇 Gemini、Claude，並預告 OpenAI 模型；團隊 Agent 具有獨立企業身分、最小權限與稽核機制。\n- **推論（3–12 個月）：** 企業採購重點將從單純比較模型分數，移向比較「身分、工具、資料、稽核、成本與模型路由」能否由同一控制層管理。模型可替換性提高，但控制層與企業資料連接可能形成新的平台依賴。\n- **相較前次新增：** 前次主要訊號是模型外安全控制與 Agent 治理必要性；今天新增的是大型平台已把獨立 Agent 身分、跨模型選擇與持續雲端執行做成可用產品，而非只停留在原則提案。\n\n### 趨勢二：FDE 從知識流程擴張到工程研發，驗收瓶頸轉向高擬真模擬與實體測試\n\n- **事實：** OpenAI FDE 與 Mazda 工程師把設計準則轉成 skills，讓多 Agent 操作工程軟體並迭代模擬；同一案例證明局部模擬改善可能造成整車績效惡化。\n- **推論（3–12 個月）：** 製造業 AI 投資會增加在模擬資料、測試自動化、工程工具介面及驗證追溯，而不只是購買更強模型。真正稀缺的能力將是把設計限制與反例轉成機器可執行的驗收規格。\n- **相較前次新增：** 前次 OpenAI–Millennium 代表 FDE 深入金融知識工作；今天新增 Mazda 的 Physical AI 案例，並提供「局部最佳化失敗」的具體工程證據。\n\n### 趨勢三：監理與交付責任開始圍繞「Agent 是否被授權行動」重寫\n\n- **事實：** Reuters 報導金融監理壓力聚焦 Agent 未授權帳戶存取與交易；IBM／AWS 同時把 Agent 稽核、核心系統改造與產業 FDE 包在同一服務架構中。\n- **推論（3–12 個月）：** Agent 上線審查將逐步接近服務帳號、金融委任與自動化控制的綜合治理：每個 Agent 都要有身分、責任人、限額、紀錄、撤銷及事件處理。沒有這些控制的「自治能力」反而會成為採購否決理由。\n- **相較前次新增：** 前次重點是一般 AI 安全立法與密碼研究限制；今天新增的是金融帳戶、交易與核心營運流程的具體責任情境。",
+      "rosa_applications": "1. **把「Agent 治理欄位」變成企業輔導與戰情室的標準頁。** 新增 Agent 身分、指定負責人、代表對象、資料範圍、工具權限、敏感行動、核准點、撤銷方式與最後驗證日；可直接用在 AI FDE、知識庫與 Agent 平台專案。\n2. **把 Mazda 案例轉成製造業 POC 的驗收教材。** 重點不是宣傳 12.8% 或 9.3%，而是用「局部改善卻造成整體惡化」說明三級驗證、反例測試與工程師覆核；很適合用於主管課程、顧問提案及 Physical AI 工作坊。\n3. **建立 Rosa 版 FDE Agent 認證清單。** 不以「有多少 Agent」為賣點，改以可重跑測試、資料權威來源、拒絕行為、失敗回復、成本與客戶接手能力判定是否可交付。",
+      "social_candidate": "**社群主標題：** Agent 真正進入企業後，最重要的不是「它多聰明」，而是「它用誰的身分、能做什麼、做錯怎麼停」。\n\n- 🪪 **先有身分：** 每個團隊 Agent 都要有獨立帳號、人類負責人與明確用途。\n- 🔐 **再給最小權限：** 只開放完成任務所需的資料、工具、金額與時間範圍。\n- ✅ **敏感行動要核准：** 寄信、付款、交易、刪除或修改正式資料，應先停在人工確認點。\n- 🧪 **驗證不能只看局部 KPI：** Mazda 案例顯示局部氣流改善，整車阻力反而可能增加。\n- 🛑 **要能撤銷與復原：** Agent 被停權後，背景任務也必須停止；所有動作需可回讀、稽核與回復。",
+      "youtube_highlight": "### 24 小時查核結果與推薦\n\n| 頻道 | 正式片名 | 發布時間（臺灣） | 原始網址 | 今天值得看的理由 | 類型與揭露 |\n|---|---|---:|---|---|---|\n| Kelly Tsai | 比特幣大跌讓52萬人爆倉！量子時代來臨，我們還能防禦資安攻擊嗎？｜Kelly Tsai | 2026-12-09 20:00 | <https://www.youtube.com/watch?v=rbWtO23fOY4> | 可觀察量子／密碼風險如何被轉成大眾溝通議題，適合作為管理課程的「媒體敘事與風險查核」反例；技術與數字須回到 NIST、NSA 及原始市場資料核對。 | **評論／贊助／聯盟連結。** 影片說明含 Hostinger 折扣碼及多個加密貨幣平台推廣連結；標題中的爆倉數字不作為本報告事實來源。 |\n| Gary Chen（@garychenai） | AI 連黎曼猜想都解開了，接下來幾年你該把時間花在哪？ | 2026-12-09 17:30 | <https://www.youtube.com/watch?v=lAeB3KZljss> | 重點不應只放在「AI 解題」，而是人如何設定問題、驗證形式化證明與培養駕馭 AI 的能力。可用於人才職能討論。 | **評論／創作者詮釋。** 相關形式化證明已有外部查核訊號，但人類可讀的完整審查仍在進行；影片不可取代數學原文與同儕審查。 |\n| Jerry_AI 工具X實作X新知 | AI 寫不出好文章，卻是一流的編輯？Anthropic 工程主管 Felix 的 AI 改稿法 | 2026-12-09 22:54 | <https://www.youtube.com/shorts/IUCN-xXqewg> | 可立即套用在顧問報告與內部文件：先讓 AI 重述讀者理解、比較大綱，再由人完成第一稿，最後另開對話檢查閱讀障礙。 | **教學／評論；影片使用 AI 剪輯。** 說明欄列出 Felix Rieseberg 原文，資料整理日為 12/05。 |\n| Google Cloud Tech | What's new with the Gemini agent: live demos from Google team | 2026-12-09（YouTube 顯示日期；未取得精確臺灣時間） | <https://www.youtube.com/watch?v=-RuXtqLT0Cc> | 官方示範企業 Agent 的身分、登錄、閘道、記憶、skills 與長時間執行，可用來拆解 POC 驗收欄位，不宜只看「兩分鐘完成活動規劃」的展示效果。 | **官方示範／廠商宣稱。** 展示案例不是獨立績效測試，仍以 Google 官方文件和企業自己的測試為準。 |\n\n### 查核說明\n\n- 已依規則優先查 Kelly Tsai，並核對 Gary Chen 的正式頻道為 **@garychenai**，頻道自述為「AI 實戰／策略分享」。\n- 已查 Jerry_AI 工具X實作X新知，並另加入 Google Cloud Tech 官方技術示範；共跨四個頻道。\n- 四支皆在觀察期間內發布或由 YouTube 標示為 2026-12-09。影片只作解讀、教學或產品示範，不替代第 2 節的官方原始資料與 Reuters。",
+      "today_actions": "1. **本週建立一張 Agent 身分與授權台帳。** 先盤點現有 Agent／自動化工具的負責人、代表對象、可讀資料、可寫系統、敏感行動、核准點、到期日與撤銷方式；未填完整者不得新增正式權限。\n2. **把一個製造或流程 POC 改成三級驗收。** 同時定義局部任務指標、端到端系統指標及高擬真／實體驗證；刻意加入至少一個「局部變好但整體變差」反例測試。\n3. **更新 FDE／顧問交付規格。** 將「可重跑測試、拒絕行為、資料權威來源、異常中止、成本、移交與再驗證日期」列為交付必填；不以 Agent 數量或廠商認證名稱直接判定成熟度。",
+      "top_keywords": "企業 Agent,Agent 身分治理,多模型平台,Physical AI,FDE,金融 Agent 風險",
+      "companies_models": "Google Gemini agent,Gemini 4 Neon,Anthropic Claude Opus 5.5,Anthropic Claude Sonnet 5.5,OpenAI Astra,Mazda,IBM,AWS,Amazon Bedrock AgentCore",
+      "management_domains": "資訊治理／資安／權限,製造／設備／Physical AI,專案／FDE／顧問交付,財務與營運",
+      "maturity_tags": "可立即試作,值得規劃 POC",
+      "one_sentence_takeaway": "企業 Agent 的決勝點正從模型能力轉向可驗證的身分、權限、系統層級成效與失敗回復。",
+      "source_status": "已查證｜4 則重大發展均有官方原始資料或 Reuters；Google、OpenAI、IBM／AWS 的效益數字均標示為廠商自評、模擬或個案結果；YouTube 已跨 Kelly Tsai、Gary Chen、Jerry_AI 與 Google Cloud Tech 查核。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-10T08:18:00+08:00"
+    },
     {
       "report_date": "2026-12-09",
       "title": "AI 管理情報｜治理走到模型外，成本走進架構內",
@@ -1652,13 +1672,11 @@
     {
       "trend_key": "physical_ai_commercial_validation",
       "trend_name": "Physical AI Commercial Validation",
-      "category": "製造／Physical AI",
-      "signal": "高｜NIO 於 2026-11-25 同場發布 NWM 3.0、車載 Agent 與企業 AI 原生營運架構；效能、干預率與 Agent 規模均為廠商自評。",
+      "domain": "",
+      "signal": "極高｜OpenAI 與 Mazda 於 2026-12-09 公布多 Agent 操作 CAD／網格／CFD 的工程案例；局部壓力損失改善 12.8%，高擬真整車驗證卻顯示總阻力上升，所有效益數字均為廠商案例或模擬。",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-26",
-      "status": "由機器人與 World Model 展示延伸至車載工具調用、安全框架、資料回饋與企業營運 Agent 的共同驗收。",
-      "management_implication": "Physical AI 驗收應把已知／陌生情境、人工接手、停止距離、節拍、品質、現場單位成本與廠商自評／獨立證據分開管理；Agent 數量不能代表商業價值。",
-      "related_reports": "2026-09-22,2026-10-12,2026-11-02,2026-11-26"
+      "last_seen": "2026-12-10",
+      "management_implication": "由商業展示延伸至多 Agent 工程搜尋，並把零件指標、系統模擬與高擬真／實體驗證分層，防止局部最佳化被誤判為整體改善。"
     },
     {
       "trend_key": "frontier_model_efficiency",
@@ -1751,13 +1769,11 @@
     {
       "trend_key": "agent_accountability_enforcement",
       "trend_name": "Agent 責任與事件揭露",
-      "category": "資訊治理／法務",
-      "signal": "極高｜Reuters 於 2026-11-20 引述美國財政部長表示，美中領導人同意重大軍事 AI 行動必須有人類參與；尚未見完整共同協議文本",
+      "domain": "",
+      "signal": "極高｜Google 將企業 Agent 全球化並提供獨立身分、最小權限與核准點；Reuters 於 2026-12-09 報導金融監理壓力聚焦 Agent 未授權帳戶存取與交易。",
       "first_seen": "2026-10-01",
-      "last_seen": "2026-11-21",
-      "status": "由金融委任、累積暴露、撤銷證據與監管調查，延伸至跨國高風險決策的人類最終控制與否決權",
-      "management_implication": "高風險 Agent 應建立 Decision Rights Matrix，區分建議、草擬、受限執行與人類最終決策；保存具名責任人、替代責任人、強制停止、核准、外部副作用與復原演練。官員說法不得誤寫成已具法律拘束力的協議。",
-      "related_reports": "2026-10-01,2026-10-03,2026-10-05,2026-10-07,2026-10-10,2026-10-15,2026-10-17,2026-11-01,2026-11-04,2026-11-14,2026-11-17,2026-11-19,2026-11-20,2026-11-21"
+      "last_seen": "2026-12-10",
+      "management_implication": "由高風險決策的人類最終控制，延伸至每個 Agent 的服務身分、被代表者、限額、核准、撤銷、背景任務中止與可稽核紀錄。"
     },
     {
       "trend_key": "ai_adoption_financing_discipline",
@@ -2259,13 +2275,12 @@
     {
       "application_key": "vertical_ai_deterministic_signoff",
       "domain": "製造／設備／Physical AI／專案／FDE／研發",
-      "use_case": "領域 AI 工作流程＋確定性關卡與專家簽核",
+      "scenario": "",
       "problem": "通用模型不了解企業專有規則；即使領域模型能產生候選，也可能缺少真實歷史決策評測、階段關卡與可追溯證據。",
-      "recommended_action": "選一個可回算工程或顧問流程，建立 20～50 個歷史決策案例；只提供當時可見資料並隱藏後續結果，分別評資料重建、理由、選擇、數值預測與證據，再由確定性規則與專家簽核。",
+      "action": "將工程 POC 設為三級驗收：零件或局部指標→端到端系統模擬→高擬真或實體驗證；刻意加入至少一個局部改善但整體惡化的反例，任何一層未通過都不得宣稱改善。",
       "maturity": "值得規劃 POC",
-      "required_data": "歷史案件、當時可見資料、後續結果、專家理由、不可接受錯誤、評分規準、BOM／規格／圖面或顧問資料、Agent Trace、成本、人工推翻、版本與責任人",
-      "risk": "測試資料洩漏、歷史決策偏誤、規準偏向單一專家、回溯性分數誤當正式環境安全性、多模態漏件、人工覆核流於形式",
-      "source_report": "2026-10-01,2026-10-21,2026-11-03,2026-11-21"
+      "requirements": "",
+      "risks": ""
     },
     {
       "application_key": "ai_investment_stage_gate",
@@ -2347,13 +2362,12 @@
     {
       "application_key": "agent_identity_delegated_access",
       "domain": "資訊治理／資安／權限／Agent 平台",
-      "use_case": "Agent Identity Card、委派存取、共享記憶與 System of Record 邊界",
+      "scenario": "",
       "problem": "多人可引導同一 Agent 時，企業常未區分團隊服務身分、實際操作者、被代表者、委派權限、記憶擁有者與產物歸屬；共享帳號使事故無法歸責。",
-      "recommended_action": "為每個 Agent 建立 Identity Card 串接 IAM／Vault／企業 IdP；保存 actor、service_identity、acting_for、resource_scope、approval_owner、attribution、cost_center、memory_owner、撤銷與 audit_event。",
+      "action": "為每個團隊 Agent 建立 Identity Card，串接 IAM／Vault／企業 IdP；保存 actor、service_identity、acting_for、resource_scope、approval_owner、交易或寄送上限、到期日、撤銷與 audit_event，並驗證停權後背景任務停止。",
       "maturity": "可立即試作",
-      "required_data": "Agent 清冊、擁有者、被代表者、實際操作者、IdP／IAM、OAuth／工具 scope、資料分類、記憶來源、核准、計費、稽核、撤銷與停用",
-      "risk": "孤兒 Agent、權限累積、長效金鑰、記憶污染、跨使用者洩漏、團隊服務身分掩蓋個別責任、供應商綁定",
-      "source_report": "2026-10-09,2026-10-28,2026-10-29,2026-11-04,2026-11-26,2026-12-04,2026-12-08"
+      "requirements": "",
+      "risks": ""
     },
     {
       "application_key": "ai_generated_dashboard_assurance",
@@ -2435,13 +2449,12 @@
     {
       "application_key": "governed_agentic_ai_delivery_pod",
       "domain": "專案／FDE／顧問交付／Agent 平台",
-      "use_case": "Governed Agentic AI Delivery Pod 與產業平台交付責任",
+      "scenario": "",
       "problem": "平台、產業 Agent 資產、資料連接、治理、FDE 與維運由不同角色提供時，POC 完成後的責任、知識移轉、升級及事件處理容易落空。",
-      "recommended_action": "把一項高價值流程拆成可版本化產品核心、客戶設定、FDE 驗證與成果指標；RFP 明列權限、例外、每件成功任務成本、事件責任、知識移轉、升級與退出。",
-      "maturity": "值得規劃 POC",
-      "required_data": "任務規格、成功指標、共用核心、客戶設定、FDE／客戶角色、流程與 Agent 版本、資料與工具權限、成本、事件手冊、SLA、交接與退出清單",
-      "risk": "Accenture／Jio 合資公司尚未營運、案例不可泛化、客製後難升級、FDE 離場後無人維運、成果歸因不清、平台綁定",
-      "source_report": "2026-10-13,2026-11-11,2026-12-03"
+      "action": "以一個高價值流程建立可版本化交付：資料權威來源、功能與拒絕行為、角色與權限、可重跑測試、異常中止、每件成功任務成本、移交與再驗證日期。",
+      "maturity": "可立即試作",
+      "requirements": "",
+      "risks": ""
     },
     {
       "application_key": "model_distillation_detection",
@@ -2567,13 +2580,12 @@
     {
       "application_key": "financial_agent_delegation_controls",
       "domain": "財務與營運／資訊治理／資安／Agent 平台／法遵",
-      "use_case": "Financial Agent 功能監管與委任卡、交易速度、累積暴露、付款控制與客戶救濟",
+      "scenario": "",
       "problem": "財務、保險、支付或採購 Agent 的實際功能可能構成受監管活動；若只按技術標籤、角色或單筆金額控管，會忽略授權義務、Agent 身分、委任、責任、救濟與平行交易暴露。",
-      "recommended_action": "為每個 Agent 記錄實際功能、司法管轄區、服務對象、委任人、有效期、API scope、付款能力、主管責任、第三方責任、單筆／累積限額、具名核准、撤銷、退款與申訴；先以歷史資料回放。",
+      "action": "以虛構帳戶回放未授權登入、改收款人、重複付款、撤銷後執行與大量同向操作；逐項記錄委任人、有效期、API scope、單筆與累積限額、具名核准、撤銷、退款與申訴。",
       "maturity": "值得規劃 POC",
-      "required_data": "實際動作、司法管轄區、委任人、有效期、帳戶、OAuth scope、付款 API、交易速度、限額、受款人、同意證據、核准人、事件日誌、撤銷、退款與調查保存",
-      "risk": "監管範圍誤判、外部 Agent 身分不明、提示注入、憑證外洩、受款人替換、錯誤付款、不可逆副作用、責任互推與救濟失效",
-      "source_report": "2026-10-26,2026-11-05,2026-11-17,2026-11-20,2026-11-25"
+      "requirements": "",
+      "risks": ""
     },
     {
       "application_key": "ai_content_training_preference_register",
