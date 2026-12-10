@@ -1,6 +1,24 @@
 {
   "papers": [
     {
+      "id": "paper-2026-12-10-02",
+      "date": "2026-12-10",
+      "title": "Startup Evaluations with Generative Artificial Intelligence: An Exploratory Study on Early-Stage Investments and Survival Predictions by LLMs",
+      "summary": "研究以 171 份早期新創提案、4,617 次 LLM 評估與 900 次人類評估，比較投資判斷與存續預測。LLM 能產生具結構的篩選訊號，但績效受提示、模型與資訊時點影響，不能直接取代投資盡職調查。",
+      "researchStructure": "把新創評估拆成投資吸引力與後續存續兩類問題，透過預先註冊設計比較多個 LLM、人類基準與實際結果，並檢查提示與資訊污染風險。",
+      "argumentNotes": "作者先建立『可快速評分』不等於『可預測未來』的區別，再以多重基準與時間截點測試限制模型可推論的範圍。",
+      "url": "https://doi.org/10.1177/10422587261430320"
+    },
+    {
+      "id": "paper-2026-12-10-03",
+      "date": "2026-12-10",
+      "title": "The Janus Face of Artificial Intelligence Feedback: Deployment Versus Disclosure Effects on Employee Performance",
+      "summary": "研究區分實際部署 AI 回饋與揭露『這是 AI 回饋』的兩種效果：工具可能改善任務表現，但揭露來源也可能改變員工對回饋的接受與反應。管理者不能把技術效果與標示效果混為一談。",
+      "researchStructure": "以部署效果與揭露效果的雙路徑架構，檢驗 AI 回饋如何影響員工表現，並把來源標示視為獨立的心理與組織條件。",
+      "argumentNotes": "論述以同一項 AI 回饋可能同時帶來助益與反作用的雙面性開題，再拆分工具本身與人們知道來源後的反應，避免把觀察到的差異全部歸因於模型品質。",
+      "url": "https://doi.org/10.1002/smj.3322"
+    },
+    {
       "id": "paper-2026-12-08-01",
       "date": "2026-12-08",
       "title": "Managing with Artificial Intelligence: An Integrative Framework",
