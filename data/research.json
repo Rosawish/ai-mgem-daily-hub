@@ -1,6 +1,42 @@
 {
   "papers": [
     {
+      "id": "paper-2026-12-11-02",
+      "date": "2026-12-11",
+      "title": "Anchoring the Creative Process Within a Self-Regulated Learning Framework",
+      "summary": "本文把創意歷程放入自我調節學習框架，主張目標設定、監控、策略調整與反思評估應共同設計；創造力評量不宜只看最終作品，也要捕捉歷程中的選擇與修正。",
+      "researchStructure": "以創意評量難以解釋學習者如何改進為缺口，將前瞻、執行控制與自我反思三階段連到創意活動及相應評量方法。",
+      "argumentNotes": "文章用理論整合提出評量方向，貢獻是建立可觀察的歷程欄位；其命題仍需後續實證，不能把概念框架當成已證明的因果效果。",
+      "url": "https://doi.org/10.1007/s10648-017-9431-5"
+    },
+    {
+      "id": "paper-2026-12-11-04",
+      "date": "2026-12-11",
+      "title": "A taxonomy framework and process model to explore AI-enabled workplace inclusion",
+      "summary": "本文建立 AI 促進工作場所包容的分類與歷程模型，指出 AI 可改善資訊、參與與工作調整，也可能因資料偏誤、不可解釋與權力不對稱擴大排除。",
+      "researchStructure": "以包容結果不只取決於工具功能為缺口，整合個人、工作、團隊與組織層次，描述 AI 能力、採用歷程、治理條件與包容結果的關係。",
+      "argumentNotes": "文章的價值在於同時呈現促進與傷害路徑；屬分類與歷程建模，後續仍需用不同群體與工作情境驗證。",
+      "url": "https://doi.org/10.1016/j.jbusres.2025.115697"
+    },
+    {
+      "id": "paper-2026-12-11-10",
+      "date": "2026-12-11",
+      "title": "Security and Privacy Protection in Developing Ethical AI",
+      "summary": "混合方法研究從行銷員工角度分析安全與隱私如何影響倫理 AI 發展，指出制度、技術控制與員工實際感知須共同作用，僅有政策聲明不足。",
+      "researchStructure": "先以大樣本量化分析辨識構念關係，再以訪談補充員工如何理解安全、隱私與倫理實務，形成多層次解釋。",
+      "argumentNotes": "研究以量化關聯與質性機制互補，能支持制度設計但不能取代正式資安驗證；組織與地區情境限制外推。",
+      "url": "https://doi.org/10.1007/s10551-024-05894-7"
+    },
+    {
+      "id": "paper-2026-12-11-12",
+      "date": "2026-12-11",
+      "title": "When AI Meets Ethics: Unveiling the Impact of Firm AI Innovation on Corporate Social Responsibility",
+      "summary": "研究以企業資料檢驗 AI 創新與企業社會責任的關係，顯示技術創新可能透過資源配置、聲譽與治理機制影響 CSR，但效果受企業條件與制度環境限制。",
+      "researchStructure": "以企業 AI 創新與非財務責任結果之間缺乏系統證據為缺口，建立主效果、機制與調節關係，使用二手企業資料進行分析。",
+      "argumentNotes": "研究將 AI 創新連到治理與社會責任而非只看財務績效；觀察性企業資料仍需避免過度因果解讀。",
+      "url": "https://doi.org/10.1016/j.jbusres.2026.116115"
+    },
+    {
       "id": "paper-2026-12-10-02",
       "date": "2026-12-10",
       "title": "Startup Evaluations with Generative Artificial Intelligence: An Exploratory Study on Early-Stage Investments and Survival Predictions by LLMs",
