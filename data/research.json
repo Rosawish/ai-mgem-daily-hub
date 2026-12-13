@@ -1,6 +1,78 @@
 {
   "papers": [
     {
+      "id": "paper-2026-12-13-01",
+      "date": "2026-12-13",
+      "title": "AI Technology Adoption, Knowledge Sharing, and Manufacturing Firms’ Innovation Performance: The Moderating Effect of Absorptive Capacity",
+      "summary": "中國製造業 290 份問卷顯示，AI 採用與顯性及隱性知識分享皆呈正向關聯，兩類分享也分別連到創新績效；吸收能力只強化隱性知識分享與創新的關係。橫斷自陳設計不能證明因果，AI 對創新的剩餘直接效果也僅弱顯著。",
+      "researchStructure": "架構把 AI 採用置於前因，顯性與隱性知識分享作為雙中介，創新績效為結果，吸收能力調節後段關係。研究以 CFA、SEM、bootstrap 中介及交互作用檢驗模型。",
+      "argumentNotes": "作者先並陳 AI 加速知識整合與可能抑制經驗分享的兩面效果，再以顯性／隱性知識區分收斂缺口。可遷移之處是把文件可搜尋性與專家情境判斷分開驗收，不把 AI 採用程度直接等同創新效果。",
+      "url": "https://doi.org/10.1109/TEM.2025.3573176"
+    },
+    {
+      "id": "paper-2026-12-13-02",
+      "date": "2026-12-13",
+      "title": "Towards a Conceptual Model of AI-Mediated Knowledge Sharing Exchange of HRM Practices: Antecedents and Consequences",
+      "summary": "系統性與敘事性回顧整合個人、社會、技術與組織四層前因，說明 AI 如何透過聚合、策展、表徵、增強與配對介入 HR 知識交換。七項研究命題提供後續檢驗方向，但尚未以原始樣本驗證。",
+      "researchStructure": "研究先篩選 2010 至 2020 年文獻，再結合社會交換、知識基礎觀與 AI 媒介交換理論，形成前因、交換型態、中介機制、文化條件與員工結果的概念模型。",
+      "argumentNotes": "論述從工具採用不足以解釋持續知識交換出發，逐步加入動機、互惠、信任與制度條件。實務移用時可用四層檢查表，但不能把概念命題寫成已證實的績效效果。",
+      "url": "https://doi.org/10.1109/TEM.2022.3163117"
+    },
+    {
+      "id": "paper-2026-12-13-03",
+      "date": "2026-12-13",
+      "title": "Advancing Consumer Behavior: The Role of Artificial Intelligence Technologies and Knowledge Sharing",
+      "summary": "全球 291 份問卷的 fsQCA 分析指出，AI、消費者行為與知識分享需要以多種條件組合共同理解；AI 或知識分享單獨不足以形成一致結果。組態一致性與涵蓋率不是介入效果，也不能從橫斷集合關聯推論因果。",
+      "researchStructure": "研究把消費者取得、影響與定價，AI 網路與系統，以及顯性、隱性知識與學習納入同一架構，使用 fsQCA 檢查等效多路徑與互補條件。",
+      "argumentNotes": "作者用組態方法反駁單一路徑敘事，提醒不同條件組合可達相同結果。管理上可把顧客互動、知識學習與 AI 功能視為成套設計，但不可把涵蓋率改寫成提升百分比。",
+      "url": "https://doi.org/10.1109/TEM.2021.3083536"
+    },
+    {
+      "id": "paper-2026-12-13-04",
+      "date": "2026-12-13",
+      "title": "Robots with hearts: How in-store AI’s task types impact brand attitude and ethicality",
+      "summary": "四項隨機情境實驗合計 1,029 人，顯示讓 AI 執行感受型工作、把人員留在機械型工作，會降低品牌態度；倫理判斷與品牌規模影響部分路徑。結果來自實驗情境，不能直接外推到所有服務產業或長期營收。",
+      "researchStructure": "研究以心智知覺、道德基礎與品牌關係規範，連結 AI／人員任務配置、倫理感受與品牌態度，並以四項實驗逐步檢驗主效果、中介與品牌規模邊界。",
+      "argumentNotes": "論述把效率問題轉成顧客如何解讀企業對人的安排。可遷移到客服與門市 POC：除完成率外，同時檢查人工選擇、員工尊嚴、品牌承諾與情境真實性。",
+      "url": "https://doi.org/10.1016/j.jbusres.2025.115923"
+    },
+    {
+      "id": "paper-2026-12-13-05",
+      "date": "2026-12-13",
+      "title": "The Relationship Between AI-Adoption Intensity and Firm Innovation Performance: The Role of AI Affordances",
+      "summary": "中國 396 家企業的兩階段問卷顯示，AI 採用強度與創新績效呈正向關聯，移動、互動與自主三種可供性皆形成部分中介，資料品質也強化採用強度與可供性的關係。非實驗自陳資料仍不能排除反向因果與共同前因。",
+      "researchStructure": "模型以科技可供性理論連結採用強度、三類可行動潛能與創新績效，再以資源基礎觀把資料品質置於前段調節。分析包含 CFA、路徑、中介、潛在變項調節與製造業子樣本穩健性檢查。",
+      "argumentNotes": "作者從『採用多少』轉向『技術被轉成什麼行動能力』。企業 POC 可分開記錄覆蓋率、資料品質、互動、自主與實際結果，避免以帳號數或工具普及率代替價值證據。",
+      "url": "https://doi.org/10.1109/TEM.2025.3572042"
+    },
+    {
+      "id": "paper-2026-12-13-06",
+      "date": "2026-12-13",
+      "title": "Exploring the Impact of AI on Human Resource Management: A Case Study of Organizational Adaptation and Employee Dynamics",
+      "summary": "七家中型企業的員工與 HR 問卷把 AI HR 知覺連到招募、生產力、滿意、離職與信任，但發放 400 份卻報 429 份有效回覆，且前後百分比缺乏可重建定義。全文可作指標清單，證據品質僅宜列為低至中信度的探索性關聯。",
+      "researchStructure": "研究提出五項假說，以描述統計、相關與迴歸檢驗 AI HR 與多項自陳結果；個人回覆巢套於七家組織，卻未採多層次模型，AI 整合、順利適應與正向知覺也不是同一構念。",
+      "argumentNotes": "本篇最可遷移的不是效果數字，而是證據品質檢查：先核對樣本數、操作定義、分析層次、基準期與資料來源，再決定結論強度。效率改善不能代替公平、申訴與留任結果。",
+      "url": "https://doi.org/10.1109/TEM.2024.3457520"
+    },
+    {
+      "id": "paper-2026-12-13-07",
+      "date": "2026-12-13",
+      "title": "Generative artificial intelligence (GenAI) revolution: A deep dive into GenAI adoption",
+      "summary": "序列式混合研究先訪談 27 位 B2B 專業人士，再以 277 份問卷檢驗 GenAI 採用理由。獨特性、資訊完整與便利呈正向關聯，欺瞞性呈負向關聯；量表實際測量採用意向與感知績效，不能改寫成部署已造成客觀績效。",
+      "researchStructure": "研究以行為推理理論同時建模贊成與反對理由，並檢驗倫理領導對採用意向與感知績效關係的調節。Study 1 產生構念，Study 2 用 CFA、CB-SEM 與調節分析檢驗。",
+      "argumentNotes": "論述採『質性探索理由、量化檢驗關係』的發展式設計。管理驗收應拆分採用意向、實際使用、流程整合與業務結果，並以來源可回查率、錯誤修正時間等行為證據補足態度問卷。",
+      "url": "https://doi.org/10.1016/j.jbusres.2024.115160"
+    },
+    {
+      "id": "paper-2026-12-13-08",
+      "date": "2026-12-13",
+      "title": "AI adoption and human value within organizations",
+      "summary": "中國上市公司 2016 至 2022 年、11,551 筆公司年觀察顯示，AI 導向招募與較高勞動所得占比、較小高階團隊與一般員工薪酬差距相關；員工能力強化、長高階團隊任期弱化這些關係。固定效果、工具變項與政策差異中的差異提高證據強度，但 AI 職缺不等同實際部署。",
+      "researchStructure": "研究以資訊處理理論提出任務與決策權重新分配機制，使用公司固定效果、年乘產業固定效果、2SLS、分批政策差異中的差異及多種替代衡量檢查。",
+      "argumentNotes": "作者從職位增減轉向價值如何分配，並以員工能力與高階團隊任期設定邊界。企業評估 AI 時可同時追蹤效率、決策權、一般員工能力與價值分配，但不能把職缺詞頻當成單一系統效果。",
+      "url": "https://doi.org/10.1016/j.jbusres.2026.116041"
+    },
+    {
       "id": "paper-2026-12-11-02",
       "date": "2026-12-11",
       "title": "Anchoring the Creative Process Within a Self-Regulated Learning Framework",
