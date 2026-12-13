@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-12T00:19:16.533Z",
+  "synced_at": "2026-12-13T00:11:06.230Z",
   "reports": [
+    {
+      "report_date": "2026-12-13",
+      "title": "小模型降低訓練試錯成本，AI 科研與晶片供應鏈同步重寫管理責任",
+      "management_summary": "1. 小型開放模型正被定位為低成本實驗替身：先驗證資料與訓練方法，再決定是否擴大投資；Aleph Alpha 明示 Bienenelfe-Mini 不適合正式營運。\n2. AI 對科研的影響已從提高效率進入重新分配研究角色，人才價值轉向問題設計、證據驗證、機制解釋與適用邊界判定。\n3. AI 晶片合規不能只檢查第一層供應商，需納入實質控制人、關係企業、付款物流與最終用途。\n4. 今日沒有足夠證據支持硬湊第四則；前日 GPT-6.3 的延伸評論不當成新產品事件。",
+      "major_developments": "1. Aleph Alpha 於 2026-12-12 公開英德雙語 MoE 研究模型 Bienenelfe-Mini（119 億總參數、每 token 約啟用 6.5 億參數），提供預訓練、中期訓練、SFT、RL、蒸餾與量化版本。官方表示 FP8 約需 12GB、BF16 可於單張 A100 40GB 執行，也明示僅供研究且 Agent 配方代理效果有限。來源：https://aleph-alpha.com/en/blog/bienenelfe-mini/；https://aleph-alpha.com/en/model-documentation/\n2. Reuters 於 2026-12-12 彙整 AI 進入高階數學研究後對選題、訓練與職涯的影響；公布證明不等於同行評審完成，答案也不等於機制理解。來源：https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/\n3. Reuters 於 2026-12-12 調查 Megaspeed 關係網路，辨識至少 45 家投資公司與資料中心營運商；正式職稱、公司登記與實際控制可能不一致。司法部起訴內容屬指控，未定罪。來源：https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/；https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "enterprise_applications": "知識管理／RAG｜問題：大型模型微調成本高，難分辨改善來自資料、方法或規模。情境：繁中詞彙、拒答、RAG 引用與工具呼叫。前提：去識別資料、固定評估集、版本與升級門檻。風險：小模型結果無法外推 Agent 任務與繁中。建議：先以小型研究模型比較配方，通過門檻後才移到正式候選模型。成熟度：值得規劃 POC。\nHR／人才與職能｜問題：績效只看產出速度，忽略提問與驗證。情境：研發、製程改善、技術顧問。前提：保留問題、原始證據、反例、邊界與責任人。風險：把模型答案當證明、初階人才失去判斷訓練。建議：新增提問品質、證據驗證、反例檢查、機制解釋四項驗收。成熟度：可立即試作。\n財務與營運／資訊治理｜問題：第一層供應商文件完整，關係企業與最終用途仍可能不一致。情境：GPU、伺服器、雲端算力與跨境維修。前提：實質受益人、付款、物流、序號與出口分類。風險：只依自我聲明、把調查當定罪。建議：抽查一案，建立公司、人物、物流與付款的可回查證據圖。成熟度：可立即試作。",
+      "trend_analysis": "趨勢一｜事實：Aleph Alpha 同時公開多個訓練階段檢查點與代理模型限制。推論：未來 3–12 個月，開放模型評估將從單一排行榜轉向資料、訓練歷程、授權、硬體需求與可重現性。相較前次新增：從前沿模型長時間執行，轉向小模型如何降低方法試錯成本。\n趨勢二｜事實：Reuters 報導數學界已討論選題、培訓與早期職涯改變。推論：企業會更重視問題選擇、驗證、反例與知識移轉。相較前次新增：從是否完成長任務，延伸到完成後如何被理解與驗證。\n趨勢三｜事實：Reuters 調查顯示正式職稱、登記與實際業務控制可能不一致。推論：高階晶片與算力採購將增加實質受益人、關係企業、付款物流與最終用途的交叉查核。相較前次新增：由出口許可與所在地，進入實際控制的穿透查核。",
+      "rosa_applications": "1. 企業輔導／AI FDE：新增『小模型先證明方法』的 POC 階段，以去識別資料驗證資料配方、拒答與評估，再決定大型模型投資。\n2. 教育訓練：把 AI 研發職能拆為問題設計者、證據驗證者、機制解釋者與責任簽核者，加入反例檢查。\n3. 製造業戰情室：為 GPU、伺服器與算力供應商新增實質受益人、關係企業、付款方、收貨地、序號、最終用途與來源欄位。",
+      "social_candidate": "〈AI 開始解研究難題後，企業真正稀缺的是哪四種人？〉\n🎯 問題設計者：找到值得投入且可驗證的問題。\n🔎 證據驗證者：回到原始資料與反例，不把模型答案當結論。\n🧭 機制解釋者：說明為何成立、何時失效及能否遷移。\n✍️ 責任簽核者：對採用、風險與監測負責並留可回查紀錄。\n底線：公布證明不等於完成同行評審。",
+      "youtube_highlight": "1. Jerry_AI 工具X實作X新知｜〈2分半看最新GPT-6.3 Astra 能做哪些事，只下一個指令，就做出賽車遊戲？還能把飛機聲變成鼓機〉｜2026-12-12｜https://www.youtube.com/watch?v=nG8xIuyprVE｜中文工具導讀，適合快速理解可試作範圍；製作時間與成效為創作者自述，需回查原始作品，未查得足以確認的贊助標示。\n2. Network Technician｜〈AI Agents Daily (Dec 12, 2026): GPT-6.3 Astra's Agent Mode, 16 Agents vs 1 & the HashiCorp Breach〉｜2026-12-12｜https://www.youtube.com/watch?v=MvgB6MraN-o｜聚合評論／技術導讀，可用章節找 Agent 工程、評估、權限與祕密外洩線索；每項主張仍需回到原始來源。\n指定頻道查核：Kelly Tsai 24 小時內可見新片非 AI 主題；Gary Chen @garychenai 過去 24 小時未找到可核對的新 AI 影片。影片不替代官方與 Reuters 來源。",
+      "today_actions": "1. 選一份去識別繁中資料，在隔離環境比較兩種 SFT／拒答配方，預先設定引用正確率、拒答、幻覺與成本門檻；Agent 任務另以完整候選模型驗證。\n2. 在一個研發專案新增問題品質、原始證據、反例檢查、機制解釋與人工責任人欄位，抽查一項 AI 產出能否完整回讀。\n3. 對一筆 GPU／伺服器／算力採購核對實質受益人、關係企業、付款方、收貨地、序號與最終用途；不一致時先暫停高風險動作並交由法務／合規複核。",
+      "top_keywords": "Bienenelfe-Mini,開放模型,代理模型,AI 科研,研究驗證,AI 晶片,供應商穿透,出口管制",
+      "companies_models": "Aleph Alpha,Bienenelfe-Mini,OpenAI,Anthropic Claude,Nvidia,Megaspeed",
+      "management_domains": "知識管理／RAG,HR／人才與職能,財務與營運,資訊治理／資安／權限,製造／設備／Physical AI,策略與經營決策",
+      "maturity_tags": "可立即試作,值得規劃 POC",
+      "one_sentence_takeaway": "AI 能力越接近研究與長任務，企業越需要用小規模實驗降低投資不確定性，並把驗證責任與供應鏈實質控制查核制度化。",
+      "source_status": "已查核｜Aleph Alpha 官方文章與模型文件；Reuters 數學專題及 Megaspeed 調查；美國司法部追加起訴說明。廠商基準為自評，司法內容為指控；YouTube 僅作導讀，不替代原始來源。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-13T08:04:18+08:00"
+    },
     {
       "report_date": "2026-12-12",
       "title": "GPT-6.3 把 Agent 工作拉到 24 小時：企業需同步升級權限、資安與供應鏈治理",
@@ -1867,12 +1887,12 @@
       "trend_key": "ai_science_data_infrastructure",
       "trend_name": "AI-ready Science Data Infrastructure",
       "category": "研發／知識管理／資料治理",
-      "signal": "高｜AlphaFold Kinome 於 2026-12-10 把逾 1.5 億筆跨六種生物的激酶訊號預測整合至公開資料庫，並提供原始分數與五級信心；論文仍為預印本且採非商業授權。",
+      "signal": "高｜AI 已進入高階數學問題與研究訓練討論；公布答案或證明仍需同儕審查、機制理解與適用邊界",
       "first_seen": "2026-10-08",
-      "last_seen": "2026-12-11",
-      "status": "由跨機構多模態資料基礎建設，延伸至大規模科學預測資料庫、信心分級、棄答、局部實驗支持與商用授權邊界。",
-      "management_implication": "AI for Science 資料基礎應同時管理來源、版本、信心、實驗支持、適用物種、存取與授權；公開可查不等於可直接商用。",
-      "related_reports": "2026-10-08,2026-12-11"
+      "last_seen": "2026-12-13",
+      "status": "由大規模科學預測資料庫，延伸至問題設計、證據驗證、機制解釋與人才訓練",
+      "management_implication": "AI for Science 不只管理資料來源、版本、信心與授權，也需保存人類問題設計、反例、內部重建、外部審查與責任簽核。",
+      "related_reports": "2026-10-08,2026-12-11,2026-12-13"
     },
     {
       "trend_key": "agent_interface_system_of_record_separation",
@@ -1955,12 +1975,12 @@
       "trend_key": "ai_model_supply_chain_provenance",
       "trend_name": "AI 模型供應鏈來源追溯",
       "category": "採購／資訊治理／資安",
-      "signal": "高｜Reuters 於 2026-11-18 報導美國政府內部討論要求企業揭露中國 AI 模型使用；目前尚非正式政策",
+      "signal": "高｜Reuters 2026-12-12 調查顯示 AI 晶片關係網路至少涉及 45 家公司，正式職稱、登記與實際控制可能不一致",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-11-19",
-      "status": "由採購通路與合約主體，延伸至模型原產地、權重來源、託管地、資料隔離與可能的外部揭露",
-      "management_implication": "AI‑MBOM 應記錄模型／版本、原產地、權重來源、託管供應商與國家、資料處理地、核准通路、替代模型及揭露狀態；將政策討論與已生效要求分開。",
-      "related_reports": "2026-10-20,2026-10-22,2026-11-02,2026-11-10,2026-11-19"
+      "last_seen": "2026-12-13",
+      "status": "由模型原產地與託管揭露，延伸至實質控制人、關係企業、付款物流與最終用途穿透查核",
+      "management_implication": "AI-MBOM 與硬體採購紀錄應連結實質受益人、關係企業、付款方、物流、收貨地、序號、出口分類與替代來源；調查與起訴不得改寫成定罪。",
+      "related_reports": "2026-10-20,2026-10-22,2026-11-02,2026-11-10,2026-11-19,2026-12-13"
     },
     {
       "trend_key": "agent_skill_portability_governance",
@@ -2104,6 +2124,17 @@
       "status": "發展中｜已由技術說明進到可執行範例；治理焦點是事件文字的來源、版本、核准、敏感資料與回測。",
       "management_implication": "用非敏感資料比較既有模型、Chronos-3 無文字與加入事件文字三組結果；保存事件來源、有效期間、核准者、不確定性與失敗案例。",
       "related_reports": "2026-12-06,2026-12-07"
+    },
+    {
+      "trend_key": "open_model_training_proxy",
+      "trend_name": "小模型代理訓練與可重現開放模型",
+      "category": "模型研發／知識管理／成本治理",
+      "signal": "中高｜Bienenelfe-Mini 公開多階段檢查點、單 GPU／單節點路徑與代理模型限制",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "status": "初期訊號｜研究模型，不適合正式營運",
+      "management_implication": "以小模型先驗證資料與訓練配方，再用完整候選模型做 Agent、繁中、長文本與安全評估；升級門檻與不可外推項目需版本化。",
+      "related_reports": "2026-12-13"
     }
   ],
   "applications": [
@@ -2209,13 +2240,13 @@
     {
       "application_key": "agent_hypothesis_validation_pipeline",
       "domain": "策略與經營決策／研發／知識管理",
-      "use_case": "多 Agent 候選探索、AI Research Evidence Record 與 Independent Verification Gate",
-      "problem": "AI 能快速產生技術假說、證明草案與方案候選；即使形式核心接受，團隊仍可能無法判斷陳述是否符合原題、理解數學理由或確認外部機構是否認定。",
-      "recommended_action": "建立 AI Research Evidence Record，並加入草案、形式核心接受、陳述一致、內部重建、外部挑戰、同儕審查、機構認定與可公開等級；未達對應關卡不得升級宣稱。",
+      "use_case": "AI 候選探索、Research Evidence Record 與 Independent Verification Gate",
+      "problem": "AI 能產生證明、技術假說與方案候選，但完成答案、形式檢查、機制理解、同行評審與機構認定是不同證據層級。",
+      "recommended_action": "建立研究證據紀錄，分列問題定義、草案、形式檢查、陳述一致、內部重建、反例、外部挑戰、同儕審查、機構認定與可公開等級；未達關卡不得升級宣稱。",
       "maturity": "可立即試作",
-      "required_data": "原始問題、人類假說、模型／提示／工具版本、引用、推導或程式、核心檢查、陳述比較、人類論證、反例、外部審查者、未解條件、歸因與責任人",
-      "risk": "把核心接受誤寫成完整理解或正式認定、事後補寫、利益關係人自我驗證、驗證資源被占滿、敏感研究外洩、未驗證結果進入決策",
-      "source_report": "2026-09-24,2026-10-05,2026-11-16,2026-11-22"
+      "required_data": "原始問題、模型／提示／工具版本、引用、推導或程式、核心檢查、陳述比較、人類論證、反例、外部審查者、未解條件、歸因與責任人",
+      "risk": "把公布證明誤寫成完成同行評審、形式接受誤當完整理解、驗證資源集中、敏感研究外洩、未驗證結果進入決策",
+      "source_report": "2026-09-24,2026-10-05,2026-11-16,2026-11-22,2026-12-13"
     },
     {
       "application_key": "agent_skill_registry_sandbox",
@@ -2462,13 +2493,13 @@
     {
       "application_key": "open_model_supply_chain_due_diligence",
       "domain": "策略與經營決策／採購／資訊治理／資安",
-      "use_case": "Open-model Supply Chain Card、Release Gate 與退出測試",
-      "problem": "開放權重模型可下載，但所有權、授權、量化版本、硬體與雲端依賴、更新責任及退出成本仍可能改變企業風險。",
-      "recommended_action": "建立供應鏈卡與 Release Gate，記錄權重來源、授權、FP8／原始精度、硬體與區域、基準條件、獨立驗證、下游更新、替代模型與遷移成本；以 3 個真實任務重測品質、延遲、每件成功任務成本並每半年執行退出測試。",
+      "use_case": "Open-model Supply Chain Card、Release Gate 與小模型方法 POC",
+      "problem": "開放權重模型可下載，但授權、訓練階段、量化版本、硬體依賴、能力限制與退出成本不透明；小模型結果也可能被過度外推。",
+      "recommended_action": "記錄權重與檢查點來源、授權、精度／量化、硬體、基準條件、獨立驗證與不可外推項目；先以去識別資料比較配方，Agent 與繁中另用完整候選模型驗證，半年執行退出測試。",
       "maturity": "可立即試作",
-      "required_data": "模型與版本、權重來源、所有權、授權、量化版本、訓練／推論硬體、雲端／區域、安全基準、能力限制、測試條件、下游更新、替代模型、遷移時間與成本",
-      "risk": "把 open-weight 誤當完整 open-source、廠商基準不可重現、修補與停用責任不清、供應商與硬體依賴集中",
-      "source_report": "2026-10-11,2026-10-25,2026-11-28"
+      "required_data": "模型／版本／檢查點、權重來源、授權、精度、訓練與推論硬體、評估集、能力限制、替代模型、遷移時間與成本",
+      "risk": "把 open-weight 誤當完整 open-source、廠商基準不可重現、小模型排序外推 Agent、研究模型接正式資料、修補責任不清",
+      "source_report": "2026-10-11,2026-10-25,2026-11-28,2026-12-13"
     },
     {
       "application_key": "ai_asset_chain_of_custody",
@@ -2843,6 +2874,17 @@
       "required_data": "12–24 個月時間序列、事件紀錄、情境文字、版本、責任人、核准狀態、實際結果、基準模型與回測規則",
       "risk": "敘述與數字矛盾、文字轉譯錯誤、過期情境未撤銷、廠商基準外推、把情境預測誤當承諾",
       "source_report": "2026-12-06,2026-12-07"
+    },
+    {
+      "application_key": "ai_chip_supplier_network_due_diligence",
+      "domain": "財務與營運／資訊治理／採購／法遵",
+      "use_case": "AI 晶片與算力供應商穿透式審查",
+      "problem": "第一層供應商文件可能完整，但實質控制人、關係企業、付款、物流、收貨地與最終用途仍可能不一致。",
+      "recommended_action": "對高風險算力採購抽查一案，把公司、人物、付款與物流關係畫成可回查證據圖；核對受益人、序號、出口分類及最終用途，不一致時暫停高風險動作並由法務／合規複核。",
+      "maturity": "可立即試作",
+      "required_data": "實質受益人、董事與關係人、公司地址、付款方、收貨地、序號、最終用途聲明、制裁／出口分類、異常交易與資料來源",
+      "risk": "只依自我聲明、忽略空殼與代理股東、資料來源過期、把調查或起訴當定罪、交易暫停責任不清",
+      "source_report": "2026-12-13"
     }
   ]
 }
