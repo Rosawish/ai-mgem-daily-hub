@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-15T00:10:29.613Z",
+  "synced_at": "2026-12-16T00:13:03.386Z",
   "reports": [
+    {
+      "report_date": "2026-12-16",
+      "title": "代理規模化進入管理現場：治理分歧、內容工作流程與算力供應風險",
+      "management_summary": "1. AI 治理正走向多軌並存，跨國企業需要依市場、資料、模型與情境建立法規對照。\n2. Anthropic 內部資料顯示代理團隊快速擴張，也伴隨權限請求、重工與協調成本；管理重點應轉向可採用成果與覆核。\n3. Google Flow 顯示生成式 AI 正轉為可持續對話的內容工作流程，但品牌、權利與事實查核仍需人工關卡。\n4. Reuters 報導 Nvidia 暫停部分合規晶片出貨，凸顯合法採購不等於供應必然持續。",
+      "major_developments": "G20 治理路線分歧｜Reuters 2026-12-15｜https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/\nAnthropic 大型代理團隊內部證據｜Anthropic 2026-12-15｜https://www.anthropic.com/institute/scaling-agents\nGoogle Flow 創意代理預覽｜Google 2026-12-15｜https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/\nNvidia 暫停部分合規晶片出貨｜Reuters 2026-12-15｜https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "enterprise_applications": "資訊治理／資安／權限：為模型、代理、資料來源、地區與輸出用途建立治理對照；成熟度：可立即試作。\n專案／FDE／顧問交付：以低風險任務測試 3–5 個代理，追蹤成果、重工、成本與人工覆核；成熟度：值得規劃 POC。\n行銷／客服／商務：用合法素材試作 60 秒影片並完成事實、品牌、權利與字幕檢查；成熟度：值得規劃 POC。\n財務與營運：對前三大 AI 工作負載做供應中斷 30／90 天壓力測試；成熟度：可立即試作。",
+      "trend_analysis": "1. 從個人使用 AI 走向管理代理團隊：未來 3–12 個月，任務切分、權限、排程、驗收、成本與復原將成為差異來源。\n2. AI 治理由單一原則轉向地區化、情境化控制：核心安全底線固定，資料、部署與稽核依地區與用途調整。\n3. AI 成本同時受工作流程與實體供應鏈影響：需納入代理協調、覆核重工、生成額度、晶片供應、地區部署與備援。",
+      "rosa_applications": "建立代理工作單元驗收表；把多地區 AI 治理做成可更新的決策頁；用 Flow 類流程試作一支具版本、來源與核准紀錄的 60 秒教學短片。",
+      "social_candidate": "🤖 4.3 萬個代理同時工作，不代表企業就有 4.3 萬份生產力。重點：資料只代表單一廠商環境；更多代理也帶來權限、重工與衝突；應看可採用成果、成本、覆核與耐久度；先用低風險任務測試 3–5 個代理。",
+      "youtube_highlight": "24 小時新片｜Jerry_AI 工具X實作X新知｜開口就能叫 ChatGPT 改行程，還能打贏《星海爭霸》？OpenAI Skydive 官方示範、實測與用量限制｜2026-12-15｜https://www.youtube.com/watch?v=gvUjWCKXIQ0｜評論／實測整理／教學，頁面未見第三方付費推廣標示但不能證明無合作。\n24 小時新片｜黃敬峰｜AI 代理人能動手做什麼？5 個現場示範一次看｜2026-12-15｜https://www.youtube.com/watch?v=jt1hRgW4itI｜實作／教學，說明含自有課程與社群導流，結果未經獨立驗證。\n近期舊片｜OpenAI｜Introducing Skydive in ChatGPT: Use your computer at the speed of thought｜2026-12-14｜https://www.youtube.com/watch?v=suIHOhNhgao｜官方產品示範／廠商宣稱，非獨立測評。",
+      "today_actions": "1. 本週選一個低風險工作建立代理工作單元計分卡。\n2. 補一張跨地區 AI 治理對照表。\n3. 以公開或自有素材完成一支 60 秒內容 POC，並依品牌、事實、著作權及字幕驗收。",
+      "top_keywords": "多代理系統,AI治理,Google Flow,AI影片工作流程,Nvidia,算力供應,G20",
+      "companies_models": "Anthropic,Claude,Google,Flow,Lyria,Nvidia,OpenAI,ChatGPT,Skydive",
+      "management_domains": "策略與經營決策,專案／FDE／顧問交付,行銷／客服／商務,資訊治理／資安／權限,財務與營運",
+      "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
+      "one_sentence_takeaway": "企業下一階段不是追求更多代理，而是建立可驗收的代理工作單元、地區化治理與供應備援。",
+      "source_status": "4 則重大發展均附官方或 Reuters 原始網址；Anthropic 與 Google 能力明列為廠商資料，Nvidia 暫停出貨明列為 Reuters 消息人士報導且公司未確認。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-16T08:11:07+08:00"
+    },
     {
       "report_date": "2026-12-15",
       "title": "Agent 從回答走向執行：主動助理、公共 AI 與供應鏈攻防的新管理門檻",
@@ -18,7 +38,7 @@
       "maturity_tags": "可立即試作、值得規劃 POC",
       "one_sentence_takeaway": "Agent 能力已從產生答案跨入持續執行，企業現在應優先補齊權限分級、人工核准、版本回歸測試與事件復原。",
       "source_status": "已查核｜Google、南韓政府、Microsoft、DeepSeek 官方來源與 Reuters 已交叉查核；DeepSeek 效能為廠商自評；Microsoft 對 Agent 攻擊框架的歸因含不確定性；南韓九成效能說法缺少公開準則。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-15T08:09:41+08:00"
     },
     {
