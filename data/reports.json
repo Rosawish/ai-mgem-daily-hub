@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-16T00:13:03.386Z",
+  "synced_at": "2026-12-17T00:06:13.093Z",
   "reports": [
+    {
+      "report_date": "2026-12-17",
+      "title": "代理成為新型顧客：商務入口、能力分級與 Physical AI 長任務管理",
+      "management_summary": "1. 代理開始成為企業的新型顧客介面，網站、商品資料、價格與同意機制需同時支援人與代理流量。 2. 高能力資安模型採能力分級與組織審查，模型治理需依能力、用途與環境決定可用範圍。 3. Physical AI 指標由單一動作成功率移向任務長度、恢復能力與跨設備泛化，但目前仍以廠商測試為主。 4. 美國政策討論把模型安全、個人化定價、資料中心勞動與算力成本放在同一議程，但尚非生效法規。",
+      "major_developments": "Meta Muse 與 Adobe 商務代理工具｜Reuters、Meta、Adobe｜2026-12-16｜https://www.reuters.com/world/india/meta-launches-muse-ai-agent-india-days-after-booting-rival-agents-off-whatsapp-2026-12-16/｜https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/｜https://www.reuters.com/business/adobe-launches-ai-agent-help-brands-sell-via-personal-shopping-agents-2026-12-16/｜https://news.adobe.com/news/2026/12/adobe-unveils-new-tools Google Gemini Titanium｜Google 2026-12-16｜https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Physical Intelligence π1｜官方、技術報告、Reuters 2026-12-16｜https://www.pi.website/blog/pi1｜https://www.pi.website/download/pi1.pdf｜https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-source-says-2026-12-16/ 美國眾院民主黨 AI 立法原則｜Reuters 2026-12-16｜https://www.reuters.com/world/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-2026-12-16/",
+      "enterprise_applications": "行銷／客服／商務：建立代理可讀的商品、價格、庫存、促銷、退貨與服務介面；成熟度：值得規劃 POC。 資訊治理／資安／權限：建立模型能力、使用者資格、可測資產與核准人矩陣；成熟度：值得規劃 POC。 製造／設備／Physical AI：比較成功率、人工介入、週期時間、復原時間與每次成功成本；成熟度：持續觀察。 策略與經營決策：建立維持自願、部分強制、全面強制三種政策情境；成熟度：可立即試作。",
+      "trend_analysis": "1. 企業數位入口由人找商品轉向代理代表人交易。 2. 高能力模型逐步採用分級開放而非一律公開。 3. Physical AI 由動作展示走向長任務與跨設備泛化，但證據仍以廠商測試為主。",
+      "rosa_applications": "加入代理顧客測試劇本；把 Physical AI POC 驗收改為成功率、介入、週期、復原、安全與成本；以 Gemini Titanium 建立模型能力分級教學案例。",
+      "social_candidate": "🛒 下一個逛你網站的顧客，可能不是人，而是代表顧客行動的 AI 代理。重點：代理身分、授權、同意、價格公平與完整交易紀錄；POC 應測找得到、讀得懂、停在付款前、能回讀。",
+      "youtube_highlight": "24 小時新片｜Jerry_AI 工具X實作X新知｜Google Lyria 4 是音樂界的 Nano Banana？哼一段就能做歌，副歌不滿意也能單獨改｜2026-12-17｜https://www.youtube.com/watch?v=Lr_Rfpq_glY｜教學／評論；頁面標示含 AI 製作內容，未見第三方付費推廣標示但不代表完全無商業關係。 24 小時新片｜Google DeepMind｜Build a track with audio & edit lyrics｜How to with Lyria 4 (Ep. 1)｜2026-12-16｜https://www.youtube.com/watch?v=kqsnjxIbCTg｜官方教學／廠商宣稱。 24 小時新片｜CNBC Television｜Google says its latest cyber model outperforms competition from Anthropic and OpenAI｜2026-12-16｜https://www.youtube.com/watch?v=R0ealLY5sC0｜新聞報導／評論。Kelly Tsai 與 Gary Chen 已查核，24 小時內無合適新片。",
+      "today_actions": "1. 選一項低風險商品新增代理顧客測試。 2. 建立高能力模型分級表。 3. 更新 Physical AI POC 規格，必填成功率、任務長度、人工介入、週期時間、復原時間、安全事件與每次成功成本。",
+      "top_keywords": "代理商務,個人AI代理,Gemini Titanium,Physical AI,π1,獨立安全測試,監控式定價",
+      "companies_models": "Meta,Muse,Adobe,Adobe Commerce Business Agent,Google,Gemini Titanium,Physical Intelligence,π1,Google DeepMind,Lyria 4",
+      "management_domains": "策略與經營決策,行銷／客服／商務,製造／設備／Physical AI,資訊治理／資安／權限",
+      "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
+      "one_sentence_takeaway": "企業要同時準備代理可讀的商務資料、依能力分級的模型治理，以及以穩定性與成本驗收 Physical AI。",
+      "source_status": "4 則重大發展均附官方或 Reuters 原始網址；Adobe、Meta、Google 與 Physical Intelligence 效能及成長數據均明列為廠商資料，π1 融資資訊明列為 Reuters 消息人士報導。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-17T08:04:50+08:00"
+    },
     {
       "report_date": "2026-12-16",
       "title": "代理規模化進入管理現場：治理分歧、內容工作流程與算力供應風險",
