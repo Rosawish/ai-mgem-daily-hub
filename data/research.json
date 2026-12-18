@@ -1,6 +1,78 @@
 {
   "papers": [
     {
+      "id": "paper-2026-12-18-01",
+      "date": "2026-12-18",
+      "title": "The Effects of Generative AI on Design Fixation and Divergent Thinking",
+      "summary": "受控比較顯示，完整視覺示例不論來自生成式 AI 或圖片搜尋，都可能提高設計定著；生成式 AI 組的草圖流暢性、多樣性與原創性亦較低。結果提醒早期發散不宜直接以高完成度影像作為預設刺激。",
+      "researchStructure": "研究以無支援、圖片搜尋與生成式影像三組比較，把示例來源連到定著特徵與擴散思考指標；量化結果再以提示、生成圖與草圖的歷程資料解釋可能機制。",
+      "argumentNotes": "論證先區分視覺示例本身與生成式 AI 的額外效果，再把結果從是否使用 AI 推進到介入時機與刺激抽象度；工具世代、短任務與新手樣本限制外推。",
+      "url": "https://doi.org/10.1145/3613904.3642919"
+    },
+    {
+      "id": "paper-2026-12-18-02",
+      "date": "2026-12-18",
+      "title": "From Pen to Prompt: How Creative Writers Integrate AI into their Writing Practice",
+      "summary": "18 位有經驗創意寫作者的質性研究顯示，AI 使用是條件式決策：作者依願景清晰度、任務與價值切換 AI 的編輯、繆思、初階寫手或工具角色，並以重寫、版本與提示紀錄維持控制。",
+      "researchStructure": "研究以訪談、情境探查與實際操作建立價值、角色與策略的流程模型，回答寫作者何時呼叫 AI、如何評估輸出，以及如何維持作者性。",
+      "argumentNotes": "文章用短期工具研究的缺口引出真實長期實務，再以角色流動解釋表面矛盾；樣本全是既有 AI 使用者，不能概括不使用者或推論客觀品質提升。",
+      "url": "https://doi.org/10.1145/3698061.3726910"
+    },
+    {
+      "id": "paper-2026-12-18-03",
+      "date": "2026-12-18",
+      "title": "When and How AI Should Assist Brainstorming for AI Impact Assessment",
+      "summary": "團隊影響評估中，AI 在一般任務可增加想法數量並改善部分體驗，但專業任務效益縮小；使用者偏好早期由人主導、後期主動拉取 AI 補缺與整理，人工想法的語意多樣性也較高。",
+      "researchStructure": "研究以共同設計建構工具，再在一般與專業情境進行十場團隊評估，結合產出評分、知覺量表、使用時序與語意多樣性分析。",
+      "argumentNotes": "論證以跨領域效果差異反駁 AI 普遍有效的主張，提出少量早期介入、較多後期介入的階段原則；新組團隊與有限方法限制組織場域外推。",
+      "url": "https://doi.org/10.1145/3805689.3812299"
+    },
+    {
+      "id": "paper-2026-12-18-04",
+      "date": "2026-12-18",
+      "title": "Creative Self-Efficacy: Its Potential Antecedents and Relationship to Creative Performance",
+      "summary": "兩個工作樣本顯示，工作效能、主管支持與工作複雜度能正向預測創意自我效能，而創意自我效能與主管評定創意績效相關；效果大小與交互作用隨工作情境而異。",
+      "researchStructure": "研究先以確認性因素分析區分一般工作效能與創意自我效能，再用階層迴歸檢驗前因、績效關聯與雙效能交互作用。",
+      "argumentNotes": "文章先證明新構念不等同一般工作信心，再連到形成條件與績效；橫斷面與單一主管來源不能支持因果，且部分增額解釋量偏小。",
+      "url": "https://doi.org/10.2307/3069429"
+    },
+    {
+      "id": "paper-2026-12-18-05",
+      "date": "2026-12-18",
+      "title": "Metacognitive disengagement and knowledge innovation quality in human–AI collaboration",
+      "summary": "四項實驗顯示，高度 AI 協助與委派會提高認知卸載和後設認知脫離，並可能降低知識創新品質；任務複雜度放大負面路徑，高 AI 素養則能緩衝部分影響。",
+      "researchStructure": "研究依序建立主效果、中介、結果影響與調節中介，以規劃、監控、反思三構面量測後設認知脫離，並加入盲評品質結果。",
+      "argumentNotes": "累積式實驗讓局部機制更清楚，但完整鏈條未在同一資料集一次驗證；短期線上任務也不能推論長期認知退化。",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1975833"
+    },
+    {
+      "id": "paper-2026-12-18-06",
+      "date": "2026-12-18",
+      "title": "Timing generative AI integration in Design Thinking",
+      "summary": "四隊多案例研究顯示，晚一輪導入生成式 AI 時，團隊較會公開協商 AI 角色並保護既有工作秩序；早期導入時，角色調整多由操作員或主管隱性決定。",
+      "researchStructure": "研究以導入時點比較四個團隊案例，透過時間戳事件、模式配對與九項替代解釋，分析角色協商與自主保護行為。",
+      "argumentNotes": "作者主動處理替代解釋並把結論降為待驗證命題；時點與輪次、組織、教練及操作員權力共變，因此不能據四案建立普遍法則。",
+      "url": "https://doi.org/10.3389/fpsyg.2026.2026461"
+    },
+    {
+      "id": "paper-2026-12-18-07",
+      "date": "2026-12-18",
+      "title": "Initial validation of the General Attitudes towards Artificial Intelligence Scale",
+      "summary": "初步量表研究顯示，對 AI 的正面與負面態度是可並存的兩個因素；對特定應用的舒適度比能力判斷更能解釋一般態度，侵入性與倫理情境會使能力與接受度明顯脫鉤。",
+      "researchStructure": "研究以項目分析與探索性因素分析建立正負雙因素，再用科技準備度與 42 種 AI 應用的能力、舒適度評分檢驗外部關聯。",
+      "argumentNotes": "文章以既有科技接受量表未涵蓋被動接觸 AI 的缺口建立新量表；樣本偏小且僅做初步驗證，尚需獨立樣本 CFA、跨文化與行為效度。",
+      "url": "https://doi.org/10.1016/j.chbr.2020.100014"
+    },
+    {
+      "id": "paper-2026-12-18-08",
+      "date": "2026-12-18",
+      "title": "Artificial intelligence capability: Conceptualization, measurement calibration, and empirical study on its impact on organizational creativity and firm performance",
+      "summary": "企業 AI 能力不是單一技術投資，而是資料、技術、基本資源、人力技能、跨部門協調、變革與風險承擔等互補資源；調查結果顯示此能力與組織創造力及績效顯著相關。",
+      "researchStructure": "研究以資源基礎理論建立第三階形成式 AI 能力構念，先驗證量測模型，再以結構模型檢驗其與組織創造力、績效的關聯。",
+      "argumentNotes": "論證從技術投資未必轉化成價值的落差轉向互補資源協調；單一高階主管、橫斷面與美國企業樣本不能支持部署因果或普遍成熟度標準。",
+      "url": "https://doi.org/10.1016/j.im.2021.103434"
+    },
+    {
       "id": "paper-2026-12-17-01",
       "date": "2026-12-17",
       "title": "組織採用 AI 對員工創造力的雙面機制",
