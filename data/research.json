@@ -1,6 +1,33 @@
 {
   "papers": [
     {
+      "id": "paper-2026-12-20-01",
+      "date": "2026-12-20",
+      "title": "Establishing the importance of co-creation and self-efficacy in creative collaboration with artificial intelligence",
+      "summary": "兩個隨機實驗顯示，讓人編輯 AI 已完成作品的設計，創意自我效能與專家創意評分都低於人類自行創作；改為人先定方向、再與 AI 逐步輪替的共同創作介面，表現回到與純人類相近的水準。",
+      "researchStructure": "研究先比較自行創作、編輯 AI 成品與純 AI 基準，再加入共同創作條件；以專業詩人盲評、自評與創意自我效能，檢驗介面角色、主動權與心理機制。",
+      "argumentNotes": "論證以第一個實驗建立問題，再用第二個實驗重設互動並檢驗修復效果。共同創作同時改變主題選擇、起始權與互動粒度，不能把效果歸給單一元件；結果也未證明 AI 超越人類。",
+      "url": "https://doi.org/10.1038/s41598-024-69423-2"
+    },
+    {
+      "id": "paper-2026-12-20-02",
+      "date": "2026-12-20",
+      "title": "Generative artificial intelligence, human creativity, and art",
+      "summary": "平台事件研究顯示，生成式 AI 採用後創作量與後續同儕價值提高，但平均內容新穎性與視覺新穎性下降；少數作品可能拓展題材前沿，典型作品卻更趨同。",
+      "researchStructure": "研究以逾四百萬件作品與錯開採用事件研究，分開衡量產量、每次瀏覽獲得收藏的機率，以及內容與視覺的新穎性平均值和最大值；再分析誰能把探索轉為同儕價值。",
+      "argumentNotes": "論證把產量、價值、內容前沿、視覺形式與價值分配分層處理，避免單一 KPI 宣告成功。採用者自我選擇、標記誤差與平台推薦機制仍限制因果外推。",
+      "url": "https://doi.org/10.1093/pnasnexus/pgae052"
+    },
+    {
+      "id": "paper-2026-12-20-03",
+      "date": "2026-12-20",
+      "title": "Homogenization Effects of Large Language Models on Human Creative Ideation",
+      "summary": "受試者內實驗顯示，ChatGPT 相較非 AI 隨機刺激工具提高點子數與類別數，卻讓不同使用者的點子更相似，且未提高樣本中的唯一點子；個人內部多樣性則沒有顯著差異。",
+      "researchStructure": "研究把同質化拆成跨使用者與個人內部兩層，並同時衡量責任感、流暢性、彈性、精緻度與唯一性；由分析層級差異比較演算法單一文化與個人固著兩種機制。",
+      "argumentNotes": "群體層級收斂但個人內部無差，較支持不同人收到相似候選，而非每個人都被固定在狹窄搜尋空間。研究未評估點子品質，且樣本與短時任務限制外推。",
+      "url": "https://doi.org/10.1145/3635636.3656204"
+    },
+    {
       "id": "paper-2026-12-18-01",
       "date": "2026-12-18",
       "title": "The Effects of Generative AI on Design Fixation and Divergent Thinking",
