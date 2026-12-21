@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-20T00:15:47.105Z",
+  "synced_at": "2026-12-21T00:10:11.611Z",
   "reports": [
+    {
+      "report_date": "2026-12-21",
+      "title": "AI 的競爭瓶頸正從模型能力，擴大到資本韌性、晶片合規與成果驗證",
+      "management_summary": "OpenAI 貸款條件據報轉嚴，顯示前沿 AI 的資本成本已是供應商持續營運風險；美國參議院通過出口管制套案，晶片位置與流向可能成為正式合規欄位，但尚未完成立法；OpenAI 公開重大數學主張仍待獨立評閱，企業高影響 AI 輸出應採證據分級。",
+      "major_developments": "1) Reuters 引述 FT：OpenAI 面臨較嚴格放款條件，Reuters 未能獨立查證。2) 美國參議院通過包含先進晶片監督與位置驗證的出口管制套案，尚待眾議院與後續程序。3) OpenAI 公開 BSD 秩猜想相關手稿，屬重大但未經獨立同行評閱的主張，且一般領導係數仍未決定。",
+      "enterprise_applications": "供應商持續營運檢查（可立即試作）；晶片來源與位置可追溯台帳（值得規劃 POC）；AI 高影響輸出的四級證據階梯（可立即試作）。",
+      "trend_analysis": "AI 管理重心正由模型能力擴大到供應商資本韌性、硬體流向治理與可重現的證據鏈。未來 3–12 個月，多模型備援、晶片資產追溯與獨立複核會逐步成為正式採購與驗收欄位。",
+      "rosa_applications": "AI FDE 提案加入供應商持續性與移轉條款；Agent 平台加入證據層級與複核人；製造業戰情室加入受限的晶片來源、位置與移轉台帳。",
+      "social_candidate": "AI 的下一個瓶頸，不只在模型，而在你能不能證明它可靠：資本、晶片、研究三條證據線。",
+      "youtube_highlight": "24 小時內：Dirac｜JUST IN: MIT Checks OpenAI's $1M Birch-Swinnerton-Dyer Proof（2026-12-20，技術解說／評論，含 Amazon 聯盟連結與合成語音揭露）；近期舊片：Gary Chen｜用 AI，你不只得瘋，還得愛妄想（2026-12-19，提示詞教學，含自有社群導流）；Kelly Tsai｜AI也能做逆向工程？付費軟體都要失業了？實測開源工具Reverse Engineer Anything！（2026-12-17，工具實測，含 Hostinger 折扣碼與商業導流）。",
+      "today_actions": "完成一個核心 AI 服務的 30 天移轉卡；以虛構資料建立最小晶片追溯台帳並測權限；把一份高影響 AI 輸出改用四級證據標籤。",
+      "top_keywords": "AI 供應商財務韌性, 先進晶片出口管制, 晶片位置驗證, Birch–Swinnerton-Dyer, AI 科學驗證",
+      "companies_models": "OpenAI, Nvidia",
+      "management_domains": "策略與經營決策, 財務與營運, 資訊治理／資安／權限, 知識管理／研發治理",
+      "maturity_tags": "可立即試作, 值得規劃 POC",
+      "one_sentence_takeaway": "企業 AI 治理的下一階段，是同時證明供應商撐得住、晶片說得清、成果驗得過。",
+      "source_status": "三則重大發展均在 24 小時觀察區間；OpenAI 融資為 Reuters 引述 FT 且未獨立查證；出口管制案尚未完成立法；數學突破為 OpenAI 手稿主張且尚待獨立同行評閱。YouTube 已查 Kelly Tsai、Gary Chen、Jerry_AI 與動態國際創作者。",
+      "web_publish_status": "資料已同步｜待網站讀取",
+      "created_at": "2026-12-21T08:08:47+08:00"
+    },
     {
       "report_date": "2026-12-20",
       "title": "AI 先改寫新人入口，也把模型研發變成需要等待期的高風險流程",
@@ -18,7 +38,7 @@
       "maturity_tags": "可立即試作, 值得規劃 POC",
       "one_sentence_takeaway": "企業導入 AI 的下一個管理重點，是保住新人成長路徑，並為會加速能力或擴張權限的 Agent 設置等待期與獨立複核。",
       "source_status": "窗口內 3 則重大發展已查核；Reuters／Axios 與廠商宣稱、媒體分析及限制已分離；YouTube 已查 Kelly Tsai、Gary Chen、Jerry_AI 並選出 2 支跨創作者新片。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-20T08:13:41+08:00"
     },
     {
@@ -38,7 +58,7 @@
       "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
       "one_sentence_takeaway": "當 Agent 會改變資料、方法與現場步驟，企業不能只記錄輸出，還要能重現它替人做過的關鍵決定。",
       "source_status": "官方原始來源與 Reuters 已查核；Anthropic 成效、OpenAI 評測與客戶案例、南韓使用量及出口意向分別標示為廠商或政府自述。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-19T10:52:13+08:00"
     },
     {
@@ -58,7 +78,7 @@
       "maturity_tags": "可立即試作,值得規劃 POC",
       "one_sentence_takeaway": "當 AI 能直接改變價格、接觸評測資料並大量製造內容，企業治理必須同時管決策邊界、供應鏈接觸面與內容權利。",
       "source_status": "4 則主要發展均有 Reuters 或 Microsoft 原始公開來源；訴訟、公司自述、供應商成效數字與威脅情報評估已分別標示，YouTube 僅作操作理解與觀點比較。",
-      "web_publish_status": "資料已同步｜待網站讀取",
+      "web_publish_status": "已上架",
       "created_at": "2026-12-18T08:10:31+08:00"
     },
     {
@@ -2286,6 +2306,39 @@
       "status": "初期訊號｜公共資料、身分與民生通路開始整合；正確性、偏誤、安全與長期營運仍待驗證。",
       "management_implication": "公私協作需把身分驗證、資料最小化、服務責任、模型來源、偏誤檢查、申辦結果回讀與人工申訴做成上線門檻；政府效能宣稱不能取代公開準則。",
       "related_reports": "2026-12-15"
+    },
+    {
+      "trend_key": "ai_vendor_capital_resilience",
+      "trend_name": "AI 供應商資本韌性",
+      "category": "策略／財務／採購",
+      "signal": "中｜Reuters 引述 FT 指 OpenAI 貸款條件轉嚴；Reuters 未獨立查證",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "初期訊號｜尚非違約或服務中斷證據",
+      "management_implication": "核心 AI 採購須加入財務持續性、資料可攜、替代模型與退出演練；媒體訊號不能取代正式盡職調查。",
+      "related_reports": "2026-12-21"
+    },
+    {
+      "trend_key": "ai_chip_export_provenance",
+      "trend_name": "AI 晶片出口與流向治理",
+      "category": "供應鏈／法遵／資訊治理",
+      "signal": "高｜美國參議院通過含先進晶片監督、位置驗證與盟國設備管制的出口管制套案",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "發展中｜尚待眾議院與後續立法程序",
+      "management_implication": "AI 硬體台帳需涵蓋來源、序號、位置、最終使用者、移轉與例外核准；精確位置本身應採最小權限。",
+      "related_reports": "2026-12-21"
+    },
+    {
+      "trend_key": "ai_research_evidence_governance",
+      "trend_name": "AI 研究成果證據治理",
+      "category": "研發／知識管理／模型治理",
+      "signal": "中高｜OpenAI 公開 BSD 秩猜想與相關手稿及 Lean 證明，但自然語言論證與一般領導係數仍待外部驗證",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "發展中｜形式檢查已有進展，同行評閱與社群接受仍未完成",
+      "management_implication": "高影響輸出需標示探索、內部重現、形式檢查、獨立複核與可正式採用等層級，避免把廠商手稿直接當定論。",
+      "related_reports": "2026-12-21"
     }
   ],
   "applications": [
@@ -3047,6 +3100,39 @@
       "required_data": "預錄或模擬畫面、標準作業程序、設備狀態、畫面時間點、步驟完成證據、敏感區遮蔽、使用者同意、轉人工規則與事件紀錄",
       "risk": "影像與個資外洩、現場商業機密、漏看快速動作、誤讀小字、錯誤完成宣告、危險動作未升級、錄影保存過度",
       "source_report": "2026-12-19"
+    },
+    {
+      "application_key": "ai_vendor_continuity_due_diligence",
+      "domain": "策略與經營決策／財務與營運／採購",
+      "use_case": "AI 供應商持續營運與 30 天移轉卡",
+      "problem": "核心流程綁定單一模型或平台，卻沒有資料可攜、替代模型、終止協助與責任人。",
+      "recommended_action": "選一個正式使用中的 AI 服務，完成資料匯出、替代模型、相依工具、30 天移轉步驟與一次重做結果。",
+      "maturity": "可立即試作",
+      "required_data": "合約、SLA、費率與調價條款、資料匯出格式、替代模型測試、相依工具、責任人",
+      "risk": "以媒體財務訊號替代盡職調查；只有備援帳號而未實測流程移轉",
+      "source_report": "2026-12-21"
+    },
+    {
+      "application_key": "ai_chip_asset_provenance_register",
+      "domain": "資訊治理／供應鏈／法遵",
+      "use_case": "AI 晶片來源、位置與移轉台帳",
+      "problem": "AI 加速卡散落於採購、機房、雲端及海外據點，難以回答來源、位置、使用者與移轉歷程。",
+      "recommended_action": "先以虛構資料建立最小台帳與權限矩陣，驗證合法查詢、未授權者不可見、移轉留痕與異常可追查。",
+      "maturity": "值得規劃 POC",
+      "required_data": "型號、序號、出口分類、採購來源、位置、最終使用者、移轉、維修、退役與例外核准",
+      "risk": "精確位置與序號外洩；依未完成法案過早判定義務；跨系統資料不同步",
+      "source_report": "2026-12-21"
+    },
+    {
+      "application_key": "ai_research_evidence_ladder",
+      "domain": "知識管理／研發治理／專案交付",
+      "use_case": "AI 高影響輸出的四級證據階梯",
+      "problem": "AI 研究、法遵或工程結論因文字完整而被誤認為已驗證。",
+      "recommended_action": "對一份高影響輸出補齊原始來源、重現步驟、形式檢查、獨立複核、適用邊界與撤回條件，未達門檻不得自動進入高風險流程。",
+      "maturity": "可立即試作",
+      "required_data": "原始輸入、模型版本、引用、重現紀錄、檢查工具、複核人、適用範圍、撤回條件",
+      "risk": "模型自評或廠商展示被當成獨立驗證；缺資料仍做過度確定結論",
+      "source_report": "2026-12-21"
     }
   ]
 }
