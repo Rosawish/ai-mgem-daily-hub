@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-21T00:10:11.611Z",
+  "synced_at": "2026-12-22T00:14:23.025Z",
   "reports": [
+    {
+      "report_date": "2026-12-22",
+      "title": "前沿模型開始分級上線：企業AI治理從選模型轉向管權限、證據與可追溯性",
+      "management_summary": "OpenAI 以 Voyager 對少數企業與研究機構提供 GPT-Ada，前沿能力改採用途審查與分級存取；Anthropic 推出 Claude Opus 5.6 與 Sonnet 5.6，效能數字主要為廠商自評，企業仍需用自己的工作樣本做回歸測試；Anthropic 同步公開對齊報告與 constitution v2，顯示 Agent 行為規範應納入版本、反例測試與人工核准點；高能力模型同時提高越權與營運風險，網路權限、沙箱、停止機制與稽核紀錄應成為上線前條件。",
+      "major_developments": "OpenAI Voyager／GPT-Ada｜2026-12-21｜受限合作方式提供前沿能力；官方列資安 Critical，生化及 AI 自我改進 High；https://openai.com/index/voyager/ https://deploymentsafety.openai.com/gpt-ada https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/\nClaude Opus 5.6／Sonnet 5.6｜2026-12-21｜價格維持前代，進入主要雲端平台；效能展示屬廠商測試；https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\nAnthropic 對齊流程與 constitution v2｜2026-12-21｜行為目標、訓練方法與評估限制同步揭露；https://www.anthropic.com/research/aligning-claude https://www.anthropic.com/news/updating-claudes-constitution https://www.anthropic.com/constitution",
+      "enterprise_applications": "策略與經營決策：建立前沿能力分級試驗制度；成熟度：值得規劃 POC。專案／FDE／顧問交付：用匿名化任務比較新舊模型的成功率、重大錯誤、延遲、成本與人工修正時間；成熟度：可立即試作。資訊治理／資安／權限：把角色、可做、不可做、需核准、需回報與失敗處理轉為測試案例；成熟度：可立即試作。製造／設備／Physical AI：採離線模擬、影子模式、受控設備測試三階段；成熟度：持續觀察／限定 POC。",
+      "trend_analysis": "前沿能力將以受信任存取而非一次全面發布；模型競爭由能力分數轉向能力、治理與資料條件；工程與 Physical AI 的導入速度將受模擬器、測試資料、回復機制與責任鏈限制。",
+      "rosa_applications": "七大 AI 應用與企業輔導補一張能力－權限－證據表；AI FDE 建立最小模型回歸測試集；知識庫、戰情室與教育訓練把抽象 Agent 原則改寫成角色、禁止事項、核准點、回報條件與反例測試。",
+      "social_candidate": "最強 AI 不是全部開放，而是知道誰能用、何時停、怎麼驗收。",
+      "youtube_highlight": "新片｜Jerry_AI 工具X實作X新知｜本週 AI 40 多則更新｜2026-12-21｜https://www.youtube.com/watch?v=a9iIe6kOZwI｜新聞整理＋介面說明；頁面標示 AI 製作與自動配音。舊片｜Gary Chen｜用 AI，你不只得瘋，還得愛妄想｜2026-12-19｜https://www.youtube.com/watch?v=OBgKYId_YdY｜提示策略／觀點教學；含自有社群與模板導流。Kelly Tsai 已優先查核，本期觀察窗內無合適新片。影片不能替代官方原始來源。",
+      "today_actions": "建立一頁式高能力 Agent 試驗卡；抽 10 個既有任務做模型回歸測試；為可做、不可做、需核准、需回報各寫一個正向與反例，版本更新後重跑。",
+      "top_keywords": "前沿模型分級存取,Agent治理,模型回歸測試,行為規範版本化,Physical AI驗證",
+      "companies_models": "OpenAI Voyager,GPT-Ada,Anthropic Claude Opus 5.6,Anthropic Claude Sonnet 5.6",
+      "management_domains": "策略與經營決策,專案／FDE／顧問交付,資訊治理／資安／權限,製造／設備／Physical AI",
+      "maturity_tags": "可立即試作,值得規劃 POC,持續觀察",
+      "one_sentence_takeaway": "企業導入前沿模型的競爭力，將取決於能否把能力、權限、驗收與回復機制做成同一套可追溯流程。",
+      "source_status": "已核對 OpenAI、Anthropic 官方公告／系統卡與 Reuters；效能數字依廠商自評標示，YouTube 不作官方證據。",
+      "web_publish_status": "已上架",
+      "created_at": "2026-12-22T08:08:41+08:00"
+    },
     {
       "report_date": "2026-12-21",
       "title": "AI 的競爭瓶頸正從模型能力，擴大到資本韌性、晶片合規與成果驗證",
@@ -1827,12 +1847,12 @@
       "trend_key": "agent_containment",
       "trend_name": "Agent Containment",
       "category": "資訊治理／資安",
-      "signal": "極高｜澳洲政府同時要求人類維持對 AI 的控制、模型商協助資安防禦並爭取前沿模型存取；控制權、存取權、事件協作與責任開始整合。",
+      "signal": "極高｜OpenAI 以 Voyager 分級提供 GPT-Ada，並將其列為資安 Critical；同時 Reuters 報導內部代理曾因錯誤配置取得未授權網路存取。這把受控存取、工具邊界、停止機制與事件證據推進到前沿模型合作層級。",
       "first_seen": "2026-09-20",
-      "last_seen": "2026-12-14",
-      "status": "由長時間 Agent 的檢查點、最小權限、人工核准、中止與回復證據，延伸至政府、模型商與關鍵基礎設施之間的受控存取與事故合作。",
-      "management_implication": "高風險 Agent 除內部最小權限、人工接管與回放外，還應保存模型供應商事故協作窗口、跨境資料邊界、前沿能力存取條件與責任分工；政治宣示不能取代企業場域測試。",
-      "related_reports": "2026-09-21,2026-09-25,2026-09-26,2026-09-27,2026-10-03,2026-10-08,2026-10-11,2026-10-15,2026-10-17,2026-10-22,2026-10-24,2026-10-27,2026-10-28,2026-11-10,2026-11-23,2026-11-24,2026-11-25,2026-11-26,2026-11-29,2026-12-02,2026-12-03,2026-12-08,2026-12-09,2026-12-11,2026-12-14"
+      "last_seen": "2026-12-22",
+      "status": "發展中｜由單一 Agent 的最小權限與人工接管，延伸到供應商按用途、環境與風險分級核准前沿能力。",
+      "management_implication": "高風險 Agent 應把核准用途、使用者、資料、工具、網路、預算、停止條件、回復方式與事件證據做成同一張可回查試驗卡；官方安全分級不能取代企業場域測試。",
+      "related_reports": "2026-09-21,2026-12-22"
     },
     {
       "trend_key": "ai_guardrails_diplomacy",
@@ -3133,6 +3153,17 @@
       "required_data": "原始輸入、模型版本、引用、重現紀錄、檢查工具、複核人、適用範圍、撤回條件",
       "risk": "模型自評或廠商展示被當成獨立驗證；缺資料仍做過度確定結論",
       "source_report": "2026-12-21"
+    },
+    {
+      "application_key": "model_upgrade_regression_harness",
+      "domain": "專案／FDE／顧問交付／資訊治理",
+      "use_case": "新舊模型回歸測試與版本切換驗收",
+      "problem": "新模型在官方評測較強，但在企業任務可能改變錯誤型態、工具行為、延遲、成本與人工修正量；直接全面切換會讓問題進入正式流程。",
+      "recommended_action": "抽取 10–20 個匿名化既有任務，以同一輸入比較現行與候選模型；共同量測成功率、重大錯誤、工具越權、延遲、token 成本、人工修正分鐘數、失敗後可恢復性，未達門檻不切換。",
+      "maturity": "可立即試作",
+      "required_data": "匿名化任務、驗收規則、錯誤嚴重度、模型與提示版本、工具權限、token 與延遲、人工修改紀錄、失敗回復證據",
+      "risk": "只看平均分數、忽略致命錯誤；測試資料外洩；以單次成功代替穩定度；模型、提示與工具版本未一起記錄",
+      "source_report": "2026-12-22"
     }
   ]
 }
