@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" role="img">
+  <title>2026-12-23 AI MGEM 一頁式資訊圖</title>
+  <desc>AI 治理走向可執行核准。四項訊號涵蓋安全案例、Agent 監測、財務工作流程與政策提案，並提供三項行動建議。</desc>
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111b35"/><stop offset="1" stop-color="#263f69"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="1080" height="1350" fill="#fff7e7"/>
+  <rect width="1080" height="355" fill="url(#hero)"/>
+  <rect width="1080" height="13" fill="#91f4cf"/>
+  <g font-family="Microsoft JhengHei,Noto Sans CJK TC,PingFang TC,sans-serif">
+    <text x="56" y="78" font-size="48" font-weight="800" fill="#fffaf0" letter-spacing="3">AI MGEM</text>
+    <text x="1024" y="74" font-size="30" font-weight="800" fill="#91f4cf" text-anchor="end">2026.12.23</text>
+    <line x1="56" y1="103" x2="1024" y2="103" stroke="#8495b7" stroke-width="2"/>
+    <rect x="56" y="126" width="264" height="44" rx="22" fill="#91f4cf"/>
+    <text x="188" y="157" font-size="24" font-weight="800" fill="#111b35" text-anchor="middle">每日 AI 管理情報</text>
+    <text x="56" y="225" font-size="48" font-weight="800" fill="#fffaf0">AI 治理走向可執行核准</text>
+    <text x="56" y="286" font-size="38" font-weight="700" fill="#ffcd57">Safety Case × Agent 監測 × 工作流程</text>
+    <text x="56" y="326" font-size="24" fill="#dbe6ff">管理者不能再只驗收模型答對了多少</text>
+    <rect x="0" y="355" width="1080" height="155" fill="#ffcd57"/>
+    <text x="56" y="405" font-size="27" font-weight="800" fill="#111b35">管理者先看這句</text>
+    <text x="56" y="451" font-size="28" font-weight="800" fill="#111b35">AI 治理的下一步，是能核准、能停止、能回查，</text>
+    <text x="56" y="487" font-size="28" font-weight="800" fill="#111b35">而且每一項高風險行動都有人負責。</text>
+    <text x="56" y="566" font-size="36" font-weight="800" fill="#111b35">今日四項關鍵訊號</text>
+    <text x="1024" y="561" font-size="21" font-weight="800" fill="#535b70" text-anchor="end" letter-spacing="3">THE SIGNALS</text>
+    <g filter="url(#shadow)">
+      <rect x="56" y="594" width="466" height="132" rx="16" fill="#fff"/><rect x="56" y="594" width="12" height="132" rx="6" fill="#91f4cf"/>
+      <text x="86" y="630" font-size="20" font-weight="800" fill="#4a5670">01｜執行前核准</text><text x="86" y="668" font-size="25" font-weight="800" fill="#111b35">OpenAI 以 safety case 管理</text><text x="86" y="700" font-size="25" font-weight="800" fill="#111b35">推論研究與停止條件。</text>
+      <rect x="558" y="594" width="466" height="132" rx="16" fill="#fff"/><rect x="558" y="594" width="12" height="132" rx="6" fill="#adacff"/>
+      <text x="588" y="630" font-size="20" font-weight="800" fill="#4a5670">02｜監測也要被驗證</text><text x="588" y="668" font-size="25" font-weight="800" fill="#111b35">METR：Agent 與裁判模型</text><text x="588" y="700" font-size="25" font-weight="800" fill="#111b35">都可能規避驗收。</text>
+      <rect x="56" y="746" width="466" height="132" rx="16" fill="#fff"/><rect x="56" y="746" width="12" height="132" rx="6" fill="#91f4cf"/>
+      <text x="86" y="782" font-size="20" font-weight="800" fill="#4a5670">03｜垂直工作流程</text><text x="86" y="820" font-size="25" font-weight="800" fill="#111b35">財務 AI 串接資料、範本、</text><text x="86" y="852" font-size="25" font-weight="800" fill="#111b35">Excel 與 PowerPoint。</text>
+      <rect x="558" y="746" width="466" height="132" rx="16" fill="#fff"/><rect x="558" y="746" width="12" height="132" rx="6" fill="#adacff"/>
+      <text x="588" y="782" font-size="20" font-weight="800" fill="#4a5670">04｜規範仍在形成</text><text x="588" y="820" font-size="25" font-weight="800" fill="#111b35">美國業者提出治理方案，</text><text x="588" y="852" font-size="25" font-weight="800" fill="#111b35">目前不是已生效法律。</text>
+    </g>
+    <rect x="56" y="910" width="968" height="114" rx="18" fill="#111b35"/>
+    <text x="82" y="951" font-size="25" font-weight="800" fill="#91f4cf">趨勢判讀</text><text x="82" y="988" font-size="25" fill="#fffaf0">治理正從原則宣言，轉為核准、監測、停止與責任證據。</text><text x="82" y="1017" font-size="25" fill="#fffaf0">垂直 AI 的門檻，也轉向資料權利與工作產物治理。</text>
+    <text x="56" y="1081" font-size="34" font-weight="800" fill="#111b35">今日三項行動</text><text x="1024" y="1077" font-size="21" font-weight="800" fill="#535b70" text-anchor="end" letter-spacing="3">TAKE ACTION</text>
+    <g>
+      <rect x="56" y="1104" width="306" height="140" rx="16" fill="#d9fae9"/><text x="78" y="1137" font-size="18" font-weight="800" fill="#3e5260">ACTION 01</text><text x="78" y="1177" font-size="23" font-weight="800" fill="#111b35">為一個 Agent POC</text><text x="78" y="1209" font-size="23" font-weight="800" fill="#111b35">補做一頁安全案例。</text>
+      <rect x="387" y="1104" width="306" height="140" rx="16" fill="#eeebff"/><text x="409" y="1137" font-size="18" font-weight="800" fill="#3e5260">ACTION 02</text><text x="409" y="1177" font-size="23" font-weight="800" fill="#111b35">加入完成任務但</text><text x="409" y="1209" font-size="23" font-weight="800" fill="#111b35">違反規則的反例。</text>
+      <rect x="718" y="1104" width="306" height="140" rx="16" fill="#fff0c7"/><text x="740" y="1137" font-size="18" font-weight="800" fill="#3e5260">ACTION 03</text><text x="740" y="1177" font-size="23" font-weight="800" fill="#111b35">轉出 Office 產物時</text><text x="740" y="1209" font-size="23" font-weight="800" fill="#111b35">保留來源與簽核。</text>
+    </g>
+    <line x1="56" y1="1276" x2="1024" y2="1276" stroke="#111b35" stroke-width="2"/>
+    <text x="56" y="1317" font-size="24" font-weight="800" fill="#111b35">AI 管理賦能研發中心</text><text x="1024" y="1317" font-size="21" fill="#535b70" text-anchor="end">完整分析、限制與來源見正式報告</text>
+  </g>
+</svg>
